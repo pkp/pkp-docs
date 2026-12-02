@@ -213,7 +213,7 @@ Books can be published on your public OMP press site in a variety of formats, in
 
 The publication files must be prepared outside of OMP by a typesetter, graphic designer, or layout editor.
 
-[Learning OJS 3.3](https://docs.pkp.sfu.ca/learning-ojs/3.4/en/production-publication) has information on how to prepare different formats of files for publication (referred to as “galley files” for journals).
+[Learning OJS 3.4](https://docs.pkp.sfu.ca/learning-ojs/3.4/en/production-publication) has information on how to prepare different formats of files for publication (referred to as “galley files” for journals).
 
 In the event that a user (i.e., designer or layout editor) does not have the proper permissions to upload files to the __Publication Formats__ on the __Publication tab__, final galley files can be uploaded under __Production Ready Files__.
 
