@@ -63,7 +63,7 @@ OJS allows users to upload almost any kind of file so long as it fits the limita
 * Image formats (PNG, JPG, GIF)
 * External links - OJS can also link to galleys hosted off-site, for example, videos uploaded to video hosting services.
 
-PKP is currently working to prepare guidance on creating these types of files and maximizing the software’s ability to support multimodal/multimedia publishing. In the meantime, the [Prepare and Add Galley Files section of Learning OJS 3.4](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#prepare-and-add-galley-files) may be helpful for those looking for detailed information about these formats.
+PKP is currently working to prepare guidance on creating these types of files and maximizing the software’s ability to support multimodal/multimedia publishing. In the meantime, the [Prepare and Add Galley Files section of Learning OJS 3.4](https://docs.pkp.sfu.ca/learning-ojs/3.4/en/production-publication#prepare-and-add-galley-files) may be helpful for those looking for detailed information about these formats.
 
 
 ### Add Galley Files

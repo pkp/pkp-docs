@@ -7,7 +7,7 @@ showPageTOC: true
 
 Decisions about where and how to host your multimedia content will directly impact how the content displays on the article page and is made available to users, so choose carefully. There are several common scenarios that occur in OJS, that are explored in the section below.
 
-Prior to embarking on creating multimodal content, Users also should be familiar with how [galley files operate within OJS](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#prepare-and-add-galley-files).You can also consult with the [Learning OJS guide](https://docs.pkp.sfu.ca/learning-ojs/)  [Linking to Preparing and Adding Galley files](https://docs.pkp.sfu.ca/learning-ojs/editorial-workflow/en/production)
+Prior to embarking on creating multimodal content, Users also should be familiar with how [galley files operate within OJS](https://docs.pkp.sfu.ca/learning-ojs/3.4/en/production-publication#prepare-and-add-galley-files). You can also consult with the [Learning OJS guide](https://docs.pkp.sfu.ca/learning-ojs/)  [Linking to Preparing and Adding Galley files](https://docs.pkp.sfu.ca/learning-ojs/editorial-workflow/en/production)
 
 ## Multimodal galleries as standalone galleys
 

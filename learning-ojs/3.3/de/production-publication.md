@@ -656,19 +656,19 @@ OJS ist derzeit für ein traditionelles Veröffentlichungsmodell konzipiert, bei
 
 ### Aktuelle Ausgabe für kontinuierliches Publizieren verwenden
 
-- Erstelle eine [neue Ausgabe](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#create-issue) (englischsprachig). Ausgaben können mit einem Titel versehen werden. Es wird empfohlen, einen Titel zu verwenden, der den fortlaufenden Charakter der Ausgabe verdeutlicht.
+- Erstelle eine [neue Ausgabe](https://docs.pkp.sfu.ca/learning-ojs/3.3/en/production-publication#create-issue) (englischsprachig). Ausgaben können mit einem Titel versehen werden. Es wird empfohlen, einen Titel zu verwenden, der den fortlaufenden Charakter der Ausgabe verdeutlicht.
 - Veröffentlichen Sie die neue Ausgabe: Es ist zwar möglich, eine Ausgabe mit 0 Artikeln zu veröffentlichen, aber eine leere Ausgabe kann für die Leser/innen verwirrend sein. Wir empfehlen, die neue Ausgabe zu veröffentlichen, nachdem mindestens ein Artikel zugewiesen wurde.
 - Wenn der nächste Artikel fertig ist, ordnen Sie ihn der **Aktuellen Ausgabe** zu. Dieser Artikel wird dann sofort auf der Seite der aktuellen Ausgabe veröffentlicht. Wenn Sie DOIs verwenden, stellen Sie sicher, dass Sie die Aktion **DOI zuweisen** vor der Veröffentlichung vornehmen. Wenn Ihre DOI-Registrierung nicht automatisiert ist, registrieren Sie Ihren neuesten DOI manuell.
 - Bitte beachten Sie, dass die Standard-DOI-Muster auf der Grundlage von Heftnummern erstellt werden:
   - Wenn Sie vorhaben, ein DOI-Suffix auf der Grundlage der Band-/Ausgabennummerierung zu erzeugen, ändern Sie die Band-/Ausgabennummer später nicht.
   - Wenn Sie beabsichtigen, die Nummerierung der Jahrgänge/Ausgaben zu ändern, generieren Sie kein Suffix unter Verwendung der Standardmuster. Erzeugen Sie stattdessen ein benutzerdefiniertes Muster. Siehe Dokumentation zur [DOI Konfigurierung](https://docs.pkp.sfu.ca/doi-plugin/en/) (englischsprachig) für weitere Details.
-- Nachdem die aktuelle Ausgabe abgeschlossen ist, möchten Sie diese möglicherweise nach der Standard-Namenskonvention der Zeitschrift umbenennen (z. B. Bd. 2, Nr. 5), indem Sie die [Ausgabe bearbeiten](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#edit-issue).
+- Nachdem die aktuelle Ausgabe abgeschlossen ist, möchten Sie diese möglicherweise nach der Standard-Namenskonvention der Zeitschrift umbenennen (z. B. Bd. 2, Nr. 5), indem Sie die [Ausgabe bearbeiten](https://docs.pkp.sfu.ca/learning-ojs/3.3/en/production-publication#edit-issue).
 - Wenn Sie nur den Titel der Ausgabe geändert haben:
   - Dieses Feld wird nicht in CrossRef, DOAJ oder PubMed exportiert, aber es wird für DataCite verwendet. Wenn Sie DataCite verwenden, denken Sie daran, diesen Datensatz zu aktualisieren, indem Sie die Metadaten über das DataCite-Plugin erneut einreichen.
 - Wenn Sie das Plugin [Citation Style Language](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#citation-style-language-plugin) in Ihrer Zeitschrift aktiviert haben, sollten Sie dieses Plugin deaktivieren, da Sie aufgrund der sich ändernden Ausgabenummern falsche Zitate im Block „How to Cite“ in Ihren Artikeln haben werden.
-- Erwägen Sie die [Versionierung von Artikeln](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#versioning-of-articles) zu verwenden, wenn Sie die Vorabversion des Artikels veröffentlichen möchten. Wenn die endgültige Version fertig ist, erstellen Sie eine neue Version und veröffentlichen Sie diese.
+- Erwägen Sie die [Versionierung von Artikeln](https://docs.pkp.sfu.ca/learning-ojs/3.3/en/production-publication#versioning-of-articles) zu verwenden, wenn Sie die Vorabversion des Artikels veröffentlichen möchten. Wenn die endgültige Version fertig ist, erstellen Sie eine neue Version und veröffentlichen Sie diese.
 
-Da neue Artikel sofort veröffentlicht werden, kontrollieren Sie die Metadaten und Fahnen auf Korrektheit, indem Sie die [Vorschaufunktion](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#preview-issue-and-articles) des Artikels verwenden.
+Da neue Artikel sofort veröffentlicht werden, kontrollieren Sie die Metadaten und Fahnen auf Korrektheit, indem Sie die [Vorschaufunktion](https://docs.pkp.sfu.ca/learning-ojs/3.3/en/production-publication#preview-issue-and-articles) des Artikels verwenden.
 
 ### Forthcoming-Plugin für kontinuierliches Publizieren
 

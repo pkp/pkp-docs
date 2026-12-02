@@ -201,7 +201,7 @@ Books can be published on your public OMP press site in a variety of formats, in
 
 The publication files must be prepared outside of OMP by a typesetter, graphic designer, or layout editor.
 
-[Learning OJS 3.3](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication) has information on how to prepare different formats of files for publication (referred to as “galley files” for journals).
+[Learning OJS 3.3](https://docs.pkp.sfu.ca/learning-ojs/3.3/en/production-publication) has information on how to prepare different formats of files for publication (referred to as “galley files” for journals).
 
 In the event that a user (i.e., designer or layout editor) does not have the proper permissions to upload files to the __Publication Formats__ on the __Publication tab__, final galley files can be uploaded under __Production Ready Files__.
 
@@ -211,7 +211,7 @@ Alternatively, they can also be uploaded in the __Publication Formats__ in Publi
 
 #### Contacting Author
 
-If your press will be sending proofs to the author for approval, you can use the Notify function in the Participants tab. See [Learning OJS - Production and Publication](/learning-ojs/en/production-publication#contact-the-author) for more details.
+If your press will be sending proofs to the author for approval, you can use the Notify function in the Participants tab. See [Learning OJS - Production and Publication](/learning-ojs/3.3/en/production-publication#contact-the-author) for more details.
 
 ### Publication Tabs
 

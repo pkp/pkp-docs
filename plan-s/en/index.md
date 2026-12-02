@@ -252,7 +252,7 @@ Step by step instructions for registering and using the plugin are provided in t
 
 > Linking to data, code, and other research outputs that underlie the publication and are available in external repositories.
 
-Currently, OJS editors can add a link from an article to an externally hosted research data/code by adding a remote galley. The [Learning OJS guide](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#upload-a-multimedia-file-linked-from-an-external-site) explains how to do this for a video; the same process would apply to linking to an externally hosted dataset.
+Currently, OJS editors can add a link from an article to an externally hosted research data/code by adding a remote galley. The [Learning OJS guide](https://docs.pkp.sfu.ca/learning-ojs/3.4/en/production-publication#upload-a-multimedia-file-linked-from-an-external-site) explains how to do this for a video; the same process would apply to linking to an externally hosted dataset.
 
 ### Open citation data
 

@@ -74,9 +74,9 @@ It’s important to note that the metadata and galley files for review and publi
 
 Any publication files submitted by the author will be visible under the Galleys tab. Data sets and other supplementary files can be uploaded and published in any format in the Galleys tab, and it’s also possible to set the file label and language.
 
-For more information on the tabs and options available, please refer to the [Publication tabs section](/learning-ojs/en/production-publication#publication-tabs) of the Learning OJS guide.
+For more information on the tabs and options available, please refer to the [Publication tabs section](/learning-ojs/3.4/en/production-publication#publication-tabs) of the Learning OJS guide.
 
-For information about managing and posting metadata in multiple languages, see [Multilingual Submissions in Learning OJS 3](/learning-ojs/en/production-publication#multilingual-submissions).
+For information about managing and posting metadata in multiple languages, see [Multilingual Submissions in Learning OJS 3](/learning-ojs/3.4/en/production-publication#multilingual-submissions).
 
 The preprint status (indicating whether it has been submitted to or published in a journal) can be altered in the dropdown menu that becomes available by selecting the ‘Relations’ button. For more information on preprint status, please refer to the [Preprint Status section](#preprint-status) in this guide.
 
@@ -119,7 +119,7 @@ Please keep in mind that metadata that accurately and unambiguously describes th
 
 The Server Manager can view all past and current versions of a preprint in the ‘All Versions’ button, which becomes available next to the ‘Relations’ button and the preprint Status. The current version is displayed in gray and the other versions are in blue.
 
-For more information on versioning and editing a posted preprint, check the [Versioning of Articles](/learning-ojs/en/production-publication#versioning-of-articles) section of the Learning OJS guide.
+For more information on versioning and editing a posted preprint, check the [Versioning of Articles](/learning-ojs/3.4/en/production-publication#versioning-of-articles) section of the Learning OJS guide.
 
 It is currently not possible to withdraw a posted preprint. There are ongoing discussions to integrate an option for this for future release. In this case, it’s recommended that the Preprint Manager replace the existing PDF with a "placeholder" PDF indicating that it has been withdrawn and the reason.
 

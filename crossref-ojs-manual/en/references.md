@@ -23,7 +23,7 @@ As of OJS 3.1.2, it is possible to enable a reference linking plugin for Crossre
 7. Once you get a notification that the plugin is installed, click the submenu item **plugins**.
 8. Locate the Crossref Reference Linking Plugin and click the blue checkbox on the right to enable it.
 
-In order to have a consistent reference list for Crossref’s XML Export Plugin and Crossref Reference linking, the references must be enabled and required during submission. See [Learning OJS 3](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#extract-and-save-references) for information on how to do this.
+In order to have a consistent reference list for Crossref’s XML Export Plugin and Crossref Reference linking, the references must be enabled and required during submission. See [Learning OJS 3](https://docs.pkp.sfu.ca/learning-ojs/3.4/en/production-publication#extract-and-save-references) for information on how to do this.
 
 Once you have the plugin set up and have exported the article’s metadata to Crossref, you can insert the DOIs from Crossref back into the references:
 
