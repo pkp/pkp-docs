@@ -58,7 +58,12 @@ Plugins may have additional settings, or require configuration before they can b
 
 **Settings**: Appears to Journal Managers, Journal Editors with access to settings, and Site Administrators. Access the custom settings menu for the plugin. These settings will differ with each plugin.
 **Delete**: Only appears to Site Administrators. Remove the plugin from your site. The plugin can be reinstalled at any time from the Plugin Gallery.
-**Upgrade**: Only appears to Site Administrators. Automatically installs the newest version of the plugin if it is not already installed.
+**Upgrade**: Only appears to Site Administrators. Automatically installs the newest version of the plugin if it is not already installed. Allows you to upload plugins downloaded from GitHub. Although it is possible to update plugins in OJS by downloading the latest version from Github, it is possible that newer versions may not be compatible with your particular version of OJS/OMP/OPS, so it is generally recommended to upgrade plugins from the Plugin Gallery following the instructions below.
+
+To **upgrade already installed plugins directly from the software**, locate the plugin the Plugin Gallery. In the status column, the notice “Can be upgraded” appears when an update is available.  
+Click on the linked plugin name to open the information  window. Click the upgrade button if available and confirm that you wish to update the plugin. 
+A confirmation will appear after the upgrade completes successfully.
+
 
 
 ### Install an External Plugin {#external-plugins}
