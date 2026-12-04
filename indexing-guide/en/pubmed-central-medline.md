@@ -25,7 +25,7 @@ PMC is a full-text archive of biomedical and life sciences literature. Inclusion
 * Quality of files
 * Prompt response and resolution of data errors
 
-There is not currently an import/export feature in OJS that provides the full-text XML export needed to submit to PMC. You may choose to work with a commercial vendor to convert your documents to XML (many will also handle delivery to PMC and assist with correcting technical and editorial errors). Alternatively, see [Learning OJS 3: Production and Publication](/learning-ojs/en/production-publication#xml-files) for guidance on creating your own XML files.
+There is not currently an import/export feature in OJS that provides the full-text XML export needed to submit to PMC. You may choose to work with a commercial vendor to convert your documents to XML (many will also handle delivery to PMC and assist with correcting technical and editorial errors). Alternatively, see [Learning OJS 3: Production and Publication](/learning-ojs/3.4/en/production-publication#xml-files) for guidance on creating your own XML files.
 
 ## Medline
 

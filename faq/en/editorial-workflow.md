@@ -63,7 +63,7 @@ First, ensure that the galley file is uploaded into the correct location. Only f
 
 Whether or not the galley file links appear on the issue table of contents page depends on which component type the galley file is and how the component type has been configured. If the link is not appearing on the table of contents, it is probably because it is a component type that has been configured as Dependent or Supplementary.
 
-See the [Production and Publication chapter](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#galley-file-component-types) and [Workflow Settings chapter](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#components) in Learning OJS 3 for instructions on how to edit and configure component types so the galley file link will appear in the table of contents.
+See the [Production and Publication chapter](https://docs.pkp.sfu.ca/learning-ojs/3.4/en/production-publication#galley-file-component-types) and [Workflow Settings chapter](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#components) in Learning OJS 3 for instructions on how to edit and configure component types so the galley file link will appear in the table of contents.
 
 ## Why are the HTML galley files not being displayed or identified properly?
 

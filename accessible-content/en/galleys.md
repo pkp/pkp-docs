@@ -94,7 +94,7 @@ Remediating a document in PDF requires Adobe Acrobat Pro. For more details see t
 
 HTML is another popular galley format used by publishers. It offers more flexibility than PDF for adjusting to different screen sizes and accommodating multimedia. It has the potential to be more accessible than PDF as long as the document follows the [general principles of creating accessible content](./principles.md#headings-structure), such as structured headings, alt text, etc.
 
-For instructions on how to create and style HTML galleys, add multimedia content, and upload HTML galleys to OJS, see [Learning OJS 3: Production and Publication - HTML Files](/learning-ojs/en/production-publication#html-files).
+For instructions on how to create and style HTML galleys, add multimedia content, and upload HTML galleys to OJS, see [Learning OJS 3: Production and Publication - HTML Files](/learning-ojs/3.4/en/production-publication#html-files).
 
 ### XML
 
@@ -102,7 +102,7 @@ XML files have the potential to be very accessible. They contain extensible mark
 
 XML markup is structural and semantic, rather than having anything to do with how the text content should be presented, and the file can be processed automatically to create various formats. Many publishers use an “XML-first” publishing workflow, producing a master XML file that is used to generate HTML, PDF, EPUB, and other formats. This allows publishers to build in all accessibility features at the beginning of their workflow.
 
-For more information on XML publishing in OJS see [Learning OJS 3: Production and Publication - XML](/learning-ojs/en/production-publication#xml-files).
+For more information on XML publishing in OJS see [Learning OJS 3: Production and Publication - XML](/learning-ojs/3.4/en/production-publication#xml-files).
 
 The DAISY Digital Talking Book or DAISY XML is an XML-based e-book format that was developed by the DAISY Consortium as an accessible file format for people with print disabilities. It is a package of digital files that can include digital audio files, marked-up text files, synchronization files, and navigation files. Special DAISY players can play the audio, read the text using Text to Speech, and navigate through the book in an accessible way. [This tutorial](https://cynthiang.ca/2015/08/18/accessible-format-production-part-6-daisy-book/) explains how to make a DAISY Book.
 
@@ -112,7 +112,7 @@ Used commonly in eBook publishing, EPUB defines a means of representing, packagi
 
 Below are some resources for accessible EPUB creation:
 
-- [Learning OJS 3: Production and Publication - EPUB](/learning-ojs/en/production-publication#epub-files) - how to create EPUB galleys
+- [Learning OJS 3: Production and Publication - EPUB](/learning-ojs/3.4/en/production-publication#epub-files) - how to create EPUB galleys
 - [EPUB - the DAISY Consortium](https://daisy.org/activities/standards/epub/) - EPUB packages and accessibility
 - [Top tips for creating accessible EPUB 3 files](http://diagramcenter.org/54-9-tips-for-creating-accessible-epub-3-files.html) - tips from Diagram Center
 - [EPUB Validation Process](https://kb.daisy.org/publishing/docs/epub/validation/overview.html) - EPUB accessibility checkers

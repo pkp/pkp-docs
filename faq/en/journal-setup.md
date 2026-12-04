@@ -44,7 +44,7 @@ Every multi-journal site has a URL for a site-wide search at [yourdomain]/index/
 
 ## How can I use a continuous publishing model in OJS, where articles are published as soon as they are ready?
 
-See [Learning OJS 3 - Continuous Publishing & Early View](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#continuous-publishing--early-view) for more information.
+See [Learning OJS 3 - Continuous Publishing & Early View](https://docs.pkp.sfu.ca/learning-ojs/3.4/en/production-publication#continuous-publishing--early-view) for more information.
 
 ## How can I start using DOIs?
 
