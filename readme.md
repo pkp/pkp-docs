@@ -10,27 +10,23 @@ This repository is one of PKP's community spaces and all activities here are gui
 
 ## Usage
 
-[Install Ruby 2.1.0 or higher](https://www.ruby-lang.org/en/documentation/installation/) and install the bundler gem.
+[Install Node.js 18 or higher](https://nodejs.org/en/download/).
+
+Access the `pkp-docs` root folder and install the required NPM packages to build or serve the site.
 
 ```
-gem install bundler
-```
-
-Access the `pkp-docs` root folder and install Jekyll to build or serve the site.
-
-```
-bundle install
+npm install
 ```
 
 Serve the site locally.
 
 ```
-bundle exec jekyll serve
+npm start
 ```
 
 ## Orientation to file structure
 
-The index page's data is specified in `_data/index.yml`. Each app covered is specified under the `apps` property. OJS 3 looks like this:
+The index page's data is specified in `./src/_data/index.yml`. Each app covered is specified under the `apps` property. OJS 3 looks like this:
 
 ```
 - path: ojs3
@@ -54,11 +50,11 @@ The index page's data is specified in `_data/index.yml`. Each app covered is spe
 - `description` is a short description that will be placed below the title in the app's section
 - `cards` see below
 
-Each of the `cards` provides a `path` which points to markdown files in the `_includes/cards` directory. Each of these cards represents a resource card that will be added under that app, and you can use markdown to add links. See the next section.
+Each of the `cards` provides a `path` which points to markdown files in the `./src/_includes/cards` directory. Each of these cards represents a resource card that will be added under that app, and you can use markdown to add links. See the next section.
 
 ### Add a new resource
 
-Create a card under `_includes/cards/<app>/<your-new-resource-name>.md`. Give your card a title with three `###`:
+Create a card under `./src/_includes/cards/<app>/<your-new-resource-name>.md`. Give your card a title with three `###`:
 
 ```
 ### [Your resource title](http://link-to-resource.com)
@@ -88,12 +84,12 @@ Available in [Deutsch](/url).
 You can link between different versions of the same document. Below is an example using the `importing-exporting` document. First, prepare all versions of the document in directories like below. (Notice the latest version has no version number.)
 
 ```
-/importing-exporting/en
-/importing-exporting/2.0/en
-/importing-exporting/1.0/en
+./src/content/importing-exporting/en
+./src/content/importing-exporting/2.0/en
+./src/content/importing-exporting/1.0/en
 ```
 
-Then add an entry for the version in `/data/versions.yaml`:
+Then add an entry for the version in `./src/_data/versions.yml` (not that the paths are relative to `./src/content`, the content root):
 
 ```
 importing-exporting:
@@ -117,9 +113,9 @@ This should display a link to each version in the header of each `.md` file you'
 
 To create a new version of the document:
 
-1. Move the existing `/importing-exporting/en` to `/importing-exporting/<version>/en`.
-2. Move the new version into `/importing-exporting/en`.
-3. Update `/_data/versions.yaml` appropriately.
+1. Move the existing `./src/content/importing-exporting/en` to `./src/content/importing-exporting/<version>/en`.
+2. Move the new version into `./src/content/importing-exporting/en`.
+3. Update `./src/_data/versions.yml` appropriately.
 
 The base URL, `/<any-book>/en`, should always be the current version so that any internal or external links always point to the most up-to-date resource.
 
@@ -158,10 +154,10 @@ npm install -g redoc-cli
 From the root directory of the docs repository, run the following command to build the docs.
 
 ```
-redoc-cli bundle ~/3.3.json --options=.redoc.json --output=dev/api/ojs/3.3.html
+redoc-cli bundle ~/3.3.json --options=.redoc.json --output=public/dev/api/ojs/3.3.html
 ```
 
-Then add a link to the new file in the [API Guide](./dev/api/index.md) and the [card](./_includes/cards/dev/rest-api.md).
+Then add a link to the new file in the [API Guide](./src/content/dev/api/index.md) and the [card](./src/_includes/cards/dev/rest-api.md).
 
 ## Generate Database References
 
@@ -170,7 +166,7 @@ The database references are generated with [SchemaSpy](https://schemaspy.org/). 
 Once the documentation is generated, move the whole directory into the docs hub. For example, if the documentation is for OJS 3.5, run the following command to move it to the correct directory in the docs hub:
 
 ```
-mv <schema-spy-output-dir> <docs-hub>/dev/database/ojs/3.5
+mv <schema-spy-output-dir> <docs-hub>/public/dev/database/ojs/3.5
 ```
 
-Add a link to the documentation from `/dev/database/index.md`.
+Add a link to the documentation from `./src/content/dev/database/index.md`.

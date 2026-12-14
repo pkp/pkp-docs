@@ -1,6 +1,5 @@
 {
   "name": "pkp-docs",
-  "version": "1.0.0",
   "description": "The repository for generating PKP's documentation hub.",
   "homepage": "https://github.com/pkp/pkp-docs#readme",
   "bugs": {
@@ -16,18 +15,19 @@
   "main": "eleventy.config.js",
   "scripts": {
     "build": "rimraf _site && eleventy",
-    "start": "rimraf _site && eleventy --serve",
+    "start": "rimraf _site && eleventy --serve --quiet",
     "test": "node --test"
   },
   "dependencies": {
-    "@11ty/eleventy": "^3.1.0",
-    "@11ty/eleventy-navigation": "^1.0.5",
-    "@zachleat/heading-anchors": "^1.1.0",
-    "@zachleat/table-of-contents": "^2.2.0",
-    "markdown-it-attrs": "^5.0.1",
-    "sass": "^1.109.0"
+    "@11ty/eleventy": "^3.0.0",
+    "@11ty/eleventy-navigation": "^1.0.0",
+    "@zachleat/heading-anchors": "^1.0.0",
+    "@zachleat/table-of-contents": "^2.0.0",
+    "markdown-it-attrs": "^5.0.0",
+    "sass": "^1.0.0",
+    "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "rimraf": "^6.1.4"
+    "rimraf": "^6.0.0"
   }
 }

@@ -3,6 +3,7 @@ import { HtmlBasePlugin, IdAttributePlugin, RenderPlugin } from '@11ty/eleventy'
 import eleventyNavigationPlugin from '@11ty/eleventy-navigation';
 import markdownItAttrs from 'markdown-it-attrs';
 import * as sass from "sass";
+import YAML from "yaml";
 
 /**
  * @param {import("@11ty/eleventy").UserConfig} eleventyConfig An instance of Eleventy's UserConfig class.
@@ -40,7 +41,10 @@ export default function eleventy($config) {
   $config.addPassthroughCopy("src/favicon.ico");
 
   // Enable markdown-it-attrs support.
- 	$config.amendLibrary("md", (mdLib) => mdLib.use(markdownItAttrs));
+  $config.amendLibrary("md", (mdLib) => mdLib.use(markdownItAttrs));
+
+  // Enable YAML data file support.
+  $config.addDataExtension("yml", (contents) => YAML.parse(contents));
 
   // Add SCSS compilation.
   $config.addTemplateFormats("scss");
