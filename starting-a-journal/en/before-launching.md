@@ -108,7 +108,7 @@ See further information on [Article Processing Charges (APCs)](https://docs.pkp.
 ### Publication frequency
 
 Consider how often the journal will publish - how many new issues do you intend to publish each year? Will you have submission deadlines or accept submissions on a rolling basis? 
-If you plan to use a continuous publishing model where new content is published as it is ready (instead of waiting for a scheduled issue), see the instructions in [Continuous Publishing and Early View](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#continuous-publishing--early-view).
+If you plan to use a continuous publishing model where new content is published as it is ready (instead of waiting for a scheduled issue), see the instructions in [Continuous Publishing and Early View](https://docs.pkp.sfu.ca/learning-ojs/3.4/en/production-publication#continuous-publishing--early-view).
 
 ### Review policies and practices
 

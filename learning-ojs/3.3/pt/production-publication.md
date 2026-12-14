@@ -657,13 +657,13 @@ OJS é atualmente projetado para um modelo de publicação tradicional, em que o
 * Note que padrões DOI padrão são gerados usando números de edções:
      * Se você planeja gerar um sufixo do DOI com base na numeração vol/edição, não mude a questão mais tarde.
      * Se você pretende alterar a numeração de edições, não gere um sufixo usando os valores padrão. Escolha gerar um padrão personalizado em vez disso. Veja [ documentação de Configuração DOI ](https://docs.pkp.sfu.ca/doi-plugin/en/) para mais detalhes.
-* Depois que a edição atual for concluída, você pode querer renomeá-la de acordo com a convenção de nome padrão (e. g., Volume 2, Edição 5), indo para [Editar](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#edit-issue).
+* Depois que a edição atual for concluída, você pode querer renomeá-la de acordo com a convenção de nome padrão (e. g., Volume 2, Edição 5), indo para [Editar](https://docs.pkp.sfu.ca/learning-ojs/3.3/en/production-publication#edit-issue).
 * Se você mudou apenas o Título da edição:
     * Este campo não é exportado para CrossRef, DOAJ ou PubMed, mas é usado para DataCite. Se você usar DataCite, lembre-se de atualizar esse registro reenviando metadados através do plugin DataCite.
 * Se você ativou [o plugin de Idioma do Estilo de Citação](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#citation-style-language-plugin) no seu diário, este plugin deve ser desativado, pois você terá citações incorretas no bloco "Como Citar" de seus artigos devido à alteração de números de issues.
-* Considere o uso do recurso [recurso de versionamento de artigo](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#versioning-of-articles) para publicar a versão inicial da visualização antecipada do artigo. Quando a versão final estiver pronta, crie uma Nova Versão e a publique.
+* Considere o uso do recurso [recurso de versionamento de artigo](https://docs.pkp.sfu.ca/learning-ojs/3.3/en/production-publication#versioning-of-articles) para publicar a versão inicial da visualização antecipada do artigo. Quando a versão final estiver pronta, crie uma Nova Versão e a publique.
 
-Uma vez que novos artigos serão publicados imediatamente, criar etapas de verificação no seu fluxo de trabalho usando o artigo [Pré-visualize recursos](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#preview-issue-and-articles) para verificar se há metadados e galerias precisas.
+Uma vez que novos artigos serão publicados imediatamente, criar etapas de verificação no seu fluxo de trabalho usando o artigo [Pré-visualize recursos](https://docs.pkp.sfu.ca/learning-ojs/3.3/en/production-publication#preview-issue-and-articles) para verificar se há metadados e galerias precisas.
 
 ### Use o Plugin Forthcoming - para Publicação Contínua
 

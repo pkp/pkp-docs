@@ -94,7 +94,7 @@ A correção de um documento em PDF requer o Adobe Acrobat Pro. Para mais detalh
 
 HTML é outro formato popular de publicação usado por editores. Ele oferece mais flexibilidade que o PDF para se ajustar a diferentes tamanhos de tela e permitir o uso de multimídia. Tem o potencial de ser mais acessível que o PDF, desde que o documento siga os [princípios gerais de criação de conteúdo acessível](./principles.md#strutura-de-cabeçalhos-de-seções), como cabeçalhos estruturados, uso de texto alternativo etc.
 
-Para instruções sobre como criar e aplicar formatação acessível em documentos HTML, adicionar conteúdo multimídia e enviar composições HTML para publicação no OJS, consulte [Aprendendo o OJS 3 - Capítulo 15: Produção e publicação - Documentos HTML](/learning-ojs/en/production-publication#html-files).
+Para instruções sobre como criar e aplicar formatação acessível em documentos HTML, adicionar conteúdo multimídia e enviar composições HTML para publicação no OJS, consulte [Aprendendo o OJS 3 - Capítulo 15: Produção e publicação - Documentos HTML](/learning-ojs/3.4/en/production-publication#html-files).
 
 ### XML
 
@@ -102,7 +102,7 @@ Arquivos XML tem o potencial de serem muito acessíveis. Eles contêm marcação
 
 A marcação XML é estrutural e semântica, em vez de ter qualquer relação com a forma como o conteúdo do texto deve ser apresentado, e o arquivo pode ser processado automaticamente para criar vários formatos. Muitos editores usam um fluxo de trabalho de publicação “primeiro em XML”, produzindo um arquivo XML mestre que é usado para gerar HTML, PDF, EPUB e outros formatos. Isso permite que os editores incluam todos os recursos de acessibilidade no início de seu fluxo de trabalho.
 
-Para mais informações sobre a publicação de XML no OJS, consulte [Aprendendo o OJS 3: Produção e Publicação - XML](/learning-ojs/en/production-publication#xml-files).
+Para mais informações sobre a publicação de XML no OJS, consulte [Aprendendo o OJS 3: Produção e Publicação - XML](/learning-ojs/3.4/en/production-publication#xml-files).
 
 O DAISY Digital Talking Book ou DAISY XML é um formato de livro eletrônico baseado em XML que foi desenvolvido pelo Consórcio DAISY como um formato de arquivo acessível para pessoas com deficiências para a leitura de impressos. É um pacote de arquivos digitais que pode incluir arquivos de áudio digital, arquivos de texto marcados, arquivos de sincronização e arquivos de navegação. Aplicativos especiais DAISY podem reproduzir o áudio, ler o texto usando Text to Speech (de Texto para Fala) e navegar pelo livro de uma forma acessível. [Este tutorial](https://cynthiang.ca/2015/08/18/accessible-format-production-part-6-daisy-book/) explica como fazer um livro DAISY.
 
@@ -112,7 +112,7 @@ Usado comumente na publicação de e-books, o EPUB define um meio de representar
 
 A seguir apresentamos alguns recursos para a criação de EPUB acessível:
 
-- [Aprendendo OJS 3: Produção e Publicação - EPUB](/learning-ojs/en/production-publication#epub-files) - como criar composições EPUB
+- [Aprendendo OJS 3: Produção e Publicação - EPUB](/learning-ojs/3.4/en/production-publication#epub-files) - como criar composições EPUB
 - [EPUB - o Consórcio DAISY](https://daisy.org/activities/standards/epub/) - pacotes EPUB e acessibilidade
 - [Principais dicas para criar arquivos EPUB 3 acessíveis](http://diagramcenter.org/54-9-tips-for-creating-accessible-epub-3-files.html) - dicas do Diagram Center
 - [Processo de validação EPUB](https://kb.daisy.org/publishing/docs/epub/validation/overview.html) - verificadores de acessibilidade EPUB

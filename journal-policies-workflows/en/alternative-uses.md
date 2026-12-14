@@ -40,11 +40,11 @@ PKP froze development of Open Conference Systems (OCS), our original conference 
 Some considerations for publishing conference proceedings include:
 
 - Will you use OJS for peer review and editing of the conference proceedings, or just the final publication? See “Using OJS for publishing only” if you don’t plan to use the editorial workflow.
-- Will you publish video or audio recordings of the sessions, or just conference papers and / or PowerPoints? See our [OJS documentation on publishing multimedia files](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#multimedia-files) for information about publishing audio and video.
+- Will you publish video or audio recordings of the sessions, or just conference papers and / or PowerPoints? See our [OJS documentation on publishing multimedia files](https://docs.pkp.sfu.ca/learning-ojs/3.4/en/production-publication#multimedia-files) for information about publishing audio and video.
 - You may need to modify labels in the journal to indicate that the site is for a “conference” rather than a “journal.” You can use the [Custom Locale Plugin](https://docs.pkp.sfu.ca/translating-guide/en/customize-locale) to make customizations to the text displayed in the journal site.
 
 ## Continuous publishing
 
 OJS is currently designed for a traditional publishing model where articles are published in issues. However, continuous publishing is a popular alternative way to publish scholarly research, in which articles are published as they are ready. You can use a continuous publishing model within OJS.
 
-For information about setting up your journal for continuous publishing, see [Learning OJS > Production and Publication > Continuous Publishing](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#continuous-publishing)
+For information about setting up your journal for continuous publishing, see [Learning OJS > Production and Publication > Continuous Publishing](https://docs.pkp.sfu.ca/learning-ojs/3.4/en/production-publication#continuous-publishing)

@@ -9,7 +9,7 @@ Crossmark gives Crossref members the ability to add a clickable widget to their 
 
 As mentioned, while there is no plugin currently available for Crossmark it can still be used with a few modifications. This section outlines the steps to get this service setup for your journal and provides references on how other users have made these modifications.
 
-_Note: The new versioning feature in OJS 3.2 may impact this, please see the [Production and Publication chapter](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#versioning-of-articles) of Learning OJS 3 to learn more about versioning._
+_Note: The new versioning feature in OJS 3.2 may impact this, please see the [Production and Publication chapter](https://docs.pkp.sfu.ca/learning-ojs/3.4/en/production-publication#versioning-of-articles) of Learning OJS 3 to learn more about versioning._
 
 The minimum requirement for Crossmark metadata is:
 

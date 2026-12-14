@@ -218,9 +218,8 @@ Student journals can be promoted through departmental websites, mailing lists, c
 Here are a few **strategies used by student journal editors to promote their content**:
 * Use OJS’s social media plugins, such as the [Shariff plugin](https://github.com/ojsde/shariff) to add social media sharing buttons to article landing pages, sidebar or footer.
 * When sharing articles, encourage authors to use DOIs, for consistency and tracking.
-* Create and publicize brief video abstracts. See [Learning OJS guide for instructions on publishing multimedia](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#prepare-and-add-galley-files).
+* Create and publicize brief video abstracts. See [Learning OJS guide for instructions on publishing multimedia](https://docs.pkp.sfu.ca/learning-ojs/3.4/en/production-publication#prepare-and-add-galley-files).
 * Host open webinars for each published issue with authors invited to talk about their work.
 * Host a regular conference that both helps create an audience and generate a steady flow of submissions.
 * Manage journal’s presence on or invite authors to post their articles on ResearchGate and Academia.edu.
-* Run a social media group that attracts an audience by sharing research, job, and volunteering opportunities in the field. 
-
+* Run a social media group that attracts an audience by sharing research, job, and volunteering opportunities in the field.
