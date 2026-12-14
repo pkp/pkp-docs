@@ -1,0 +1,33 @@
+{
+  "name": "pkp-docs",
+  "version": "1.0.0",
+  "description": "The repository for generating PKP's documentation hub.",
+  "homepage": "https://github.com/pkp/pkp-docs#readme",
+  "bugs": {
+    "url": "https://github.com/pkp/pkp-docs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pkp/pkp-docs.git"
+  },
+  "license": "CC-BY-4.0",
+  "author": "Public Knowledge Project <pkpinfo@sfu.ca>",
+  "type": "module",
+  "main": "eleventy.config.js",
+  "scripts": {
+    "build": "rimraf _site && eleventy",
+    "start": "rimraf _site && eleventy --serve",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.0",
+    "@11ty/eleventy-navigation": "^1.0.5",
+    "@zachleat/heading-anchors": "^1.1.0",
+    "@zachleat/table-of-contents": "^2.2.0",
+    "markdown-it-attrs": "^5.0.1",
+    "sass": "^1.109.0"
+  },
+  "devDependencies": {
+    "rimraf": "^6.1.4"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "layout": "layouts/book",
+  "permalink": "{{ page.filePathStem | replace: '/content/', '' | replace: 'index', '' }}/"
+}

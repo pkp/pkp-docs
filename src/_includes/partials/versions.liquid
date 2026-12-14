@@ -1,0 +1,18 @@
+{% if versions %}
+	<nav class="versions" aria-label="{{ site.versionsLabel }}">
+		<h2 class="-screenReader">{{ site.versionsLabel }}</h2>
+		<ul class="versions__list">
+			{% for v in versions %}
+				<li class="versions__item">
+    				{% assign v_slug = v[0] | slugify %}
+    				{% assign version_slug = version | slugify %}
+					{% if v_slug == version_slug %}
+						<span class="version version--current" aria-current="page">{{ v[0] }}</span>
+					{% else %}
+						<a href="{{ v[1] }}" class="version">{{ v[0] }}</a>
+					{% endif %}
+				</li>
+			{% endfor %}
+		</ul>
+	</nav>
+{% endif %}

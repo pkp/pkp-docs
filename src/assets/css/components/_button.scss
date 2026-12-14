@@ -1,0 +1,20 @@
+@use "../variables";
+
+.button {
+	display: inline-block;
+	padding: 0.5em 1em;
+	border: 2px solid variables.$link;
+	border-radius: variables.$radius;
+	line-height: 1.5em;
+	color: variables.$link;
+	background: transparent;
+	box-shadow: 0 1px 0 variables.$link;
+	text-align: center;
+	text-decoration: none;
+
+	&:hover,
+	&:focus {
+		background: variables.$link;
+		color: variables.$text-on-dark;
+	}
+}

@@ -1,0 +1,7 @@
+<header class="siteHeader siteHeader--hub">
+	<h1 class="-screenReader">{{ title }}</h1>
+	<a class="siteHeader__logo" href="/">
+		<img src="/assets/img/logo-on-white.png" alt="{{ site.logoAltText }}" class="siteHeader__logoImage">
+	</a>
+	<div class="siteHeader__about">{{ site.siteAbout | renderContent: 'md' }}</div>
+</header>

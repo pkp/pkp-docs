@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en-US">
+	{% include 'partials/hub/head' %}
+	<body>
+		{% include 'partials/hub/header' %}
+		<main>
+		    {% include 'partials/hub/hero' %}
+			{% for app in cards[cardGroup] %}
+			{% if not cardPaths or cardPaths contains app.path %}
+            {% include 'partials/hub/app' with app %}
+            {% endif %}
+            {% endfor %}
+			{% include 'partials/hub/callOut--forum' %}
+		</main>
+		{% include 'partials/hub/footer' %}
+		<script type="text/javascript">{% include 'js/smoothScrolling.js' %}</script>
+		{% include 'partials/analytics' %}
+	</body>
+</html>
