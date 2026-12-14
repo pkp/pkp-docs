@@ -1,0 +1,24 @@
+name: Eleventy CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v7
+    - uses: actions/setup-node@v7
+      with:
+        node_version: 26
+        cache: npm
+    - name: Install dependencies and build siet
+      run: |
+        npm ci
+        npm run build
