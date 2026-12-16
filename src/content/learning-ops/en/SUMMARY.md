@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [About OPS 3.5](.)
+* [About OPS 3.5](./index.md)
   * [OPS Features](./#ops-features)
   * [Install and Upgrade](./#install-upgrade)
   * [Preprint Terminology](./#terms)

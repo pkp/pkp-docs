@@ -1,6 +1,6 @@
-# Sisällys
+## Sisällys
 
-* [Alkusanat](.)
+* [Alkusanat](./index.md)
 * [Luku 1: Esittely](./introduction.md)
 * [Luku 2: Asentaminen ja päivittäminen](./installing-upgrading.md)
 * [Luku 3: Käyttäjätilit](./user-accounts.md)

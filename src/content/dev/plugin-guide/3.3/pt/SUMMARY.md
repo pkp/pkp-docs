@@ -1,6 +1,6 @@
-# Índice
+## Índice
 
-* [Introdução](.)
+* [Introdução](./index.md)
 * [Começando](./getting-started)
 * [Categorias de Plugins](./categories)
   * [Blocos](./categories#blocks)
@@ -14,7 +14,7 @@
 * [Configurações do Plugin](./settings)
 * [Lançar um Plugin](./release)
 * [Exemplos](./examples)
-  * [Modelo de plugin](https://github.com/pkp/pluginTemplate){:target="_blank"}
+  * [Modelo de plugin](./https://github.com/pkp/pluginTemplate){:target="_blank"}
   * [Adicionar Estilos e Scripts](./examples-styles-scripts)
   * [Contexto e Site](./examples-context-site)
   * [Obter Dados](./examples-get-data)

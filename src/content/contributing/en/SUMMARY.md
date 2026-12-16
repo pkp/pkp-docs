@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Introduction](.)
+* [Introduction](./index.md)
 * [Contribute](./contribute.md)
   * [Ways to Contribute](./contribute.md#ways-to-contribute)
   * [Find a Documentation Task](./contribute.md#find-a-documentation-task)

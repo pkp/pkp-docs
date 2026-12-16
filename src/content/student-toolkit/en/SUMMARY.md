@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Introduction](.)
+* [Introduction](./index.md)
 * [Getting started](./getting-started.md)
   * [PKP School](./getting-started.md#pkp-school)
 * [Open Journal Systems](./ojs.md)

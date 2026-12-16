@@ -1,6 +1,7 @@
-# Tabella dei contenuti
 
-* [Prefazione](.)
+## Tabella dei contenuti
+
+* [Prefazione](./index.md)
 * [Introduzione](./introduction.md)
 * [Principi generali per la creazione di contenuti accessibili](./principles.md)
   * [Testo alternativo per le immagini](./principles.md#alt-text)

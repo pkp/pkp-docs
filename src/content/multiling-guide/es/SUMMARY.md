@@ -1,6 +1,5 @@
-# Índice
-
-* [Introducción](.)
+## Índice
+* [Introducción](./index.md)
 * [Estrategia y planificación](./planning.md)
   * [Consideraciones iniciales](./planning.md#considerations)
 * [Instalar, habilitar y configurar los idiomas](./locales.md)

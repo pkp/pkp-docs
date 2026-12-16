@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Introduction](.)
+* [Introduction](./index.md)
 * [Strategy & Planning](./planning.md)
   * [Initial Considerations](./planning.md#considerations)
 * [Installing, Enabling, and Configuring Locales](./locales.md)

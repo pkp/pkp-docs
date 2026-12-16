@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Prefacio](.)
+* [Prefacio](./index.md)
 * [Capítulo 1: Introducción](./introduction.md)
   * [Antecedentes](./introduction.md#antecedentes)
   * [Características de OJS](./introduction.md#características-de-ojs)

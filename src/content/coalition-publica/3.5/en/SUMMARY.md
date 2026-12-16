@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Coalition Publica OJS Integration Guide](.)
+* [Coalition Publica OJS Integration Guide](./index.md)
 * [Requirements](./requirements.md)
 * [Initial Setup](./initial-setup.md)
    * [Site Administrator Steps](./initial-setup.md#site-admin)

@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Introduction](.)
+* [Introduction](./index.md)
 * [Before Launching Your Journal](./before-launching.md)
   * [Establish key information about your journal](./before-launching.md#establish-key-information-about-your-journal)
   * [Establish journal policies](./before-launching.md#establish-journal-policies)

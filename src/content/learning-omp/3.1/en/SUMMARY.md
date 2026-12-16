@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Preface](.)
+* [Preface](./index.md)
 * [Introduction](./introduction.md)
 * [Installing and Upgrading](./install-upgrade.md)
   * [Download](./install-upgrade.md#download)

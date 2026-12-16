@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Preface](.)
+* [Preface](./index.md)
 * [Introduction](./introduction.md)
   * [OMP 3.2 Features](./introduction.md#omp-32-features)
 * [Installing and Upgrading](./install-upgrade.md)

@@ -1,6 +1,6 @@
-# Zusammenfassung
+## Zusammenfassung
 
-* [Vorwort](.)
+* [Vorwort](./index.md)
 * [Einleitung](./introduction.md)
   * [Hintergrund](./introduction.md#background)
   * [OJS-Funktionen](./introduction.md#ojs-features)

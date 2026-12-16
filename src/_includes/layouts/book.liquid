@@ -42,10 +42,12 @@
 				<div id="sidebar" class="book__sidebar">
 					<div class="book__summary">
 						{% if generateHeadingToc %}
-						<table-of-contents></table-of-contents>
+						<table-of-contents>{{ content | toc }}</table-of-contents>
 						{% elsif isBookIndex != true %}
 						    {% assign summaryPath = page.inputPath | split: '/' | pop | push: 'SUMMARY.md' | join: '/' %}
-							{% renderFile summaryPath %}
+							{% capture summary %}{% renderFile summaryPath %}{% endcapture %}
+							{% assign base = page.filePathStem | replace: '/content', '' | split: '/' | pop | push: '' | join: '/' %}
+							{{ summary | replace: './', base | replace: '.md', '/' }}
 						{% endif %}
 					</div>
 					<div class="book__backToHub">

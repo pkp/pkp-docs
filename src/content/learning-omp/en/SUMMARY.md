@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Introduction](.)
+* [Introduction](./index.md)
   * [Features](./#omp-3-features)
   * [Install and Upgrade](./#install-and-upgrade)
 * [Setting up and Maintaining Your Press](./press-setup.md)

@@ -1,6 +1,7 @@
-# Resumo
 
-* [Introdução](.)
+## Resumo
+
+* [Introdução](./index.md)
 * [Começando](./getting-started)
 * Architecture
   * [Ciclo de vida da solicitação](./architecture-request)

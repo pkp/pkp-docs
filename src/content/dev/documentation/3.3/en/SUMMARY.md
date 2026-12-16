@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Introduction](.)
+* [Introduction](./index.md)
 * [Getting Started](./getting-started)
 * [Architecture](./architecture)
   * [Request Lifecycle](./architecture-request)

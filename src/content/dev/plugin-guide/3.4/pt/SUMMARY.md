@@ -1,6 +1,6 @@
-# Sumário
+## Sumário
 
-* [Introdução](.)
+* [Introdução](./index.md)
 * [Começando](./getting-started)
 * Categorias de Plugins
   * Blocos
@@ -14,7 +14,7 @@
 * [Configurações do Plugin](./settings)
 * [Lançar um Plugin](./release)
 * [Exemplos](./examples)
-  * [Modelo de plugin](https://github.com/pkp/pluginTemplate)
+  * [Modelo de plugin](./https://github.com/pkp/pluginTemplate)
   * [Adicionar Estilos e Scripts](./examples-styles-scripts)
   * [Contexto e Site](./examples-context-site)
   * [Obter Dados](./examples-get-data)

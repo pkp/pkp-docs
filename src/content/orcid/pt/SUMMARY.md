@@ -1,6 +1,6 @@
-# Sumário
+## Sumário
 
-- [Introdução](.)
+- [Introdução](./index.md)
 - [Sobre o Plugin ORCID](./introduction.md)
 - [Configurar o Plugin](./installation-setup.md)
 - [Usando o Plugin](./using-plugin.md)

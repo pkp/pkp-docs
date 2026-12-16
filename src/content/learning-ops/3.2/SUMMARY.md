@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Preface](.)
+* [Preface](./index.md)
 * [Introduction](./introduction)
   * [OPS Features](./introduction#ops-features)
   * [OPS Uses](./introduction#ops-uses)

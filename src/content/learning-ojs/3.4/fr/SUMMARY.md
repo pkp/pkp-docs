@@ -1,6 +1,5 @@
-# Sommaire
-
-- [Préface](.)
+## Sommaire
+- [Préface](./index.md)
 - [Introduction](./introduction.md)
   - [Contexte](./introduction.md#contexte)
   - [Fonctionnalités OJS](./introduction.md#fonctionnalités-ojs)

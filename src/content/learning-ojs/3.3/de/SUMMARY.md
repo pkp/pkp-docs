@@ -1,6 +1,8 @@
+
+
 ## Inhaltsverzeichnis
 
-- [Vorwort](.)
+- [Vorwort](./index.md)
 - [Über Open Journal Systems (OJS)](./about-ojs.md)
   - [Hintergrund](./about-ojs.md#background)
   - [OJS-Funktionen](./about-ojs.md#ojs-features)
@@ -40,7 +42,7 @@
   - [Artikel](./statistics.md#articles)
   - [Redaktionelle Aktivitäten](./statistics.md#editorial-activity)
   - [Benutzer/innen](./statistics.md#users)
-  - [Berichtserstellung](statistics.md#report-generator)
+  - [Berichtserstellung](./statistics.md#report-generator)
 - [Werkzeug](./tools.md)
   - [Import/Export](./tools.md#importexport)
   - [Rechte](./tools.md#permissions)

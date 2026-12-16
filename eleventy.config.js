@@ -2,6 +2,7 @@ import { parse } from 'node:path';
 import { HtmlBasePlugin, IdAttributePlugin, RenderPlugin } from '@11ty/eleventy';
 import eleventyNavigationPlugin from '@11ty/eleventy-navigation';
 import markdownItAttrs from 'markdown-it-attrs';
+import pluginTOC from "eleventy-plugin-toc";
 import * as sass from "sass";
 import YAML from "yaml";
 
@@ -15,6 +16,7 @@ export default function eleventy($config) {
   $config.addPlugin(IdAttributePlugin);
   $config.addPlugin(RenderPlugin);
   $config.addPlugin(eleventyNavigationPlugin);
+  $config.addPlugin(pluginTOC);
 
   // Process embedded video shortcodes.
   $config.addShortcode('video', function (id, provider, title) {
@@ -31,10 +33,14 @@ export default function eleventy($config) {
     return output;
   });
 
+  // Ignore SUMMARY.md files.
+  $config.ignores.add("**/SUMMARY.md");
+
   // Copy static assets.
-  $config.addPassthroughCopy("public/dev");
-  $config.addPassthroughCopy({ "node_modules/@zachleat/heading-anchors/heading-anchors.js": "assets/js/heading-anchors.js"});
-  $config.addPassthroughCopy({"node_modules/@zachleat/table-of-contents/table-of-contents.js": "assets/js/table-of-contents.js"});
+  $config.addPassthroughCopy({ "public/dev": "dev" });
+  $config.addPassthroughCopy({ "public/admin": "admin" });
+  $config.addPassthroughCopy({ "node_modules/@zachleat/heading-anchors/heading-anchors.js": "assets/js/heading-anchors.js" });
+  $config.addPassthroughCopy({ "node_modules/@zachleat/table-of-contents/table-of-contents.js": "assets/js/table-of-contents.js" });
   $config.addPassthroughCopy("src/assets/fonts");
   $config.addPassthroughCopy("src/assets/img");
   $config.addPassthroughCopy("src/assets/js");

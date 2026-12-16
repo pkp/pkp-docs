@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Introduction](.)
+* [Introduction](./index.md)
 * [Working with Theme Plugins](./plugin.md)
 * [Branding Your Journal](./branding.md)
   * [Colours](./branding.md#colours)

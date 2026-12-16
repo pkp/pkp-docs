@@ -1,6 +1,6 @@
-# SUMMARY
+## Summary
 
-* [Introduction](.)
+* [Introduction](./index.md)
 * [About Indexes and Databases](./about-indexes.md)
   * [How to choose indexes and databases for your journal](./about-indexes.md#how-to-choose-indexes-and-databases-for-your-journal)
   * [Understanding indexing criteria](./about-indexes.md#understanding-indexing-criteria)

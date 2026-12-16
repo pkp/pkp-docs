@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Preface](.)
+* [Preface](./index.md)
 * [About Open Journal Systems](./about-ojs.md)
   * [Background](./about-ojs.md#background)
   * [OJS Features](./about-ojs.md#ojs-features)
@@ -40,7 +40,7 @@
   * [Articles](./statistics.md#articles)
   * [Editorial Activity](./statistics.md#editorial-activity)
   * [Users](./statistics.md#users)
-  * [Report Generator](statistics.md#report-generator)
+  * [Report Generator](./statistics.md#report-generator)
 * [Tools](./tools.md)
   * [Import &amp; Export](./tools.md#importexport)
   * [Permissions](./tools.md#permissions)

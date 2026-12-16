@@ -1,6 +1,7 @@
-# Sumário
 
-* [Prefácio](.)
+## Sumário
+
+* [Prefácio](./index.md)
 * [Introdução](./introduction.md)
 * [Princípios gerais para criação de conteúdo acessível](./principles.md)
   * [Texto alternativo para imagens](./principles.md#alt-text)

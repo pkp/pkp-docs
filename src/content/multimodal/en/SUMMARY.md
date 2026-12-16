@@ -1,5 +1,4 @@
-# Table of Contents
-
+## Table of Contents
 * [Introduction](./README.md)
 * [What is Multimodal Publishing?](./what-is-multimodal.md)
 * [OJS and PKP Software as a multimodal platform](./ojs-multimodal.md)
@@ -8,4 +7,3 @@
 * [Multimodal Content in OJS](./multimodal-content-ojs.md)
 * [Additional Considerations](./additional-considerations.md)
 * [Further Reading and Resources](./resources.md)
-

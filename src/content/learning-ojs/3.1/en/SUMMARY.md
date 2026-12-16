@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Preface](.)
+* [Preface](./index.md)
 * [Chapter 1: Introduction](./introduction.md)
   * [System Background](./introduction.md#background)
   * [OJS Features](./introduction.md#ojs-features)

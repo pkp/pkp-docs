@@ -1,6 +1,6 @@
-# Índice
+## Índice
 
-* [Prefácio](.)
+* [Prefácio](./index.md)
 * [Introdução](./introduction.md)
   * [Antecedentes](./introduction.md#background)
   * [Recursos OJS](./introduction.md#ojs-features)

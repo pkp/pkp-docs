@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Introduction](.)
+* [Introduction](./index.md)
 * [The Editorial Dashboard](./dashboard.md)
   * [Get to Know the Dashboard Layout](./dashboard.md#dashboard)
   * [View Your Tasks](./dashboard.md#view-tasks)
@@ -33,6 +33,3 @@
   * [Schedule Articles for Publication](./publication.md#schedule-article)
   * [Manage and Publish Issues](./publication.md#manage-issue)
   * [Post-Publication Tasks: Versioning and Statistics](./publication.md#postpublication)
-
-
-

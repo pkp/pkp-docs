@@ -1,3 +1,3 @@
-# Özet
+## Özet
 
-* [HTML/Akıllı Şablonlar](html-smarty.md)
+* [HTML/Akıllı Şablonlar](./html-smarty.md)

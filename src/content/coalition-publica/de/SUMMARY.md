@@ -1,6 +1,7 @@
-# Inhaltsverzeichnis
 
-* [Koalitions-Publica OJS Integrations Leitfaden](.)
+## Inhaltsverzeichnis
+
+* [Koalitions-Publica OJS Integrations Leitfaden](./index.md)
 * [Voraussetzungen](./requirements.md)
 * [Ersteinrichtung](./initial-setup.md)
    * [Seitenadministrator Schritte](./initial-setup.md#site-admin)

@@ -1,6 +1,5 @@
-# Índice
-
-* [Prefácio](.)
+## Índice
+* [Prefácio](./index.md)
 * [Sobre o Open Journal Systems](./about-ojs.md)
   * [Antecedentes](./about-ojs.md#background)
   * [Recursos OJS](./about-ojs.md#ojs-features)
@@ -41,7 +40,7 @@
   * [Artigos](./statistics.md#articles)
   * [Atividade editorial](./statistics.md#editorial-activity)
   * [Usuários](./statistics.md#users)
-  * [Gerador de Relatórios](statistics.md#report-generator)
+  * [Gerador de Relatórios](./statistics.md#report-generator)
 * [Ferramentas](./tools.md)
   * [Importar & Exportar](./tools.md#importexport)
   * [Permissões](./tools.md#permissions)

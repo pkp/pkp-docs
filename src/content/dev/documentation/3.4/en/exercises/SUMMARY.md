@@ -8,4 +8,3 @@
 * [Exercise 6: Localization](./exercise6)
 * [Exercise 7: Pull Requests](./exercise7)
 * [Exercise 8: Git Remotes](./exercise8)
-

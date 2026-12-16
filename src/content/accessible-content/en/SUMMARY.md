@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Preface](.)
+* [Preface](./index.md)
 * [Introduction](./introduction.md)
 * [General principles for creating accessible content](./principles.md)
   * [Alt text for images](./principles.md#alt-text)

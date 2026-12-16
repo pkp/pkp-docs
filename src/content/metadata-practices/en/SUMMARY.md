@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Introduction and Background](.)
+* [Introduction and Background](./index.md)
 * [Summary of Better Practices for Journal Metadata](./summary-practices.md)
 * [Journal Settings and Title-level Metadata](./journal-metadata.md)
   * [Languages](./journal-metadata.md#languages)

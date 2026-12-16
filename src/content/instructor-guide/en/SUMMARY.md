@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Introduction](.)
+* [Introduction](./index.md)
 * [How can you use OJS?](./using-ojs.md)
 * [Scoping your project](./scoping.md)
 * [Support for your course journal](./support.md)

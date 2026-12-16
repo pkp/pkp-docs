@@ -23,6 +23,7 @@
     "@11ty/eleventy-navigation": "^1.0.0",
     "@zachleat/heading-anchors": "^1.0.0",
     "@zachleat/table-of-contents": "^2.0.0",
+    "eleventy-plugin-toc": "^1.1.5",
     "markdown-it-attrs": "^5.0.0",
     "sass": "^1.0.0",
     "yaml": "^2.9.1"

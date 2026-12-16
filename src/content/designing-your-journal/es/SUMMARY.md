@@ -1,6 +1,7 @@
-# Tabla de contenidos
 
-* [Introducción](.)
+## Tabla de contenidos
+
+* [Introducción](./index.md)
 * [Implementación de marca en la revista](./branding.md)
   * [Colores](./branding.md#colours)
   * [Tipografía](./branding.md#typography)

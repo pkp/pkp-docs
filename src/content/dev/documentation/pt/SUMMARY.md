@@ -1,6 +1,6 @@
-# Índice
+## Índice
 
-* [Introdução](.)
+* [Introdução](./index.md)
 * [Começando](./getting-started)
 * [Arquitetura](./architecture)
   * [Ciclo de Vida da Solicitação](./architecture-request)
