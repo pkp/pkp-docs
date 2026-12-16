@@ -58,7 +58,7 @@
   - [Définir les articles en tant que Open Access](./subscriptions.md#définir-les-articles-à-accès-ouvert)
 - [Soumission](./authoring.md)
   - [Inscription à la Revue](./authoring#sinscrire-à-la-revue)
-  - [Soumettre un article](./authoring#soumettre-un-article)
+  - [Soumettre un article](./authoring.md#soumettre-un-article)
   - [Modification des métadonnées](./authoring.md#révision-des-métadonnées)
   - [Répondre à une évaluation](./authoring#répondre-à-une-revue)
   - [Nouvelle soumission pour une évaluation](./authoring#soumettre-à-nouveau-pour-une-evaluation)

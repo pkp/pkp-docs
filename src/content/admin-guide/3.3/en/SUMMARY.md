@@ -1,10 +1,10 @@
 ## Table of Contents
 
-* [Getting Started](./)
-  * [Requirements](./requirements)
-  * [Download](./download)
-  * [Configure](./configure)
-  * [Install](./install)
+* [Getting Started](./index.md)
+  * [Requirements](./requirements.md)
+  * [Download](./download.md)
+  * [Configure](./configure.md)
+  * [Install](./install.md)
 * [Securing Your System](./securing-your-system.md)
   * [The Basics](./securing-your-system.md#the-basics)
   * [Deploying PKP Software Securely](./securing-your-system.md#deploying-pkp-software-securely)
