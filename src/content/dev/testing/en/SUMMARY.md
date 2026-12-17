@@ -1,0 +1,15 @@
+## Table of Contents
+
+* [Introduction](./index.md)
+* [Getting Started](./getting-started.md)
+  * [Configure Your Environment](./getting-started.md#configure-your-environment)
+  * [Run Integration Tests](./getting-started.md#run-integration-tests)
+  * [Run PHP Unit Tests](./getting-started.md#run-php-unit-tests)
+* [Continuous Integration](./continuous-integration.md)
+  * [Tests for Pull Requests](./continuous-integration.md#tests-for-pull-requests)
+* [Writing Tests](./writing-tests.md)
+  * [Commands](./writing-tests.md#commands)
+* [Debug Test Failures](./debug.md)
+  * [Local](./debug.md#debug-locally)
+  * [Continuous Integration](./debug.md#debug-ci)
+* [Plugins and Themes](./plugins-themes.md)

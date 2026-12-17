@@ -1,5 +1,7 @@
 /_site
+/node_modules
 /.sass-cache
 .DS_Store
 .jekyll-cache
 .jekyll-metadata
+.lycheecache

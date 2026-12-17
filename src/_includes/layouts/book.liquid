@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-US">
+	{% include 'partials/book/head' %}
+	<body {% if isBookIndex != true %} class="body--withSidebar"{% endif %}>
+		{% include 'partials/book/header' %}
+		<main class="book">
+			<div class="book__page">
+				<div class="book__content">
+					<div class="book__improve">
+						<a href="{{ site.improveLinkBaseUrl }}{{ page.path }}">
+							{{ site.improveLink }}
+						</a>
+						{{ site.orText }}
+						<a href="{{ site.contactBaseUrl }}">
+							{{ site.contactLink }}
+						</a>
+					</div>
+					<heading-anchors>
+					{{ content }}
+					</heading-anchors>
+					{% unless isBookIndex %}
+					    {% assign filename = page.inputPath | split: '/' | last %}
+						{% if filename == "index.md" %}
+							{% include 'partials/book/copyright' %}
+						{% endif %}
+					{% endunless %}
+					<div class="book__footer">
+						<div class="book__improve">
+							<a href="{{ site.improveLinkBaseUrl }}{{ page.inputPath }}">
+								{{ site.improveLink }}
+							</a>
+							{{ site.orText }}
+							<a href="{{ site.contactBaseUrl }}">
+								{{ site.contactLink }}
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			{% if generateHeadingToc or isBookIndex != true %}
+				<div class="book__sidebarScreen"></div>
+				<div id="sidebar" class="book__sidebar">
+					<div class="book__summary">
+						{% if generateHeadingToc %}
+						<table-of-contents>{{ content | toc }}</table-of-contents>
+						{% elsif isBookIndex != true %}
+						    {% assign summaryPath = page.inputPath | split: '/' | pop | push: 'SUMMARY.md' | join: '/' %}
+							{% capture summary %}{% renderFile summaryPath %}{% endcapture %}
+							{% assign base = page.filePathStem | replace: '/content', '' | split: '/' | pop | push: '' | join: '/' %}
+							{{ summary | replace: './', base | replace: 'index.md', '' | replace: '.md', '/' }}
+						{% endif %}
+					</div>
+					<div class="book__backToHub">
+						<span class="fa fa-long-arrow-alt-left" aria-hidden="true"></span>
+						{{ site.linkBackToDocs | renderContent: 'md' }}
+					</div>
+					<div class="book__spacer"></div>
+				</div>
+			{% endif %}
+		</main>
+		<div class="book__footerWrapper">
+			{% include 'partials/hub/footer' %}
+		</div>
+		<script type="text/javascript">{% include 'js/sidebarToggle.js' %}</script>
+		<script type="text/javascript">{% include 'js/smoothScrolling.js' %}</script>
+		{% include 'partials/analytics' %}
+	</body>
+</html>

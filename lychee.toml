@@ -1,0 +1,14 @@
+root_dir = "./_site"
+
+cache = true
+
+include_fragments = "full"
+
+exclude = [
+    '^https://pkp\.sfu\.ca',
+    '^https://doaj\.org',
+    '^https://www\.paypal\.com',
+    '^https://ror\.org',
+    '^https://demo\.publicknowledgeproject\.org',
+    '^https://(.*\.)?github(usercontent)?\.(com|io)',
+]

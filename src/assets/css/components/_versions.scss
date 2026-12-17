@@ -1,0 +1,49 @@
+@use "../variables";
+
+.versions {
+	display: inline-block;
+
+	&__list {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.5em;
+	}
+
+	&__item {
+		display: inline-block;
+		margin: 0;
+		padding: 0;
+	}
+}
+
+.version {
+	display: inline-block;
+	padding: 0 1em;
+	border: 1px solid transparent;
+	border-radius: 15px;
+	font-weight: 700;
+	line-height: 30px;
+	text-decoration: none;
+
+	&:hover,
+	&:focus {
+		border-color: variables.$link;
+		outline: 2px solid transparent;
+		outline-offset: 2px;
+	}
+
+	&:focus-visible {
+		outline: 2px solid variables.$link;
+		outline-offset: 2px;
+	}
+}
+
+.version--current {
+	border-color: variables.$link;
+	background: variables.$link;
+	color: variables.$text-on-dark;
+}

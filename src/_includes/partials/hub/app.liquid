@@ -1,0 +1,17 @@
+
+<section class="app"{% unless app.path == 'dev' %} id="app-{{ app.path }}"{% endunless %}>
+	<h2 class="app__title">
+		{{ app.title }}
+	</h2>
+	<div class="app__description">{{ app.description | renderContent: 'md' }}</div>
+	{% if app.cards %}
+		<div class="app__cards" data-masonry='{"itemSelector":".card","gutter": 28,"percentPosition":true}'>
+			{% for card in app.cards %}
+				<div class="card{% if card.isHighlighted %} card--isHighlighted{% endif %}{% if card.isDeveloper %} card--isDeveloper{% endif %}">
+                {% assign cardPath = './src/_includes/cards/' | append: app.path | append: '/' | append: card.path | append: '.md' %}
+                {% renderFile cardPath %}
+				</div>
+			{% endfor %}
+		</div>
+	{% endif %}
+</section>

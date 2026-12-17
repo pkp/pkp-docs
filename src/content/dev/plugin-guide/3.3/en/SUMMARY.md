@@ -1,0 +1,23 @@
+## Table of Contents
+
+* [Introduction](./index.md)
+* [Getting Started](./getting-started.md)
+* [Plugin Categories](./categories.md)
+  * [Blocks](./categories.md#blocks)
+  * [Import/Export](./categories.md#importexport)
+  * [Reports](./categories.md#reports)
+  * [Themes](./categories.md#themes)
+  * [Generic](./categories.md#generic)
+  * [Other](./categories.md#other)
+* [Translation](./translation.md)
+* [Templates](./templates.md)
+* [Plugin Settings](./settings.md)
+* [Release a Plugin](./release.md)
+* [Examples](./examples.md)
+  * [Plugin Template](./https://github.com/pkp/pluginTemplate){:target="_blank"}
+  * [Add Styles and Scripts](./examples-styles-scripts.md)
+  * [Context and Site](./examples-context-site.md)
+  * [Get Data](./examples-get-data.md)
+  * [Get Data from the Template](./examples-get-data-template.md)
+  * [Add Custom Fields](./examples-custom-field.md)
+  * [Add Custom Page](./examples-custom-page.md)

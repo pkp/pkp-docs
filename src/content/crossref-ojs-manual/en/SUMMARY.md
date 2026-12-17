@@ -1,0 +1,18 @@
+## Table of Contents
+
+- [Introduction](./index.md)
+- [PKP and Crossref](./pkpcrossref.md)
+   - [PKP and Crossref Sponsorship](./pkpsponsor.md)
+- [Getting Started with DOIs](./gettingStarted.md)
+    - [First Steps](./gettingStarted.md#first-steps)
+    - [Configuring OJS](./gettingStarted.md#configuring-the-doi-plugin-for-ojs)
+    - [Additional Resources](./gettingStarted.md#additional-resources)
+- [Using the Crossref Plugin](./config.md)
+    - [Automatic or Manual Deposits](./config.md#automatic-or-manual-deposits)
+    - [Setting up the Crossref Plugin](./config.md#setting-up)
+    - [Updating DOIs](./config.md#updating-dois)
+- [Reference Linking and Deposit](./references.md)
+- [Funding Information](./funding.md)
+- [Similarity Check](./simCheck.md)
+- [Crossmark](./crossmark.md)
+- [Scopus/Crossref Citation Plugin](./citationsplugin.md)
