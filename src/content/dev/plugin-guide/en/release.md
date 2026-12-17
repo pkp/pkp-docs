@@ -69,8 +69,8 @@ Your plugin's XML must provide a title, description, contact details, and inform
   <summary locale="en_US">This plugin is an example created for a tutorial on how to create a plugin.</summary>
 
   <!-- Describe what the plugin does and how someone can expect to use it when they install it. -->
-  <description locale="en"><![CDATA[<p>This plugin is an example created for a tutorial on how to create a plugin. It is intended for learning purposes and should not be used on a live journal website.</p><p>You can learn more about how to create a plugin at the <a href="https://docs.pkp.sfu.ca/dev/plugin-guide/en">plugin guide</a>.</p>]]></description>
-  <description locale="en_US"><![CDATA[<p>This plugin is an example created for a tutorial on how to create a plugin. It is intended for learning purposes and should not be used on a live journal website.</p><p>You can learn more about how to create a plugin at the <a href="https://docs.pkp.sfu.ca/dev/plugin-guide/en">plugin guide</a>.</p>]]></description>
+  <description locale="en"><![CDATA[<p>This plugin is an example created for a tutorial on how to create a plugin. It is intended for learning purposes and should not be used on a live journal website.</p><p>You can learn more about how to create a plugin at the <a href="/dev/plugin-guide/en">plugin guide</a>.</p>]]></description>
+  <description locale="en_US"><![CDATA[<p>This plugin is an example created for a tutorial on how to create a plugin. It is intended for learning purposes and should not be used on a live journal website.</p><p>You can learn more about how to create a plugin at the <a href="/dev/plugin-guide/en">plugin guide</a>.</p>]]></description>
 
   <!-- Identify the person and institution maintaining the plugin. -->
   <maintainer>

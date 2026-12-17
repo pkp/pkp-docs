@@ -184,7 +184,7 @@ Um eine einzelne HTML-Fahne zu gestalten:
 - Bearbeiten Sie die Fahne
 - Laden Sie die CSS-Stylesheets mit dem entsprechenden **Artikel-Bestandteil – HTML Stylesheet** hoch
 
-Um alle HTML-Fahnen zu gestalten: Wenn Sie ein benutzerdefiniertes Theme-Plugin verwenden, können Sie eine Zeile Code schreiben, um einen benutzerdefinierten Stil für alle HTML-Fahnen einzufügen. Dies gilt nur für HTML-Fahnen, denen kein individueller Stil zugewiesen wurde. Anweisungen sind im [PKP Theming Guide](https://docs.pkp.sfu.ca/pkp-theming-guide/en/) (englischsprachig) verfügbar.
+Um alle HTML-Fahnen zu gestalten: Wenn Sie ein benutzerdefiniertes Theme-Plugin verwenden, können Sie eine Zeile Code schreiben, um einen benutzerdefinierten Stil für alle HTML-Fahnen einzufügen. Dies gilt nur für HTML-Fahnen, denen kein individueller Stil zugewiesen wurde. Anweisungen sind im [PKP Theming Guide](/pkp-theming-guide/en/) (englischsprachig) verfügbar.
 
 ##### Bilder und Multimedia zu einer HTML-Fahne hinzufügen
 
@@ -437,7 +437,7 @@ Jeder Verweis sollte in einer eigenen Zeile stehen, und Sie sollten sicherstelle
 
 Wenn der Artikel veröffentlicht wird, erscheinen die Referenzen auf der Artikelseite und die Referenzen werden an CrossRef übermittelt.
 
-Nachdem Sie die Metadaten des Artikels zu Crossref exportiert haben, können Sie die DOIs für die Artikelreferenzen von Crossref einfügen, indem Sie das Plugin "Crossref Reference Linking" verwenden. Anweisungen zur Verwendung des Plugins finden Sie in der [Crossref Plugin Anleitung](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/references).
+Nachdem Sie die Metadaten des Artikels zu Crossref exportiert haben, können Sie die DOIs für die Artikelreferenzen von Crossref einfügen, indem Sie das Plugin "Crossref Reference Linking" verwenden. Anweisungen zur Verwendung des Plugins finden Sie in der [Crossref Plugin Anleitung](/crossref-ojs-manual/en/references).
 
 Sobald Sie das Plugin eingerichtet und die Metadaten des Artikels zu Crossref exportiert haben, können Sie die DOIs aus Crossref wieder in die Referenzen einfügen:
 
@@ -636,7 +636,7 @@ Die URL des Artikels verweist immer auf die neueste Version, wobei frühere Vers
 
 ### DOIs und Indexierung von Versionen
 
-Wenn der Originalversion ein DOI zugewiesen wurde, wird dieser nicht automatisch geändert. Zuvor hinterlegte CrossRef-Metadaten werden nicht automatisch aktualisiert. Wenn die Metadaten eines Artikels geändert wurden, empfehlen wir, die CrossRef-Metadaten im CrossRef XML Export Plugin zu aktualisieren, indem der aktualisierte Artikel manuell hinterlegt wird. Informationen zum manuellen Hinterlegen eines Artikels finden Sie im [CrossRef Plugin Leitfaden - manuelle Eingabe](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/config#manual-deposits) (englischsprachig) von PKP.
+Wenn der Originalversion ein DOI zugewiesen wurde, wird dieser nicht automatisch geändert. Zuvor hinterlegte CrossRef-Metadaten werden nicht automatisch aktualisiert. Wenn die Metadaten eines Artikels geändert wurden, empfehlen wir, die CrossRef-Metadaten im CrossRef XML Export Plugin zu aktualisieren, indem der aktualisierte Artikel manuell hinterlegt wird. Informationen zum manuellen Hinterlegen eines Artikels finden Sie im [CrossRef Plugin Leitfaden - manuelle Eingabe](/crossref-ojs-manual/en/config#manual-deposits) (englischsprachig) von PKP.
 
 Indexierungsdienste und Repositorien, die die OAI zur Erfassung von Metadaten verwenden, müssen die Metadaten des Artikels erneut erfassen, um die neue Version zu aktualisieren.
 
@@ -648,7 +648,7 @@ Erkundigen Sie sich am besten bei einem bestimmten Repositorium oder Index, um z
 
 Kontinuierliches Publizieren - auch bekannt als kontinuierlicher Veröffentlichungsplan - ist eine Art des Publizierens, bei der die direkte Veröffentlichung von Artikeln priorisiert wird. Bei dem kontinuierlichen Publizieren werden die Artikel veröffentlicht, sobald sie fertig sind. Zeitschriften können auch eine Vorabansicht vor dem Layout anbieten (auch bekannt als online first, in-press, post-print, first view usw.).
 
-Häufigere Veröffentlichungen können einigen Zeitschriften bei der [Suchmaschinenoptimierung (SEO)](https://docs.pkp.sfu.ca/getting-found-staying-found/en/getting-found-visibility#search-engines) (englischsprachig) helfen und Zeitschriften eine Möglichkeit bieten, häufiger Beiträge in sozialen Medien zu veröffentlichen.
+Häufigere Veröffentlichungen können einigen Zeitschriften bei der [Suchmaschinenoptimierung (SEO)](/getting-found-staying-found/en/getting-found-visibility#search-engines) (englischsprachig) helfen und Zeitschriften eine Möglichkeit bieten, häufiger Beiträge in sozialen Medien zu veröffentlichen.
 
 Der Inhalt des Artikels sollte als abgeschlossen gelten und bereits begutachtet sowie lektoriert worden sein. Da die Arbeit sofort zitiert werden kann, sollten Abbildungen und Anhänge vorhanden sein. Um Verwirrung zu vermeiden, sollten Seitenzahlen, die sich noch ändern können, vermieden werden.
 
@@ -656,19 +656,19 @@ OJS ist derzeit für ein traditionelles Veröffentlichungsmodell konzipiert, bei
 
 ### Aktuelle Ausgabe für kontinuierliches Publizieren verwenden
 
-- Erstelle eine [neue Ausgabe](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#create-issue) (englischsprachig). Ausgaben können mit einem Titel versehen werden. Es wird empfohlen, einen Titel zu verwenden, der den fortlaufenden Charakter der Ausgabe verdeutlicht.
+- Erstelle eine [neue Ausgabe](/learning-ojs/en/production-publication#create-issue) (englischsprachig). Ausgaben können mit einem Titel versehen werden. Es wird empfohlen, einen Titel zu verwenden, der den fortlaufenden Charakter der Ausgabe verdeutlicht.
 - Veröffentlichen Sie die neue Ausgabe: Es ist zwar möglich, eine Ausgabe mit 0 Artikeln zu veröffentlichen, aber eine leere Ausgabe kann für die Leser/innen verwirrend sein. Wir empfehlen, die neue Ausgabe zu veröffentlichen, nachdem mindestens ein Artikel zugewiesen wurde.
 - Wenn der nächste Artikel fertig ist, ordnen Sie ihn der **Aktuellen Ausgabe** zu. Dieser Artikel wird dann sofort auf der Seite der aktuellen Ausgabe veröffentlicht. Wenn Sie DOIs verwenden, stellen Sie sicher, dass Sie die Aktion **DOI zuweisen** vor der Veröffentlichung vornehmen. Wenn Ihre DOI-Registrierung nicht automatisiert ist, registrieren Sie Ihren neuesten DOI manuell.
 - Bitte beachten Sie, dass die Standard-DOI-Muster auf der Grundlage von Heftnummern erstellt werden:
   - Wenn Sie vorhaben, ein DOI-Suffix auf der Grundlage der Band-/Ausgabennummerierung zu erzeugen, ändern Sie die Band-/Ausgabennummer später nicht.
-  - Wenn Sie beabsichtigen, die Nummerierung der Jahrgänge/Ausgaben zu ändern, generieren Sie kein Suffix unter Verwendung der Standardmuster. Erzeugen Sie stattdessen ein benutzerdefiniertes Muster. Siehe Dokumentation zur [DOI Konfigurierung](https://docs.pkp.sfu.ca/doi-plugin/en/) (englischsprachig) für weitere Details.
-- Nachdem die aktuelle Ausgabe abgeschlossen ist, möchten Sie diese möglicherweise nach der Standard-Namenskonvention der Zeitschrift umbenennen (z. B. Bd. 2, Nr. 5), indem Sie die [Ausgabe bearbeiten](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#edit-issue).
+  - Wenn Sie beabsichtigen, die Nummerierung der Jahrgänge/Ausgaben zu ändern, generieren Sie kein Suffix unter Verwendung der Standardmuster. Erzeugen Sie stattdessen ein benutzerdefiniertes Muster. Siehe Dokumentation zur [DOI Konfigurierung](/doi-plugin/en/) (englischsprachig) für weitere Details.
+- Nachdem die aktuelle Ausgabe abgeschlossen ist, möchten Sie diese möglicherweise nach der Standard-Namenskonvention der Zeitschrift umbenennen (z. B. Bd. 2, Nr. 5), indem Sie die [Ausgabe bearbeiten](/learning-ojs/en/production-publication#edit-issue).
 - Wenn Sie nur den Titel der Ausgabe geändert haben:
   - Dieses Feld wird nicht in CrossRef, DOAJ oder PubMed exportiert, aber es wird für DataCite verwendet. Wenn Sie DataCite verwenden, denken Sie daran, diesen Datensatz zu aktualisieren, indem Sie die Metadaten über das DataCite-Plugin erneut einreichen.
-- Wenn Sie das Plugin [Citation Style Language](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#citation-style-language-plugin) in Ihrer Zeitschrift aktiviert haben, sollten Sie dieses Plugin deaktivieren, da Sie aufgrund der sich ändernden Ausgabenummern falsche Zitate im Block „How to Cite“ in Ihren Artikeln haben werden.
-- Erwägen Sie die [Versionierung von Artikeln](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#versioning-of-articles) zu verwenden, wenn Sie die Vorabversion des Artikels veröffentlichen möchten. Wenn die endgültige Version fertig ist, erstellen Sie eine neue Version und veröffentlichen Sie diese.
+- Wenn Sie das Plugin [Citation Style Language](/learning-ojs/en/settings-website#citation-style-language-plugin) in Ihrer Zeitschrift aktiviert haben, sollten Sie dieses Plugin deaktivieren, da Sie aufgrund der sich ändernden Ausgabenummern falsche Zitate im Block „How to Cite“ in Ihren Artikeln haben werden.
+- Erwägen Sie die [Versionierung von Artikeln](/learning-ojs/en/production-publication#versioning-of-articles) zu verwenden, wenn Sie die Vorabversion des Artikels veröffentlichen möchten. Wenn die endgültige Version fertig ist, erstellen Sie eine neue Version und veröffentlichen Sie diese.
 
-Da neue Artikel sofort veröffentlicht werden, kontrollieren Sie die Metadaten und Fahnen auf Korrektheit, indem Sie die [Vorschaufunktion](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#preview-issue-and-articles) des Artikels verwenden.
+Da neue Artikel sofort veröffentlicht werden, kontrollieren Sie die Metadaten und Fahnen auf Korrektheit, indem Sie die [Vorschaufunktion](/learning-ojs/en/production-publication#preview-issue-and-articles) des Artikels verwenden.
 
 ### Forthcoming-Plugin für kontinuierliches Publizieren
 
@@ -678,7 +678,7 @@ In der [README-Datei des Forthcoming-Plugins](https://github.com/ajnyga/forthcom
 
 ### Benutzerdefinierte Seiten verwenden für kontinuierliches Publizieren und Vorabansicht
 
-Erstellen Sie eine eigene Seite unter [Navigationsmenü](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#navigation) (englischsprachig) und fügen Sie Artikel hinzu.
+Erstellen Sie eine eigene Seite unter [Navigationsmenü](/learning-ojs/en/settings-website#navigation) (englischsprachig) und fügen Sie Artikel hinzu.
 
 Diese Option ist völlig unabhängig vom regulären Workflow für die Einreichung von Artikeln und erfordert ein manuelles Hinzufügen und Entfernen von Artikel-Metadaten und/oder Volltext auf der angelegten Seite.
 
@@ -686,7 +686,7 @@ Auf der leeren benutzerdefinierten Seite kann Folgendes angegeben werden:
 
 - Eine Liste von Artikeln mit einigen Metadaten und ohne Volltextartikel
 - Eine Liste von Artikeln mit vollständigen Metadaten und ohne Volltextartikel
-- Eine Liste von Artikeln mit Hyperlinks zu den Artikel-Volltexten oder Vorabversionen (die Dateien müssen an anderer Stelle gehostet werden wie in der [Publisher Library](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#publisher-library) (englischsprachig))
+- Eine Liste von Artikeln mit Hyperlinks zu den Artikel-Volltexten oder Vorabversionen (die Dateien müssen an anderer Stelle gehostet werden wie in der [Publisher Library](/learning-ojs/en/settings-workflow#publisher-library) (englischsprachig))
 
 Wenn ein neuer Artikel zur Veröffentlichung bereit ist, fügen Sie ihn manuell zu der benutzerdefinierten Seite hinzu. Sobald die gesamte Ausgabe mit dem Artikel oder die endgültige Version des Artikels zur Veröffentlichung bereit ist, entfernen Sie ihn manuell von der benutzerdefinierten Seite.
 
@@ -696,13 +696,13 @@ Der Inhalt benutzerdefinierter Seiten erscheint nicht in der Stichwortsuche von 
 
 Möglicherweise möchten Sie einige Zeitschrifteneinstellungen ändern, um den geänderten Veröffentlichungszeitplan abzubilden:
 
-- [Jahr des Copyrights](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution) (englischsprachig): Wählen Sie für ein kontinuierliches Veröffentlichungsmodell das Veröffentlichungsdatum des Artikels. Diese Vorgabe kann in einzelnen Artikeln überschrieben werden.
-- [Richtlinien der Zeitschrift](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup): Kommunizieren Sie den Veröffentlichungsplan innerhalb von "Über die Zeitschrift".
-- [Anpassen der Bezeichnung „Aktuelle Ausgabe“ auf der Homepage](https://docs.pkp.sfu.ca/translating-guide/en/customize-locale#example-customize-the-current-issue-label-on-homepage): Wenn Sie die Bezeichnung „aktuelle Ausgabe" auf der Startseite zu „aktuelle Publikationen“ oder „aktuelle Artikel“ ändern möchten, können Sie dies über das Custom Locale Plugin tun (in OJS 3.2 oder neuer).
+- [Jahr des Copyrights](/learning-ojs/3.4/en/settings-distribution) (englischsprachig): Wählen Sie für ein kontinuierliches Veröffentlichungsmodell das Veröffentlichungsdatum des Artikels. Diese Vorgabe kann in einzelnen Artikeln überschrieben werden.
+- [Richtlinien der Zeitschrift](/learning-ojs/en/journal-setup): Kommunizieren Sie den Veröffentlichungsplan innerhalb von "Über die Zeitschrift".
+- [Anpassen der Bezeichnung „Aktuelle Ausgabe“ auf der Homepage](/translating-guide/en/customize-locale#example-customize-the-current-issue-label-on-homepage): Wenn Sie die Bezeichnung „aktuelle Ausgabe" auf der Startseite zu „aktuelle Publikationen“ oder „aktuelle Artikel“ ändern möchten, können Sie dies über das Custom Locale Plugin tun (in OJS 3.2 oder neuer).
 
 ### Kommunikation
 
-Wenn Sie Ihre Leser/innen beim Erscheinen eines neuen Artikels benachrichtigen möchten, erstellen Sie eine individuelle Ankündigung, da die automatische Benachrichtigung über eine neue Veröffentlichung nur bei der Veröffentlichung einer neuen Ausgabe gesendet werden kann. Informationen über Ankündigungen finden Sie im Kapitel [Website-Einstellungen](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website.html#announcements).
+Wenn Sie Ihre Leser/innen beim Erscheinen eines neuen Artikels benachrichtigen möchten, erstellen Sie eine individuelle Ankündigung, da die automatische Benachrichtigung über eine neue Veröffentlichung nur bei der Veröffentlichung einer neuen Ausgabe gesendet werden kann. Informationen über Ankündigungen finden Sie im Kapitel [Website-Einstellungen](/learning-ojs/en/settings-website.html#announcements).
 
 Wenn Ihre Zeitschrift zuvor ein traditionelles, auf Ausgaben basierendes Modell verwendet hat und nun zu einem Modell der kontinuierlichen Veröffentlichung übergegangen ist, müssen Sie möglicherweise Drittanbieter informieren, einschließlich:
 

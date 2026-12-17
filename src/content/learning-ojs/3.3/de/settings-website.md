@@ -38,7 +38,7 @@ Da Sie nun alle verfügbaren Grafischen Themen aktiviert haben, klicken Sie auf 
 5. Öffnen Sie die Startseite Ihrer Website in einem neuen Reiter oder Fenster Ihres Browsers, um zu sehen, wie die Seite mit dem neuen Grafischen Thema oder Unterthema und mit verschiedenen Konfigurationsoptionen aussieht.
 6. Wenn Sie die Änderungen nicht auf Ihrer Seite sehen, müssen Sie den Cache Ihres Browsers löschen.
 
-Ab OJS/OMP/OPS 3.3 wurde das Standardthema extern auf Barrierefreiheit geprüft. Das **Standardthema** hält sich an Best Practices, Farbkontrast, Tastaturnavigation und Formular-/Linkfokus. [PKP Barrierefreiheitserklärung](https://docs.pkp.sfu.ca/accessibility-statement/) (englischsprachig) enthält weitere Details.
+Ab OJS/OMP/OPS 3.3 wurde das Standardthema extern auf Barrierefreiheit geprüft. Das **Standardthema** hält sich an Best Practices, Farbkontrast, Tastaturnavigation und Formular-/Linkfokus. [PKP Barrierefreiheitserklärung](/accessibility-statement/) (englischsprachig) enthält weitere Details.
 
 Wenn Sie das Design und Layout Ihrer Website geringfügig ändern möchten, können Sie ein **Style sheet** unter Website-Einstellungen > Aussehen > Fortgeschritten hochladen.
 
@@ -50,7 +50,7 @@ Wenn Sie das Design und Layout Ihrer Website geringfügig ändern möchten, kön
 
 - **Header Hintergrundbild**: Aktivieren Sie diese Option, wenn Sie möchten, dass das hochgeladene Homepage-Bild als Hintergrund angezeigt werden soll.
 
-Weitere Optionen zur Anpassung von graphischen Themen finden Sie in der Anleitung [Designing Your Journal](https://docs.pkp.sfu.ca/designing-your-journal/en/) (englischsprachig). Beachten Sie, dass Änderungen an den Grafischen Themen Auswirkungen auf die Barrierefreiheit von Zeitschriften haben können.
+Weitere Optionen zur Anpassung von graphischen Themen finden Sie in der Anleitung [Designing Your Journal](/designing-your-journal/en/) (englischsprachig). Beachten Sie, dass Änderungen an den Grafischen Themen Auswirkungen auf die Barrierefreiheit von Zeitschriften haben können.
 
 ### Einrichtung {#setup-1}
 
@@ -68,9 +68,9 @@ Hier können Sie Bilder (Logo, Vorschaubild der Zeitschrift, Startseitengrafik) 
 
 Hier können Sie Ihr Zeitschriften-Stylesheet, Favicon und weiteren Inhalt hochladen.
 
-- **Style sheet der Zeitschrift**: Verwenden Sie diese Option, um ein individuelles Stylesheet für Ihre Zeitschrift hochzuladen. Anweisungen zur Änderung des CSS sind in der [Designing Your Journal: Creating a Stylesheet](https://docs.pkp.sfu.ca/designing-your-journal/en/creating-stylesheet) (englischsprachig) Anleitung verfügbar.
+- **Style sheet der Zeitschrift**: Verwenden Sie diese Option, um ein individuelles Stylesheet für Ihre Zeitschrift hochzuladen. Anweisungen zur Änderung des CSS sind in der [Designing Your Journal: Creating a Stylesheet](/designing-your-journal/en/creating-stylesheet) (englischsprachig) Anleitung verfügbar.
 
-Wenn Sie umfangreichere Anpassungen am Design vornehmen oder Ihrer Website ein vollkommen individuelles Erscheinungsbild verleihen möchten, können Sie ein eigenes Grafisches Thema oder ein "Child-Theme" entwickeln. Anweisungen sind im [PKP Theming Guide](https://docs.pkp.sfu.ca/pkp-theming-guide/en/) (englischsprachig) verfügbar.
+Wenn Sie umfangreichere Anpassungen am Design vornehmen oder Ihrer Website ein vollkommen individuelles Erscheinungsbild verleihen möchten, können Sie ein eigenes Grafisches Thema oder ein "Child-Theme" entwickeln. Anweisungen sind im [PKP Theming Guide](/pkp-theming-guide/en/) (englischsprachig) verfügbar.
 
 - **Favicon**: Füge ein [favicon](https://en.wikipedia.org/wiki/Favicon) hinzu, um es in der Browser-Adressleiste des/r Lesers/in anzuzeigen.
 

@@ -26,13 +26,13 @@ PKP software provides several options for dealing with content language. Conside
 
 ### Checking the availability/completeness of the translation
 
-Part of setting up your journal, press, or server is deciding which languages you will use and ensuring that translations are available for the language. The [PKP Translating Guide](https://docs.pkp.sfu.ca/translating-guide/en/) has in-depth instructions on how to check for available languages and update or create a translation.
+Part of setting up your journal, press, or server is deciding which languages you will use and ensuring that translations are available for the language. The [PKP Translating Guide](/translating-guide/en/) has in-depth instructions on how to check for available languages and update or create a translation.
 
 It is strongly recommended that you work with as complete of a translation as possible to minimize errors, unexpected displays, or other disruptions for your site.
 
-If a translation is incomplete or you want to use a language that OJS, OMP, or OPS has not been translated into yet, consider contributing to the translation, as all translations are developed and maintained by community members. Please refer to the [PKP Translating Guide](https://docs.pkp.sfu.ca/translating-guide/en/) for more information on creating and developing translations.  
+If a translation is incomplete or you want to use a language that OJS, OMP, or OPS has not been translated into yet, consider contributing to the translation, as all translations are developed and maintained by community members. Please refer to the [PKP Translating Guide](/translating-guide/en/) for more information on creating and developing translations.  
 
-If you enable a language on your site for which a translation is incomplete, you will see untranslated message keys or locale strings like ##plugins.block.browse##. To instead display the original English text until the translation is complete and available, you can use the [Default Translation Plugin](https://docs.pkp.sfu.ca/translating-guide/en/managing-languages#default-translation-plugin).  
+If you enable a language on your site for which a translation is incomplete, you will see untranslated message keys or locale strings like ##plugins.block.browse##. To instead display the original English text until the translation is complete and available, you can use the [Default Translation Plugin](/translating-guide/en/managing-languages#default-translation-plugin).  
   
 
 ### Choosing a domain for a bilingual/multilingual journal

@@ -11,7 +11,7 @@ There are many ways to import and export data with OJS, OMP and OPS. To access t
 
 ## REST API
 
-You can use the REST API to read and write some data in the application. See the [API documentation](https://docs.pkp.sfu.ca/dev/api).
+You can use the REST API to read and write some data in the application. See the [API documentation](/dev/api).
 
 ## Native XML
 
@@ -76,7 +76,7 @@ There are a few ways to import or export user accounts. User accounts control ac
 
 ### REST API
 
-See the [API documentation](https://docs.pkp.sfu.ca/dev/api) to see what user data can be read or written with the REST API.
+See the [API documentation](/dev/api) to see what user data can be read or written with the REST API.
 
 ### CSV
 

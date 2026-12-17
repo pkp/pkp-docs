@@ -9,7 +9,7 @@ description: A guide for how to use Open Monograph Press (OMP), an open source t
 
 Learning OMP 3 is a guide for how to use Open Monograph Press (OMP), an open source tool for managing and publishing monographs, edited volumes, and scholarly editions online. This guide is for Press Managers and Editors and explains how to manage roles and permissions, set up a press, publish monographs, and display them on your press website.
 
-This guide can be used alongside [Learning OJS 3](https://docs.pkp.sfu.ca/learning-ojs/), which has information about how to use OMP that is common to both OMP and Open Journal Systems (OJS) – a similar open source software application for publishing scholarly journals.
+This guide can be used alongside [Learning OJS 3](/learning-ojs/), which has information about how to use OMP that is common to both OMP and Open Journal Systems (OJS) – a similar open source software application for publishing scholarly journals.
 
 ## About OMP
 
@@ -19,7 +19,7 @@ Open Monograph Press (OMP) is an open-source tool for managing and publishing mo
 
 Visit our website to learn more about [Open Monograph Press](https://pkp.sfu.ca/software/omp) and what it has to offer for book publishers, including full metadata for worldwide dissemination and discovery.
 
-For a detailed description of new features in OMP 3.4, see [What's New in This Version of OJS in the Learning OJS guide](https://docs.pkp.sfu.ca/learning-ojs/en/about-ojs#whats-new).
+For a detailed description of new features in OMP 3.4, see [What's New in This Version of OJS in the Learning OJS guide](/learning-ojs/en/about-ojs#whats-new).
 
 ### Install and Upgrade
 

@@ -70,6 +70,6 @@ It is recommended that you decide which languages you are going to use and how b
 * Is the content you are publishing related to particular languages or cultures?
 * Do you want to increase participation in your journal from people who speak a particular language?
 
-See [Website Settings - Languages](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#languages) in this guide and for information on how to set up and configure languages.
+See [Website Settings - Languages](/learning-ojs/en/settings-website#languages) in this guide and for information on how to set up and configure languages.
 
-You can check whether OJS is available in a particular language on [PKP’s website](https://pkp.sfu.ca/contributors/translation/#ojs-languages). To translate OJS into a new language, see [PKP’s Translating Guide](https://docs.pkp.sfu.ca/translating-guide/en/).
+You can check whether OJS is available in a particular language on [PKP’s website](https://pkp.sfu.ca/contributors/translation/#ojs-languages). To translate OJS into a new language, see [PKP’s Translating Guide](/translating-guide/en/).

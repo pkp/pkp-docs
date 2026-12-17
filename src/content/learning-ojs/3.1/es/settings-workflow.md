@@ -64,7 +64,7 @@ Esta pestaña le permite configurar el proceso de revisión de su revista.
 
 Utilice el menú desplegable para seleccionar ya sea el número de días o “No recordar nunca" en “Enviar un aviso si un revisor no ha respondido a una solicitud de revisión en el curso de (días) después de la fecha límite de respuesta" para establecer el número de días que pueden transcurrir después de la fecha límite antes que se envíe a los revisores un recordatorio de que deben hacer una recomendación en relación con una presentación.
 
-Tenga en cuenta que el Administrador de la Página debe configurar algunas características del sistema para enviar correos electrónicos. Consulte la [Guía del administrador](https://docs.pkp.sfu.ca/admin-guide/en/email) para obtener información adicional.
+Tenga en cuenta que el Administrador de la Página debe configurar algunas características del sistema para enviar correos electrónicos. Consulte la [Guía del administrador](/admin-guide/en/email) para obtener información adicional.
 
 **Formatos de revisión**: Los formatos de revisión plantean a los revisores un conjunto de preguntas que deben responder. Estas pueden ayudar a enfocar sus comentarios de la manera que sea más útil para usted.
 
@@ -140,7 +140,7 @@ La sección le permite configurar los correos electrónicos que se envían desde
 
 **Plantillas de correo electrónico preparadas**
 
-OJS facilita la comunicación del flujo de trabajo a través del uso de mensajes de correo electrónico preparados. Usted puede ver y modificar estas plantillas de correo electrónico preparadas aquí. Por favor tenga en cuenta que se requiere realizar cierta configuración para enviar mensajes de correo electrónico. Consulte la [Guía del administrador](https://docs.pkp.sfu.ca/admin-guide/en/email) para obtener información adicional.
+OJS facilita la comunicación del flujo de trabajo a través del uso de mensajes de correo electrónico preparados. Usted puede ver y modificar estas plantillas de correo electrónico preparadas aquí. Por favor tenga en cuenta que se requiere realizar cierta configuración para enviar mensajes de correo electrónico. Consulte la [Guía del administrador](/admin-guide/en/email) para obtener información adicional.
 
 **Desactivar las plantillas de correo electrónico**
 

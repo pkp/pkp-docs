@@ -14,9 +14,9 @@
 
 بعض الأدوات تسمح لك بالتصدير إلى  طرف ثالث من الأنظمة مثل PubMed أو DOAJ. وغيرها يسمح باستيراد وتصدير بيانات المستخدمين والمقالات.
 
-للحصول على تعليمات تفصيلية عن الاستيراد والتصدير، أنظر [دليل المشرف](https://docs.pkp.sfu.ca/admin-guide/en/data-import-and-export).
+للحصول على تعليمات تفصيلية عن الاستيراد والتصدير، أنظر [دليل المشرف](/admin-guide/en/data-import-and-export).
 
-للمزيد من المعلومات عن إضافة التصدير Crossref XML، أنظر [دليل مشروع المعرفة العامة عن Crossref](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/).
+للمزيد من المعلومات عن إضافة التصدير Crossref XML، أنظر [دليل مشروع المعرفة العامة عن Crossref](/crossref-ojs-manual/en/).
 
 ## الإحصائيات
 
@@ -39,4 +39,4 @@
 
 ![](./assets/learning-ojs3.1-jm-users-tools-stats-custom.png)
 
-مزيد من المعلومات عن كيفية إنشاء وإدارة الاحصائيات في نظام المجلات المفتوحة تتوفر في [دليل المشرف](https://docs.pkp.sfu.ca/admin-guide/en/statistics).
+مزيد من المعلومات عن كيفية إنشاء وإدارة الاحصائيات في نظام المجلات المفتوحة تتوفر في [دليل المشرف](/admin-guide/en/statistics).

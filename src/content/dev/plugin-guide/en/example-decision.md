@@ -199,7 +199,7 @@ class SendFilesToService extends DecisionType
      * See the dev documentation about forms to learn
      * how to create the SelectFilesForm.
      *
-     * @see https://docs.pkp.sfu.ca/dev/documentation/en/frontend-forms
+     * @see /dev/documentation/en/frontend-forms
      */
     public function getSteps(Submission $submission, Context $context, User $editor, ?ReviewRound $reviewRound): Steps
     {

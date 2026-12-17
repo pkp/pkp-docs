@@ -42,27 +42,27 @@ Users who navigate using a screen reader must be able to unambiguously understan
 
 - **Descriptive.** Provide URL text rather than adding plain URL. E.g.:
 
-    >Do not use: “Read about OJS plugins at [https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#plugins](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#plugins)”.
+    >Do not use: “Read about OJS plugins at [/learning-ojs/en/settings-website#plugins](/learning-ojs/en/settings-website#plugins)”.
 
-    >Use instead: “Read about OJS plugins in the [Learning OJS: plugins](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#plugins) section”.
+    >Use instead: “Read about OJS plugins in the [Learning OJS: plugins](/learning-ojs/en/settings-website#plugins) section”.
 
     When writing URL text, make sure it can be understood without additional context. E.g.:
 
-    >Do not use: “[Click here](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#plugins) to read about OJS plugins”.
+    >Do not use: “[Click here](/learning-ojs/en/settings-website#plugins) to read about OJS plugins”.
 
-    >Use instead: “More information is available in the [Learning OJS: plugins](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#plugins) section”.
+    >Use instead: “More information is available in the [Learning OJS: plugins](/learning-ojs/en/settings-website#plugins) section”.
 
 - **Concise.** Use keyword(s) as linked text rather than longer sentences. E.g.:
 
-    >Do not use: “More information is available in the [Learning OJS: plugins section which lists available OJS plugins](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#plugins)”.
+    >Do not use: “More information is available in the [Learning OJS: plugins section which lists available OJS plugins](/learning-ojs/en/settings-website#plugins)”.
 
-    >Use instead: “More information is available in the [Learning OJS: plugins](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#plugins) section”.
+    >Use instead: “More information is available in the [Learning OJS: plugins](/learning-ojs/en/settings-website#plugins) section”.
 
 - **Unique.** Avoid similarly named hyperlinks if they link to different places. E.g.:
 
     >Do not use the generic “Learning OJS” for links referring to different sections of the guide.
 
-    >Use instead: “More information is available in the [Learning OJS: plugins](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#plugins) section”.
+    >Use instead: “More information is available in the [Learning OJS: plugins](/learning-ojs/en/settings-website#plugins) section”.
 
 ## Order of Headings
 

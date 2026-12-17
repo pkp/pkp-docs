@@ -71,7 +71,7 @@ You can create new roles by clicking the “Create New Role” button, or edit a
 
 ## Invite a New User {#invite-user}
 
-> Email configuration must be completed by a system administrator in order for the system to send invitation and registration confirmation emails to users. See the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/deploy-email) for more information.
+> Email configuration must be completed by a system administrator in order for the system to send invitation and registration confirmation emails to users. See the [Administrator's Guide](/admin-guide/en/deploy-email) for more information.
 {:.warning}
 
 While users can self-register accounts for roles like Reader and Author (or other roles specified by you in the previous section), you can also invite users to take on new roles. This is especially useful for inviting members of your Editorial Board to have the correct permissions they need to work in your journal.
@@ -127,7 +127,7 @@ You can browse the list of users to locate a user, or use the Search option to s
 
 Once you’ve located the user, click three dots to review the managing user options.
 
-![OJS 3.5 user options menu.](/assets/learning-ojs3.5-user-options.png)
+![OJS 3.5 user options menu.](./assets/learning-ojs3.5-user-options.png)
 
 This opens a menu with options to Edit User, Email, Login As, Remove User, Disable User and Merge User.
 **Edit User** allows you to remove roles to an existing user or invite them to accept a new one.
@@ -184,7 +184,7 @@ If the user still cannot log in, their account may have been disabled. To re-ena
 
 ## Allow Users to Connect with ORCID {#orcid}
 
-ORCID is now a core function of OJS. To enable ORCID integration, click the checkbox, then enter your credentials. If you are unsure of your credentials or need assistance obtaining them, you can read more from the [Installation and Setup chapter of the ORCiD plugin](https://docs.pkp.sfu.ca/orcid/en/installation-setup), as instructions remain the same. 
+ORCID is now a core function of OJS. To enable ORCID integration, click the checkbox, then enter your credentials. If you are unsure of your credentials or need assistance obtaining them, you can read more from the [Installation and Setup chapter of the ORCiD plugin](/orcid/en/installation-setup), as instructions remain the same. 
 
 ![ORCID Configuration Window](./assets/orcid-3.5.png)
 
@@ -198,4 +198,3 @@ B) When making or managing a submission, the submitting author or the Editor ass
 
 C) New users can choose to verify their ORCID when creating their OJS user account. 
 ![Step 1 of the user invitation process with the option to verify ORCID iD or skip ORCID verification](./assets/invitation-orcid-3.5.png)
-

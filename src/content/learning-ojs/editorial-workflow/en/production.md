@@ -63,7 +63,7 @@ OJS allows users to upload almost any kind of file so long as it fits the limita
 * Image formats (PNG, JPG, GIF)
 * External links - OJS can also link to galleys hosted off-site, for example, videos uploaded to video hosting services.
 
-PKP is currently working to prepare guidance on creating these types of files and maximizing the software’s ability to support multimodal/multimedia publishing. In the meantime, the [Prepare and Add Galley Files section of Learning OJS 3.4](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#prepare-and-add-galley-files) may be helpful for those looking for detailed information about these formats.
+PKP is currently working to prepare guidance on creating these types of files and maximizing the software’s ability to support multimodal/multimedia publishing. In the meantime, the [Prepare and Add Galley Files section of Learning OJS 3.4](/learning-ojs/en/production-publication#prepare-and-add-galley-files) may be helpful for those looking for detailed information about these formats.
 
 
 ### Add Galley Files
@@ -163,7 +163,7 @@ We will explore each item in the menu below.
 * **Permissions & Disclosure**: Edit copyright holder, copyright year, and license. These are generally filled in automatically according to the journal’s settings. Use this tab to override these defaults.
 * **Issues**: Assign the article to a journal issue. This will be explained in the [Publication & Postpublication chapter of this guide](./publication.md).
 
->Note: If your journal is using identifiers such as DOIs or plugins related to identifiers (e.g. the Crossref Reference Linking plugin), Journal Managers should be sure to configure these settings in advance. Consult the [DOI guidance sectio of Learning OJS for Journal Managers](../../journal-managers/en/other-tools#dois) and [Crossref Reference Plugin Guide](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/references) (if using Crossref services).
+>Note: If your journal is using identifiers such as DOIs or plugins related to identifiers (e.g. the Crossref Reference Linking plugin), Journal Managers should be sure to configure these settings in advance. Consult the [DOI guidance sectio of Learning OJS for Journal Managers](../../journal-managers/en/other-tools#dois) and [Crossref Reference Plugin Guide](/crossref-ojs-manual/en/references) (if using Crossref services).
 {:.notice}
 
 Edit the information on this tab in any relevant languages and be sure to click Save at the bottom of each page.

@@ -45,9 +45,9 @@ OJS 3.3 verfügt über ein vereinfachtes Dashboard-Navigationsmenü und neue Fun
 
 Viele dieser Änderungen gelten auch für Open Monograph Press (OMP) und Open Preprint Systems (OPS).
 
-Wenn Sie von OJS 2 upgraden und sich einen Überblick über die Änderungen in OJS 3.X verschaffen wollen, lesen Sie (englischsprachig) [What’s New In OJS 3 in a previous version of this guide](https://docs.pkp.sfu.ca/learning-ojs/3.1/en/introduction#whats-new-in-ojs-3) und PKP’s Leitfaden (englischsprachig) [Upgrading from OJS 2 to OJS 3](https://docs.pkp.sfu.ca/upgrading-ojs-2-to-3/). Bitte beachten Sie, dass Sie zunächst von OJS 2 auf OJS 3.2 upgraden müssen, um von dort auf OJS 3.3 upzugraden.
+Wenn Sie von OJS 2 upgraden und sich einen Überblick über die Änderungen in OJS 3.X verschaffen wollen, lesen Sie (englischsprachig) [What’s New In OJS 3 in a previous version of this guide](/learning-ojs/3.1/en/introduction#whats-new-in-ojs-3) und PKP’s Leitfaden (englischsprachig) [Upgrading from OJS 2 to OJS 3](/upgrading-ojs-2-to-3/). Bitte beachten Sie, dass Sie zunächst von OJS 2 auf OJS 3.2 upgraden müssen, um von dort auf OJS 3.3 upzugraden.
 
-Für eine Zusammenfassung der Änderungen in OJS 3.3 die für Entwickler/innen und die Entwicklung relevant sind, siehe (englischsprachig) [Release Notebook for OJS OJS/OMP/OPS v3.3](https://docs.pkp.sfu.ca/dev/release-notebooks/en/3.3-release-notebook)
+Für eine Zusammenfassung der Änderungen in OJS 3.3 die für Entwickler/innen und die Entwicklung relevant sind, siehe (englischsprachig) [Release Notebook for OJS OJS/OMP/OPS v3.3](/dev/release-notebooks/en/3.3-release-notebook)
 
 ### Dashboard-Oberfläche und Navigationsmenüs
 
@@ -77,7 +77,7 @@ Im Verlauf der Einreichung können die Autor/innen mehrere Dateien gleichzeitig 
 
 <figure class="video_container">
   <video controls="true" allowfullscreen="true">
-    <source src="./assets/learning-ojs3.3-upload-submission-files.mp4" type="video/mp4">
+    <source src="/assets/learning-ojs3.3-upload-submission-files.mp4" type="video/mp4">
   </video><figcaption>Ein kurzes englischsprachiges Video, dass das Hochladen von Dateien in OJS 3.3 demonstriert.</figcaption>
 </figure>
 
@@ -151,7 +151,7 @@ Wir begrüßen auch Beiträge zu Software-Tests und Hinweise auf Software-Fehler
 
 PKP bietet folgende kostenlose englischsprachige Support-Ressourcen für OJS an:
 
-- [PKP Docs Hub](https://docs.pkp.sfu.ca/) (englischsprachig): Benutzeranleitungen, Entwicklerdokumentation und Veröffentlichungshinweise für unsere gesamte Software. Enthält auch Links zu von der Community entwickelten Videos.
+- [PKP Docs Hub](/) (englischsprachig): Benutzeranleitungen, Entwicklerdokumentation und Veröffentlichungshinweise für unsere gesamte Software. Enthält auch Links zu von der Community entwickelten Videos.
 - [PKP Community Forum](https://forum.pkp.sfu.ca/): Ein Online-Forum, in dem Sie Fragen stellen und beantworten sowie Ideen austauschen können.
 - [PKP School](https://pkpschool.sfu.ca/): Eine Sammlung frei verfügbarer Online-Kurse zum Selbststudium, die von PKP-Expert/innen auf Englisch und Spanisch bereitgestellt wurden. Enthält die englischsprachigen Video-Tutorials "Setting up Your Journal", "Editorial Workflow in OJS 3" und "Becoming an Editor".
 

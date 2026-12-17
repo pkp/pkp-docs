@@ -245,4 +245,3 @@ Una vez que haya leído el archivo adjunto, puede responder al editor de diseño
 ![captura de pantalla del panel Discusiones de producción](./assets/image179.png)
 
 ¡Eso es todo! Su papel en el flujo de trabajo editorial se ha completado.
-

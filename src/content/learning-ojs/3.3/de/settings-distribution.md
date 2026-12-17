@@ -79,7 +79,7 @@ Unter **Plugins für Zahlungsweisen** wählen Sie die Zahlungsmethode aus, die S
 
 Wenn Sie **PayPal-Zahlung** wählen, erscheinen weitere Felder.
 
-Um PayPal-Zahlungen zu akzeptieren, gehen Sie unter Website-Einstellungen auf Plugins und aktivieren das PayPal-Plugin. Dann führen Sie zusätzliche Einstellungen und Konfigurationen durch, die im [PayPal Plugin Guide erklärt werden](https://docs.pkp.sfu.ca/using-paypal-for-ojs-and-ocs/en/) (in englischer Sprache). Während dieses Prozesses erhalten Sie Werte für die Felder **Account Name**, **Client ID** und **Secret**.
+Um PayPal-Zahlungen zu akzeptieren, gehen Sie unter Website-Einstellungen auf Plugins und aktivieren das PayPal-Plugin. Dann führen Sie zusätzliche Einstellungen und Konfigurationen durch, die im [PayPal Plugin Guide erklärt werden](/using-paypal-for-ojs-and-ocs/en/) (in englischer Sprache). Während dieses Prozesses erhalten Sie Werte für die Felder **Account Name**, **Client ID** und **Secret**.
 
 ![Der Bereich PayPal-Zahlung zeigt die Optionen Testmodus, Account Name, Client-ID und Secrets.](./assets/learning-ojs3.2-jm-settings-dist-paypalsettings.png)
 

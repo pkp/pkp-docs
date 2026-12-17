@@ -1,4 +1,4 @@
-> This plugin guide only applies to OJS versions 3.0 to 3.3. For guidance on configuring DOIs in OJS 3.4 or later, please see [Configure DOIs in OJS 3.5 Guide](https://docs.pkp.sfu.ca/learning-ojs/journal-managers/en/other-tools#doi-settings)
+> This plugin guide only applies to OJS versions 3.0 to 3.3. For guidance on configuring DOIs in OJS 3.4 or later, please see [Configure DOIs in OJS 3.5 Guide](/learning-ojs/journal-managers/en/other-tools#doi-settings)
 {:.warning}
 
 # Using DOIs and the DOI Plugin

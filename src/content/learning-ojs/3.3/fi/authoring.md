@@ -305,6 +305,3 @@ Tarkistettuasi käsikirjoituksen, voit vastata keskusteluviestiin ja ilmoittaa m
 ![](./assets/learning-ojs-3-au-production-message2.png)
 
 Oikoluvun jälkeen oma osuutesi käsikirjoituksen käsittelyssä on valmis. Lopullinen julkaistava käsikirjoitus ilmestyy kohtaan "Julkaistavat tiedostot", kun se on valmis.
-
-
-

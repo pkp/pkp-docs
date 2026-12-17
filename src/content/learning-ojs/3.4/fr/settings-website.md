@@ -59,7 +59,7 @@ Où vous pouvez télécharger des images (logo, vignette, page d'accueil) vers l
 Où vous pouvez télécharger votre feuille de style de la revu, Favicon et contenu supplémentaire.
 
 - **Feuille de Style de la Revue**: utilisez cette option pour télécharger une feuille de style unique pour votre revue.
-Si vous souhaitez apporter des modifications plus importantes à la conception ou donner à votre site un aspect tout à fait unique, vous pouvez développer votre propre thème ou thème enfant. Les instructions sont disponibles dans le [Guide de Thématisation PKP](https://docs.pkp.sfu.ca/pkp-theming-guide/en/) .
+Si vous souhaitez apporter des modifications plus importantes à la conception ou donner à votre site un aspect tout à fait unique, vous pouvez développer votre propre thème ou thème enfant. Les instructions sont disponibles dans le [Guide de Thématisation PKP](/pkp-theming-guide/en/) .
 
 - **Favicon**: ajoutez un [favicon](https://en.wikipedia.org/wiki/Favicon) à afficher dans la barre d'adresse du navigateur du lecteur.
 

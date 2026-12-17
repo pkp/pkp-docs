@@ -98,7 +98,7 @@ Klicken Sie auf den Button **Speichern**, um Ihre Änderungen abzuspeichern.
 
 ![OJS 3.3 Bereich Benachrichtigung über Einreichungen](./assets/learning-ojs3.1-jm-settings-review-reminders.png)
 
-Beachten Sie, dass einige Systemeinstellungen vom Website-Administrator/von der Website-Administratorin konfiguriert werden müssen, um E-Mails zu versenden. Weitere Informationen finden Sie im [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/email) (englischsprachig).
+Beachten Sie, dass einige Systemeinstellungen vom Website-Administrator/von der Website-Administratorin konfiguriert werden müssen, um E-Mails zu versenden. Weitere Informationen finden Sie im [Administrator's Guide](/admin-guide/en/email) (englischsprachig).
 
 ### Richtlinien für Gutachter
 
@@ -193,7 +193,7 @@ In dieser Rubrik können Sie die E-Mails konfigurieren, die vom System verschick
 
 ### E-Mail-Vorlagen
 
-OJS erleichtert die Workflow-Kommunikation durch die Verwendung von vorbereiteten E-Mail-Nachrichten. Bitte beachten Sie, dass für den Versand von E-Mails eine gewisse Konfiguration erforderlich ist. Weitere Informationen finden Sie im [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/email) (englischsprachig).
+OJS erleichtert die Workflow-Kommunikation durch die Verwendung von vorbereiteten E-Mail-Nachrichten. Bitte beachten Sie, dass für den Versand von E-Mails eine gewisse Konfiguration erforderlich ist. Weitere Informationen finden Sie im [Administrator's Guide](/admin-guide/en/email) (englischsprachig).
 
 Sie können die vorbereiteten E-Mail-Vorlagen hier anzeigen und ändern. Eine Auflistung der E-Mail-Vorlagen finden Sie im Reiter „E-Mails“. Der Titel und die Zusammenfassung jeder E-Mail-Vorlage werden in der Liste angezeigt.
 

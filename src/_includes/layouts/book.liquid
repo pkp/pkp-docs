@@ -47,7 +47,7 @@
 						    {% assign summaryPath = page.inputPath | split: '/' | pop | push: 'SUMMARY.md' | join: '/' %}
 							{% capture summary %}{% renderFile summaryPath %}{% endcapture %}
 							{% assign base = page.filePathStem | replace: '/content', '' | split: '/' | pop | push: '' | join: '/' %}
-							{{ summary | replace: './', base | replace: '.md', '/' }}
+							{{ summary | replace: './', base | replace: 'index.md', '' | replace: '.md', '/' }}
 						{% endif %}
 					</div>
 					<div class="book__backToHub">

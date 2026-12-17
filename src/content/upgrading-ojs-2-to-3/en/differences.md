@@ -18,7 +18,7 @@ For an overview of features you can look forward to seeing in OJS 3, see our [OJ
 
 ## OJS 3 interface
 
-There is a new interface for readers and editors, including a separate editorial interface that is visually distinct from the journal. Users with multiple roles are no longer required to select a role from their user homepage in order to access certain settings or administrative features; all the available options can be located in the new dashboard. This also allows for seamless switching between tasks associated with different roles. The new interface is illustrated below and explained in [What's New in OJS 3](https://docs.pkp.sfu.ca/learning-ojs/3.2/en/introduction#whats-new-in-ojs-3).
+There is a new interface for readers and editors, including a separate editorial interface that is visually distinct from the journal. Users with multiple roles are no longer required to select a role from their user homepage in order to access certain settings or administrative features; all the available options can be located in the new dashboard. This also allows for seamless switching between tasks associated with different roles. The new interface is illustrated below and explained in [What's New in OJS 3](/learning-ojs/3.2/en/introduction#whats-new-in-ojs-3).
 
 ![Dashboard menu in OJS 2.](./assets/ojs-2-settings.png) | ![Dashboard menu in OJS 3.](./assets/ojs-3-dashboard.png)
 :---: | :---:
@@ -39,7 +39,7 @@ Another new editorial feature is the introduction of an internal discussion feat
 
 ## Statistics
 
-The type of statistics reports available and the way they are generated is another key change between versions. If your journal makes use of statistics reports, read the [Statistics guide](https://docs.pkp.sfu.ca/admin-guide/en/statistics), which explains the various types of reports available in each version and provides information on upgrading journals with legacy View Report data.
+The type of statistics reports available and the way they are generated is another key change between versions. If your journal makes use of statistics reports, read the [Statistics guide](/admin-guide/en/statistics), which explains the various types of reports available in each version and provides information on upgrading journals with legacy View Report data.
 
 OJS 3 has new statistics features such as a visual dashboard of usage statistics for editors and journal managers and the ability to display an article’s usage statistics on the reader front end.
 

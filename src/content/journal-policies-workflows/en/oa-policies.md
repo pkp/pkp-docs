@@ -45,4 +45,4 @@ Self-archiving is the act of an author depositing a copy of their publication in
 
 ### Data sharing policies
 
-Journals may require the underlying research data to be made openly accessible for research, peer review, or reader usage. This data can be shared alongside the article, or in a data repository, such as Dataverse or Figshare. For examples of data sharing policies see the [UTL Research Data Management website](https://onesearch.library.utoronto.ca/researchdata/journal-policies).  
+Journals may require the underlying research data to be made openly accessible for research, peer review, or reader usage. This data can be shared alongside the article, or in a data repository, such as Dataverse or Figshare. For examples of data sharing policies see the [UTL Research Data Management website](https://onesearch.library.utoronto.ca/researchdata/journal-policies).

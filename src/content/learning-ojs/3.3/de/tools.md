@@ -28,9 +28,9 @@ Einige der Werkzeuge erlauben Ihnen den Export zu Drittanbietersystemen wie PubM
 
 Wenn Sie Benutzer/innendaten exportieren möchten, finden Sie hier die Möglichkeit, sie als XML-Datei zu exportieren. Wenn Sie Ihre Benutzer/innendaten als Tabelle bevorzugen, können Sie unter **Statistiken > Benutzer/innen** eine CSV-Datei herunterladen.
 
-Detaillierte Hinweise zum Importieren und Exportieren finden Sie in [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/data-import-and-export) (englischsprachig).
+Detaillierte Hinweise zum Importieren und Exportieren finden Sie in [Administrator's Guide](/admin-guide/en/data-import-and-export) (englischsprachig).
 
-Weitere Informationen zum Crossref-Export/Registrierungs-Plugin finden Sie im [PKP Crossref Guide](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/) (englischsprachig).
+Weitere Informationen zum Crossref-Export/Registrierungs-Plugin finden Sie im [PKP Crossref Guide](/crossref-ojs-manual/en/) (englischsprachig).
 
 ### Schnelleinreichungs-Plugin
 

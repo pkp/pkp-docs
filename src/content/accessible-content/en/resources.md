@@ -6,7 +6,7 @@ title: Additional resources - Creating Accessible Content Guide
 
 A non-extensive list of additional resources on accessible content creation is provided below.
 
-- [Designing your Journal: Inclusive and Accessible Theming](https://docs.pkp.sfu.ca/designing-your-journal/en/inclusive-and-accessible-theming) - An introductory guide developed by PKP on how to create or modify your journal to make it more inclusive and accessible for more readers.
+- [Designing your Journal: Inclusive and Accessible Theming](/designing-your-journal/en/inclusive-and-accessible-theming) - An introductory guide developed by PKP on how to create or modify your journal to make it more inclusive and accessible for more readers.
 
 - [Page Structure Web Accessibility Tutorial](https://www.w3.org/WAI/tutorials/page-structure/) - Section of W3C Web Accessible Tutorials on the concepts of Page Structure that is important for efficient navigation and processing.
 

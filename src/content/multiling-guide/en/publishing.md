@@ -33,7 +33,7 @@ We recommend that you consider these pros and cons and research the requirements
 
 The most important thing you can do to help make your multilingual content discoverable is to ensure your metadata (e.g., article title, contributors, issue data) is complete and accurate and is added to the correct language fields.
 
-Below are some basic tips about multilingual metadata accuracy. For more, please see Coalition Publica and PKP’s guide to [Better Practices in Journal Metadata](https://docs.pkp.sfu.ca/metadata-practices/en/) for detailed recommendations.
+Below are some basic tips about multilingual metadata accuracy. For more, please see Coalition Publica and PKP’s guide to [Better Practices in Journal Metadata](/metadata-practices/en/) for detailed recommendations.
 
 -   **Use appropriate language fields**: Enter metadata in the language-specific field (for example, if the keywords are in French, enter them in the French language field, not in the English language field). Metadata should always be placed in the appropriate language field, even if the article or issue is in a single language.      
 -   **Avoid mixing languages in a single field**: Avoid using multiple languages in the same field. For example, instead of “Article Title / Le titre de l'article”, separate the text in different languages into their respective language-specific fields.  
@@ -45,11 +45,11 @@ Below are some basic tips about multilingual metadata accuracy. For more, please
 
 Journals can publish the in-house translation of the articles' text when they have translators within the Editorial Team.
 
-To integrate translators into the publishing workflow, they must be registered users with a Translator role. You can learn how to add and edit users and roles on our [Learning OJS Guide](https://docs.pkp.sfu.ca/learning-ojs/en/users-and-roles#users).
+To integrate translators into the publishing workflow, they must be registered users with a Translator role. You can learn how to add and edit users and roles on our [Learning OJS Guide](/learning-ojs/en/users-and-roles#users).
 
 Once the user has the appropriate role, the editor in charge of the submission can add them to the Participants list in one of the workflow stages, typically copyediting or production.
 
-The translation workflow may vary for each journal, but the translators will follow steps similar to [the copyeditors'](https://docs.pkp.sfu.ca/learning-ojs/en/editorial-workflow#copyediting) to complete their work on the submission.
+The translation workflow may vary for each journal, but the translators will follow steps similar to [the copyeditors'](/learning-ojs/en/editorial-workflow#copyediting) to complete their work on the submission.
 
 ### Crediting translators in PKP software
 

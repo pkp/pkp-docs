@@ -12,7 +12,7 @@ Broadly speaking, DOIs should be assigned in *OJS when you schedule them for pub
 
 Once you have DOIs configured in the plugin, in OJS/OMP/OPS version 3.3 or earlier, you will need to assign them to the relevant objects. The process is significantly revamped for OJS/OMP/OPS version 3.4 and later, where DOIs can be managed from one central area. Documentation on assigning DOIs is forthcoming for versions 3.4 and later.
 
-If you have a large number of back issues, you can [use the Assign DOIs button in the DOI plugin settings as described earlier](https://docs.pkp.sfu.ca/doi-plugin/en/doi-plugin#assign-dois).
+If you have a large number of back issues, you can [use the Assign DOIs button in the DOI plugin settings as described earlier](/doi-plugin/en/doi-plugin#assign-dois).
 
 However, for future published objects, you’ll need to create and assign the DOI manually. In versions 3.2 and 3.3, from the Publication tab of a submission’s workflow, you’ll find the DOI management area on the left sidebar under the “Identifiers” menu. (In version 3.1, you’ll need to click “Metadata” on the upper navigation bar and then click the “Identifiers” tab). 
 

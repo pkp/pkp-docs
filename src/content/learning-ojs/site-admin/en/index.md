@@ -15,7 +15,7 @@ The Site Administrator role in OJS is created as part of the OJS installation pr
 * Enable the languages and plugins available to journals on the installation
 * Perform basic site maintenance tasks   
 
-This guide covers the settings and functions in the Administration panel of your OJS installation. For technical information about administering an OJS site from the back end, including upgrades, email, statistics, and importing and exporting, please consult the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/).
+This guide covers the settings and functions in the Administration panel of your OJS installation. For technical information about administering an OJS site from the back end, including upgrades, email, statistics, and importing and exporting, please consult the [Administrator's Guide](/admin-guide/en/).
 
 Other guides in this series include:
 
@@ -50,9 +50,9 @@ To add an additional language:
 2. Check off the locales you would like to install
 3. Click Save
 
-Once installed, Site Administrators and Journal Managers can further customize language settings on a per-journal basis. See the [Installing, Enabling, and Configuring Locales section of Using PKP Software in Multiple Languages](https://docs.pkp.sfu.ca/multiling-guide/en/locales) for details.
+Once installed, Site Administrators and Journal Managers can further customize language settings on a per-journal basis. See the [Installing, Enabling, and Configuring Locales section of Using PKP Software in Multiple Languages](/multiling-guide/en/locales) for details.
 
-> Note: Not all locales are fully translated. For information on checking the completeness of a locale, please consult the [Planning section of Using PKP Software in Multiple Languages](https://docs.pkp.sfu.ca/multiling-guide/en/planning).
+> Note: Not all locales are fully translated. For information on checking the completeness of a locale, please consult the [Planning section of Using PKP Software in Multiple Languages](/multiling-guide/en/planning).
 
 ### Manage Plugins {#plugins}
 
@@ -60,7 +60,7 @@ From here, you can choose to enable or disable various plugins for all the journ
 
 ![OJS admin menu with plugins tab selected.](./assets/siteadmin-plugins-3.5.png)
 
-For detailed information about how to install, uninstall, update, and configure plugins, as well as a list of all available plugins, please see [the Plugin Guide Inventory](https://docs.pkp.sfu.ca/plugin-inventory/). Note that the Site Administrator is the only role permitted to install and uninstall plugins.
+For detailed information about how to install, uninstall, update, and configure plugins, as well as a list of all available plugins, please see [the Plugin Guide Inventory](/plugin-inventory/). Note that the Site Administrator is the only role permitted to install and uninstall plugins.
 
 ### Manage Appearance and Navigation Menus {#appearance}
 
@@ -68,7 +68,7 @@ Use the Appearance tab and the Navigation Menus subtab to customize the look of 
 
 ![OJS admin menu with navigation menus tab selected.](./assets/siteadmin-sa-menus-3.5.png)
 
-These options are functionally identical to the Appearance options for individual journals. Consult [the Customize the Look of Your Journal section of Learning OJS for Journal Managers](../../journal-managers/en/appearance) as well as the [Designing Your Journal guide](https://docs.pkp.sfu.ca/designing-your-journal/) for more information.
+These options are functionally identical to the Appearance options for individual journals. Consult [the Customize the Look of Your Journal section of Learning OJS for Journal Managers](../../journal-managers/en/appearance) as well as the [Designing Your Journal guide](/designing-your-journal/) for more information.
 
 ### Enable Bulk Emails {#bulk-emails}
 
@@ -95,7 +95,7 @@ Once enabled, additional configuration options will appear:
 - **Introduction:** Enter any general information you would like to appear on your announcements page.
 - **Display on Homepage**: Enter the number of announcements to be displayed on the index homepage. If this is left blank, no announcements will be displayed.
 
-![OJS Administration Site Settings displaying the Announcements menu.](./assets/siteadmin-announcements-3.5.png)
+<!-- ![OJS Administration Site Settings displaying the Announcements menu.](./assets/siteadmin-announcements-3.5.png) -->
 
 To write an announcement, click in the ‘Announcements’ menu item and click in ‘Add Announcement’.
 Here you can include the title of the announcement, a short description and / or full text of the announcement, and an (optional) expiry date.
@@ -170,9 +170,9 @@ Clicking **Settings Wizard** will take you to the settings for that journal. Thi
 
 **Journal**: Functionally the same as the “Edit” button on the list of hosted journals. This can be used to change the descriptive information of a journal.
 
-**Appearance**: Customize the theme and appearance of the journal. See our [Designing Your Journal Guide](https://docs.pkp.sfu.ca/designing-your-journal/) for detailed information.
+**Appearance**: Customize the theme and appearance of the journal. See our [Designing Your Journal Guide](/designing-your-journal/) for detailed information.
 
-**Language**: Enable different languages for various areas of the site (i.e. UI, forms, submissions). Consult the [Installing, Enabling, and Configuring Locales section of Using PKP Software in Multiple Languages](https://docs.pkp.sfu.ca/multiling-guide/) to learn more.
+**Language**: Enable different languages for various areas of the site (i.e. UI, forms, submissions). Consult the [Installing, Enabling, and Configuring Locales section of Using PKP Software in Multiple Languages](/multiling-guide/) to learn more.
 
 **Search Indexing**: Allows you to set up search engine optimization. See the [Set up Search Engine Optimization section of Learning OJS for Journal Managers](../../journal-managers/en/archive-seo#seo) to learn more
 
@@ -204,7 +204,7 @@ OJS Version information shows which version is currently installed, as well as a
 The Server Information section provides details about the server environment hosting your OJS installation.
 The OJS Configuration section displays all of the configuration options and their values as they have been entered in `config.inc.php`.
 
-> Detailed information about `config.inc.php` configuration parameters can be found in the file itself, and in the [System Administrator Guide](https://docs.pkp.sfu.ca/admin-guide/en/deploy#configuration).
+> Detailed information about `config.inc.php` configuration parameters can be found in the file itself, and in the [System Administrator Guide](/admin-guide/en/deploy#configuration).
 {:.tip}
 
 The final section on this page displays additional server information: your operating system, PHP version, server and database information. You can also view extended PHP information by clicking the Extended PHP information link (this displays the output of `phpinfo()`).

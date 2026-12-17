@@ -180,7 +180,7 @@ The Metadata tab is where you can configure what additional information you’d 
 
 These options will appear when authors make a submission and in the [Publication tab of the Editorial Workflow](../../editorial-workflow/en/production#finalize-details).
 
-Some indexing agencies have specific requirements for metadata. See [Better Practices in Journal Metadata](https://docs.pkp.sfu.ca/metadata-practices/) for guidelines.
+Some indexing agencies have specific requirements for metadata. See [Better Practices in Journal Metadata](/metadata-practices/) for guidelines.
 
 ### Manage Submission File Labels: Components {#components}
 
@@ -249,7 +249,7 @@ To select the number of days, click on the dot above **None** and drag it to the
 
 Hit the **Save** button to record your changes.
 
-> Note: Email configuration must be completed by the System Administrator in order for the system to send automated reminder emails to users. See the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/deploy-email) for more information.
+> Note: Email configuration must be completed by the System Administrator in order for the system to send automated reminder emails to users. See the [Administrator's Guide](/admin-guide/en/deploy-email) for more information.
 {:.warning}
 ### Add Your Review Guidelines and Competing Interest Disclosure Policy {#review-guidelines}
 

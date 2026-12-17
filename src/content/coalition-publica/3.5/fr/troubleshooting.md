@@ -92,4 +92,3 @@ php tools/rebuildSearchIndex.php
 ```
 
 * Validez que l'index a bien été recréé en cherchant du texte apparaissant seulement dans un fichier PDF (c'est-à-dire qui n'apparaît pas dans d'autres métadonnées de soumission stockées par OJS, comme dans les champs titre ou résumé).
-

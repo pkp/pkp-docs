@@ -29,7 +29,7 @@ Visit our website to learn more about [Open Journal Systems](https://pkp.sfu.ca/
 
 ## Install and Upgrade  {#install-upgrade}
 
-OJS is easy to install and configure. However, running a web service requires a systems administrator who knows how to deploy web applications. Our Administrator's Guide provides full instructions on how to [download, install and configure OJS](https://docs.pkp.sfu.ca/admin-guide/en/).
+OJS is easy to install and configure. However, running a web service requires a systems administrator who knows how to deploy web applications. Our Administrator's Guide provides full instructions on how to [download, install and configure OJS](/admin-guide/en/).
 
 > If you do not have the expertise, staff or desire to install and manage OJS on your own, [PKP Publishing Services](https://pkp.sfu.ca/hosting-services) provides complete hosting solutions for every budget.
 {:.tip}
@@ -132,7 +132,7 @@ If you’re coming to OJS 3.5 without experiencing 3.4, there are a few key chan
 
 
 ### More Information {#more}
-For a summary of changes in OJS 3.5 that are relevant to developers and development, please see the [Release Notebook for OJS OJS/OMP/OPS v3.5](https://docs.pkp.sfu.ca/dev/release-notebooks/en/3.5-release-notebook).
+For a summary of changes in OJS 3.5 that are relevant to developers and development, please see the [Release Notebook for OJS OJS/OMP/OPS v3.5](/dev/release-notebooks/en/3.5-release-notebook).
 
 ## The Basics of Open Journal Systems {#basics}
 Open Journal Systems (OJS) is a publishing platform that supports the editorial workflow for scholarly journals. It includes both a public-facing website — where readers can access articles, browse issues, and learn about the journal — and a behind-the-scenes dashboard where users take part and contribute to the publication process.
@@ -205,7 +205,7 @@ We warmly welcome contributions from the community. If you are interested in get
 
 PKP offers the following free support resources for OJS:
 
-* [PKP Docs Hub](https://docs.pkp.sfu.ca/): User guides, developer documentation and publishing tips for all of our software. Also includes links to community developed videos.
+* [PKP Docs Hub](/): User guides, developer documentation and publishing tips for all of our software. Also includes links to community developed videos.
 * [PKP Community Forum](https://forum.pkp.sfu.ca/): An online discussion board where you can ask questions, answer questions, and share ideas.
 * [PKP School](https://pkpschool.sfu.ca/): A collection of online, open, and self-paced courses designed by PKP experts in English and Spanish. Includes video tutorials on Setting up Your Journal; the Editorial Workflow in OJS 3; and Becoming an Editor.
 For questions about a specific journal using OJS, contact that journal directly, using the contact information listed on the journal’s **About** page.

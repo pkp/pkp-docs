@@ -10,7 +10,7 @@ generateHeadingToc: true
 This chapter walks authors through the process of registering with a journal, making a submission, responding to peer review, uploading revisions, and proofreading the publication-ready version of a manuscript in OJS.
 
 ## Register with the Press {#register}
-To make a submission to an OMP press, you will first need to register a user account with the Press and log in (see [Create and Manage Your Account](https://docs.pkp.sfu.ca/learning-ojs/about-ojs/en/#create-manage-account) - while these instructions are for OJS, account creation works the same way in OMP). Your ability to make a submission will require that you have an author role associated with your account. You can generally choose this role when registering, but in rare cases an editor or press manager will have to assign you author privileges.
+To make a submission to an OMP press, you will first need to register a user account with the Press and log in (see [Create and Manage Your Account](/learning-ojs/about-ojs/en/#create-manage-account) - while these instructions are for OJS, account creation works the same way in OMP). Your ability to make a submission will require that you have an author role associated with your account. You can generally choose this role when registering, but in rare cases an editor or press manager will have to assign you author privileges.
 
 After registering, you will be taken to the New Submission form.
 

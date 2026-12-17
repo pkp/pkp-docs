@@ -18,9 +18,9 @@ Import/Export allows you to easily get data out of your OJS journal and get data
 
 Some of the tools allow you to export to third-party systems, such as PubMed or the DOAJ. Others allow you to import or export user or article data.
 
-For detailed instructions on importing and exporting see the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/data-import-and-export).
+For detailed instructions on importing and exporting see the [Administrator's Guide](/admin-guide/en/data-import-and-export).
 
-For more information on the Crossref XML Export Plugin, see the [PKP Crossref Guide](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/).
+For more information on the Crossref XML Export Plugin, see the [PKP Crossref Guide](/crossref-ojs-manual/en/).
 
 ## Report Generator
 
@@ -44,4 +44,4 @@ Use this feature to build your own reports.
 
 ![Sample custom report settings to generate Issue table of contents page preview aggregated by country and month for this current month.](./assets/learning-ojs3.1-jm-users-tools-stats-custom.png)
 
-More information on how to generate and manage statistics in OJS is provided in the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/statistics).
+More information on how to generate and manage statistics in OJS is provided in the [Administrator's Guide](/admin-guide/en/statistics).

@@ -186,7 +186,7 @@ The article URL will always point to the most recent version, with earlier versi
 
 #### DOIs and Indexing of Versions {#version-dois}
 
-If a DOI was assigned to the original version, it will not be changed automatically. Previously deposited CrossRef metadata will not be automatically updated. If article metadata was changed, we recommend updating CrossRef metadata in the CrossRef XML Export Plugin by manually depositing the updated article. For instructions on how to manually deposit an article see the PKP’s [CrossRef Plugin Guide - Manual Deposits](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/config#manual-deposits).
+If a DOI was assigned to the original version, it will not be changed automatically. Previously deposited CrossRef metadata will not be automatically updated. If article metadata was changed, we recommend updating CrossRef metadata in the CrossRef XML Export Plugin by manually depositing the updated article. For instructions on how to manually deposit an article see the PKP’s [CrossRef Plugin Guide - Manual Deposits](/crossref-ojs-manual/en/config#manual-deposits).
 
 Indexing services and repositories that use OAI to harvest metadata will need to harvest the article metadata again in order to update to the new version.
 
@@ -195,5 +195,4 @@ The new version will be tagged properly to be recognized and updated by Google S
 
 ### Capture Statistics {#statistics}
 
-Updated information on statistics will be available here at a later date. For now, you may wish to consult the [Learning OJS 3.4 chapter on statistics](https://docs.pkp.sfu.ca/learning-ojs/en/statistics) to learn how to view and manage statistics about articles and readership.
-
+Updated information on statistics will be available here at a later date. For now, you may wish to consult the [Learning OJS 3.4 chapter on statistics](/learning-ojs/en/statistics) to learn how to view and manage statistics about articles and readership.

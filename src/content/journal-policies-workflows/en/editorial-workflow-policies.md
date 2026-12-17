@@ -6,9 +6,9 @@ showPageTOC: true
 
 ## Editorial team and roles
 
-Depending on the practices your journal chooses to follow, you may have an editorial board made up of various roles with diverse responsibilities. Many journal editorial boards include roles such as Editor-in-Chief, Managing Editor, Section Editor, Peer Reviewer, Copy Editor, Layout Editor / Production Coordinator, and Marketing Manager. For more details about possible editorial board roles and their functions, see [Roles and Responsibilities](https://docs.pkp.sfu.ca/student-toolkit/en/journal-admin#roles-and-responsibilities).
+Depending on the practices your journal chooses to follow, you may have an editorial board made up of various roles with diverse responsibilities. Many journal editorial boards include roles such as Editor-in-Chief, Managing Editor, Section Editor, Peer Reviewer, Copy Editor, Layout Editor / Production Coordinator, and Marketing Manager. For more details about possible editorial board roles and their functions, see [Roles and Responsibilities](/student-toolkit/en/journal-admin#roles-and-responsibilities).
 
-OJS has several predefined user roles with permission settings preset. Both the roles and the permissions can be customized according to your journal’s needs. See [Permission and Roles](https://docs.pkp.sfu.ca/learning-ojs/en/users-and-roles#permissions-and-roles) for details about the various roles, which sections of the workflow are assigned to each by default, and how to edit or add roles and change the permissions.
+OJS has several predefined user roles with permission settings preset. Both the roles and the permissions can be customized according to your journal’s needs. See [Permission and Roles](/learning-ojs/en/users-and-roles#permissions-and-roles) for details about the various roles, which sections of the workflow are assigned to each by default, and how to edit or add roles and change the permissions.
 
 ## Peer Review Policy
 
@@ -16,7 +16,7 @@ This policy will outline the journal peer review policy and processes. A transpa
 
 While many journals have an internal process, it is highly recommended that you codify and make the policy publicly accessible. Many indexes require a transparent review policy for inclusion.
 
-You should also be aware of possible concerns around [bias that can occur in peer review](https://docs.pkp.sfu.ca/student-toolkit/en/editing-peer-review#bias-in-peer-review), which make the process less valid and can be harmful to members of groups that are underrepresented in scholarship.
+You should also be aware of possible concerns around [bias that can occur in peer review](/student-toolkit/en/editing-peer-review#bias-in-peer-review), which make the process less valid and can be harmful to members of groups that are underrepresented in scholarship.
 
 Your review policy should clearly state whether the journal uses peer review and which form of review it uses
 
@@ -90,11 +90,11 @@ In addition to outlining the type of peer review conducted for various sections 
 - Typical time it takes to conduct reviews
 - If you use any external service providers, such as copyediting or typesetting
 
-In addition to your public policy, it is a good idea to provide additional guidelines for your reviewers on how to complete the review. You can also ask Reviewers to agree to declare competing interests. See the [Review Guidance](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#review-guidance) section for more details. You can set both at:
+In addition to your public policy, it is a good idea to provide additional guidelines for your reviewers on how to complete the review. You can also ask Reviewers to agree to declare competing interests. See the [Review Guidance](/learning-ojs/en/settings-workflow#review-guidance) section for more details. You can set both at:
 
 Settings > Workflow > Review > Reviewer Guidance
 
-Similarly, you can create forms for Reviewers to fill out that allow for more quantitative comparisons. See the [Review Forms](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#review-forms) section for more details. Set those up at:
+Similarly, you can create forms for Reviewers to fill out that allow for more quantitative comparisons. See the [Review Forms](/learning-ojs/en/settings-workflow#review-forms) section for more details. Set those up at:
 
 Settings > Workflow > Review > Review Forms
 

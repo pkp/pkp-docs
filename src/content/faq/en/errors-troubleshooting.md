@@ -22,15 +22,15 @@ When you see text on your site with hashtags, like `##default.journalSettings.em
 
 For example, if the translation is missing for the Archives menu link, the menu link will show as `##archive.archives##`.
 
-To fix this, you need to add the missing translation for the message key. The best way is to use our software translation tool Weblate, so the translation will be contributed back to the PKP user community. The [PKP Translating Guide](https://docs.pkp.sfu.ca/translating-guide/en/) explains how to do it. To just edit the translation on your local site, you can use the [Custom Locale plugin](https://docs.pkp.sfu.ca/translating-guide/en/customize-locale).
+To fix this, you need to add the missing translation for the message key. The best way is to use our software translation tool Weblate, so the translation will be contributed back to the PKP user community. The [PKP Translating Guide](/translating-guide/en/) explains how to do it. To just edit the translation on your local site, you can use the [Custom Locale plugin](/translating-guide/en/customize-locale).
 
 ## Why do characters appear strangely on my site?
 
-Character encoding issues are common and can cause problems when migrating a PKP software installation to a different server. See the [PKP Administrator’s Guide](https://docs.pkp.sfu.ca/admin-guide/en/troubleshooting#character-encoding) for information about character encoding issues.
+Character encoding issues are common and can cause problems when migrating a PKP software installation to a different server. See the [PKP Administrator’s Guide](/admin-guide/en/troubleshooting#character-encoding) for information about character encoding issues.
 
 ## How can I prevent spam?
 
-Please see the [PKP Administrator’s Guide - Managing Spam](https://docs.pkp.sfu.ca/admin-guide/en/securing-your-system#managing-spam).
+Please see the [PKP Administrator’s Guide - Managing Spam](/admin-guide/en/securing-your-system#managing-spam).
 
 ## A fake journal is impersonating my journal by adopting a similar title and description. What can I do?
 
@@ -106,7 +106,7 @@ Example:
 Warning: file_put_contents(/usr/share/ojs/ojs-3.0b1/cache/fc-locale-05afc2c4827ae11210c660d134ba1f01.php): failed to open stream: Permission denied in /usr/share/ojs/ojs-3.0b1/lib/pkp/classes/cache/FileCache.inc.php on line 90
 ```
 
-This usually indicates the system is trying to write to a folder and permissions have not been set correctly in that folder. Check that the permissions on all of your folders have been set correctly, according to the instructions in the [PKP Administrator’s Guide](https://docs.pkp.sfu.ca/admin-guide/en/troubleshooting#permissions-file-access-etc).
+This usually indicates the system is trying to write to a folder and permissions have not been set correctly in that folder. Check that the permissions on all of your folders have been set correctly, according to the instructions in the [PKP Administrator’s Guide](/admin-guide/en/troubleshooting#permissions-file-access-etc).
 
 ### Call to a member function… on a non-object
 

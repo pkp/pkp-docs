@@ -180,7 +180,7 @@ Para estilizar um arquivo de prova HTML individual:
 * Edite o arquivo de leitura de prova
 * Faça upload das folhas de estilo CSS com o tipo de **componente apropriado - folha de estilo HTML**.
 
-Para estilizar todos os arquivos HTML de leitura de prova: se estiver usando um plugin de tema personalizado, você pode escrever uma linha de código para incluir um estilo personalizado para todos os arquivos HTML. Isso só se aplica a arquivos HTML de leitura de prova que não têm um estilo aplicado individualmente. Mais informações sobre temas personalizados estão disponíveis no [Guia de Temas do PKP](https://docs.pkp.sfu.ca/pkp-theming-guide/en/).
+Para estilizar todos os arquivos HTML de leitura de prova: se estiver usando um plugin de tema personalizado, você pode escrever uma linha de código para incluir um estilo personalizado para todos os arquivos HTML. Isso só se aplica a arquivos HTML de leitura de prova que não têm um estilo aplicado individualmente. Mais informações sobre temas personalizados estão disponíveis no [Guia de Temas do PKP](/pkp-theming-guide/en/).
 
 ##### Adicionar imagens e multimídia a um componente HTML
 
@@ -430,7 +430,7 @@ Cada referência deve estar em uma linha separada e você deve certificar-se de 
 
 Quando o artigo for publicado, as referências aparecerão na página do artigo e as referências serão submetidas ao CrossRef.
 
-Depois de exportar os metadados do artigo para Crossref, você pode inserir os DOIs para as referências do artigo do Crossref, se usar o plugin Crossref Reference Linking. As instruções sobre como usar o plugin estão disponíveis no [Guia de plugins do Crossref](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/references).
+Depois de exportar os metadados do artigo para Crossref, você pode inserir os DOIs para as referências do artigo do Crossref, se usar o plugin Crossref Reference Linking. As instruções sobre como usar o plugin estão disponíveis no [Guia de plugins do Crossref](/crossref-ojs-manual/en/references).
 
 Depois de configurar o plug-in e exportar os metadados do artigo para o Crossref, você pode inserir os DOIs do Crossref de volta nas referências:
 
@@ -631,7 +631,7 @@ A URL do artigo sempre apontará para a versão mais recente, estando as versõe
 
 ### DOIs e indexação de versões
 
-Quando um DOI for atribuído à versão original, ele não será alterado automaticamente. Metadados CrossRef previamente depositados também não serão atualizados automaticamente. Se os metadados do artigo foram alterados, recomendamos atualizar os metadados CrossRef no Plugin de Exportação CrossRef XML, depositando manualmente o artigo atualizado. Para obter instruções sobre como depositar manualmente um artigo, consulte o [CrossRef Plugin Guide - Manual Deposits do PKP](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/config#manual-deposits).
+Quando um DOI for atribuído à versão original, ele não será alterado automaticamente. Metadados CrossRef previamente depositados também não serão atualizados automaticamente. Se os metadados do artigo foram alterados, recomendamos atualizar os metadados CrossRef no Plugin de Exportação CrossRef XML, depositando manualmente o artigo atualizado. Para obter instruções sobre como depositar manualmente um artigo, consulte o [CrossRef Plugin Guide - Manual Deposits do PKP](/crossref-ojs-manual/en/config#manual-deposits).
 
 Indexandores e repositórios que usam a OAI para a coletar os metadados, precisarão ser atualizados, coletando novamente os metadados do artigo para atualizar para a nova versão.
 
@@ -656,14 +656,14 @@ OJS é atualmente projetado para um modelo de publicação tradicional, em que o
 * Quando o próximo artigo estiver pronto, atribua-o a **Eduções Anteriores > Edição atual**. Este artigo será publicado imediatamente na página de edição atual. Se estiver usando DOIs, certifique-se de **Atribuir Identificador** antes de publicar. Se o seu registro no DOI não for automatizado, registre manualmente o seu DOI mais recente.
 * Note que padrões DOI padrão são gerados usando números de edções:
      * Se você planeja gerar um sufixo do DOI com base na numeração vol/edição, não mude a questão mais tarde.
-     * Se você pretende alterar a numeração de edições, não gere um sufixo usando os valores padrão. Escolha gerar um padrão personalizado em vez disso. Veja [ documentação de Configuração DOI ](https://docs.pkp.sfu.ca/doi-plugin/en/) para mais detalhes.
-* Depois que a edição atual for concluída, você pode querer renomeá-la de acordo com a convenção de nome padrão (e. g., Volume 2, Edição 5), indo para [Editar](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#edit-issue).
+     * Se você pretende alterar a numeração de edições, não gere um sufixo usando os valores padrão. Escolha gerar um padrão personalizado em vez disso. Veja [ documentação de Configuração DOI ](/doi-plugin/en/) para mais detalhes.
+* Depois que a edição atual for concluída, você pode querer renomeá-la de acordo com a convenção de nome padrão (e. g., Volume 2, Edição 5), indo para [Editar](/learning-ojs/en/production-publication#edit-issue).
 * Se você mudou apenas o Título da edição:
     * Este campo não é exportado para CrossRef, DOAJ ou PubMed, mas é usado para DataCite. Se você usar DataCite, lembre-se de atualizar esse registro reenviando metadados através do plugin DataCite.
-* Se você ativou [o plugin de Idioma do Estilo de Citação](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#citation-style-language-plugin) no seu diário, este plugin deve ser desativado, pois você terá citações incorretas no bloco "Como Citar" de seus artigos devido à alteração de números de issues.
-* Considere o uso do recurso [recurso de versionamento de artigo](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#versioning-of-articles) para publicar a versão inicial da visualização antecipada do artigo. Quando a versão final estiver pronta, crie uma Nova Versão e a publique.
+* Se você ativou [o plugin de Idioma do Estilo de Citação](/learning-ojs/en/settings-website#citation-style-language-plugin) no seu diário, este plugin deve ser desativado, pois você terá citações incorretas no bloco "Como Citar" de seus artigos devido à alteração de números de issues.
+* Considere o uso do recurso [recurso de versionamento de artigo](/learning-ojs/en/production-publication#versioning-of-articles) para publicar a versão inicial da visualização antecipada do artigo. Quando a versão final estiver pronta, crie uma Nova Versão e a publique.
 
-Uma vez que novos artigos serão publicados imediatamente, criar etapas de verificação no seu fluxo de trabalho usando o artigo [Pré-visualize recursos](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#preview-issue-and-articles) para verificar se há metadados e galerias precisas.
+Uma vez que novos artigos serão publicados imediatamente, criar etapas de verificação no seu fluxo de trabalho usando o artigo [Pré-visualize recursos](/learning-ojs/en/production-publication#preview-issue-and-articles) para verificar se há metadados e galerias precisas.
 
 ### Use o Plugin Forthcoming - para Publicação Contínua
 
@@ -673,7 +673,7 @@ Veja o arquivo [README do Forthcoming](https://github.com/ajnyga/forthcoming#rea
 
 ### Usar Páginas Customizadas - para Publicação Continuada e Visualização Antecipada
 
-Crie uma Página personalizada em [Configurações de navegação](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#navigation) e adicione artigos a ela.
+Crie uma Página personalizada em [Configurações de navegação](/learning-ojs/en/settings-website#navigation) e adicione artigos a ela.
 
 Esta opção é totalmente separada do fluxo de trabalho de Submissão regular, e requer adição e remoção manual de metadados do artigo e/ou texto completo.
 
@@ -681,7 +681,7 @@ Em uma página Personalizada em branco, os periódicos podem fornecer:
 
 * Uma lista de artigos com um mínimo de metadados e sem artigos em texto integral
 * Uma lista de artigos com metadados completos e sem artigos em texto integral
-* Uma lista de artigos com hiperlinks para versões de texto completo/visualização antecipada (os arquivos devem ser hospedados em outro lugar, tal como na [Biblioteca de Publicador](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#publisher-library))
+* Uma lista de artigos com hiperlinks para versões de texto completo/visualização antecipada (os arquivos devem ser hospedados em outro lugar, tal como na [Biblioteca de Publicador](/learning-ojs/en/settings-workflow#publisher-library))
 
 Quando um novo artigo estiver pronto para ser compartilhado, adicione-o manualmente à página personalizada. Então, quando a questão inteira do artigo ou da versão final do mesmo artigo estiver pronta para ser publicada, remova-o manualmente da página personalizada.
 
@@ -691,13 +691,13 @@ O conteúdo de páginas personalizadas não aparecerá nas buscas por palavra-ch
 
 Você pode querer alterar algumas configurações do periódico para refletir a alteração no horário de publicação:
 
-* [Ano de Direitos Autorais Padrão](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution): para um modelo de publicação contínuo, selecione a data de publicação do artigo. Esse padrão pode ser substituído caso a caso.
-* [Políticas de Periódico](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup): claramente comunica a programação e a frequência de publicação em "Sobre o Diário".
-* [Personalize o rótulo “Edição atual” na página inicial](https://docs.pkp.sfu.ca/translating-guide/en/customize-locale#example-customize-the-current-issue-label-on-homepage): se você quiser alterar o rótulo "edição atual" na página inicial para "publicações atuais" ou "artigos atuais", você pode fazer isso através do plugin Custom Locale (em OJS 3.2 ou mais recente).
+* [Ano de Direitos Autorais Padrão](/learning-ojs/3.4/en/settings-distribution): para um modelo de publicação contínuo, selecione a data de publicação do artigo. Esse padrão pode ser substituído caso a caso.
+* [Políticas de Periódico](/learning-ojs/en/journal-setup): claramente comunica a programação e a frequência de publicação em "Sobre o Diário".
+* [Personalize o rótulo “Edição atual” na página inicial](/translating-guide/en/customize-locale#example-customize-the-current-issue-label-on-homepage): se você quiser alterar o rótulo "edição atual" na página inicial para "publicações atuais" ou "artigos atuais", você pode fazer isso através do plugin Custom Locale (em OJS 3.2 ou mais recente).
 
 ### Comunicações
 
-Se quiser avisar seus leitores quando cada novo artigo for publicado, você terá que criar um Comunicado individual, pois a mensagem de notificação automática de uma nova publicação só pode ser enviada quando uma nova edição é publicada. Veja o capítulo [Configurações do Site](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website.html#announcements) para informações sobre Avisos.
+Se quiser avisar seus leitores quando cada novo artigo for publicado, você terá que criar um Comunicado individual, pois a mensagem de notificação automática de uma nova publicação só pode ser enviada quando uma nova edição é publicada. Veja o capítulo [Configurações do Site](/learning-ojs/en/settings-website.html#announcements) para informações sobre Avisos.
 
 Se o seu periódico havia usado anteriormente um modelo baseado em problemas tradicionais e agora mudou para um modelo de publicação contínua. Talvez você precise atualizar as agências de terceiros, incluindo:
 

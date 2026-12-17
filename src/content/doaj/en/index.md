@@ -22,9 +22,9 @@ Are you ready? Your journal must:
 
 1.  Comply with DOAJ’s [Open Access Policy](https://blog.doaj.org/2020/11/17/what-does-doaj-define-as-open-access/).
 2.  Have a website with a dedicated URL and homepage.    
-3.  Have a confirmed journal title and [ISSN](https://docs.pkp.sfu.ca/getting-found-staying-found/en/getting-found-visibility#issns).    
+3.  Have a confirmed journal title and [ISSN](/getting-found-staying-found/en/getting-found-visibility#issns).    
 4.  Follow a quality control process including having an editorial board, a peer review process, and limits on the publication of research papers authored by editors, members of the editorial board, or reviewers.    
-5.  Have clearly stated copyright and licensing terms applied to all articles. See [Copyright and Licensing](https://docs.pkp.sfu.ca/journal-policies-workflows/en/copyright-licensing) to learn more.    
+5.  Have clearly stated copyright and licensing terms applied to all articles. See [Copyright and Licensing](/journal-policies-workflows/en/copyright-licensing) to learn more.    
 6.  Have published at least 5 research articles in the last year; for new or flipped journals - have a publishing history of more than 1 year, or at least 10 open access research articles.    
 
 See [the DOAJ’s Guide to Applying](https://doaj.org/apply/guide/) for a full list of DOAJ’s basic criteria for inclusion.
@@ -51,7 +51,7 @@ The DOAJ requires journals to adopt a form of Libre Open Access—a type of open
 
 **The journal website must display its open access statement. Where can we find this information?**
 
-* Enter this information in Journal Settings > Masthead > Description > About the Journal. See [Learning OJS: Journal Settings - Masthead.](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead) Provide the link to the About the journal page.
+* Enter this information in Journal Settings > Masthead > Description > About the Journal. See [Learning OJS: Journal Settings - Masthead.](/learning-ojs/en/journal-setup#masthead) Provide the link to the About the journal page.
 * You may want to create a section in the About the Journal text box for the Open Access statement.
 * An example of an acceptable OA statement is: 
 > This is an open access journal which means that all content is freely available without charge to the user or his/her institution. Users are allowed to read, download, copy, distribute, print, search, or link to the full texts of the articles, or use them for any other lawful purpose, without asking prior permission from the publisher or the author.
@@ -66,12 +66,12 @@ The DOAJ requires journals to adopt a form of Libre Open Access—a type of open
 **Journal Title**
 
 * The journal title must match the registration information submitted to the [ISSN Portal.](https://portal.issn.org/)
-* Enter this information in Journal Settings > Masthead > Journal Identity > Journal Title. See [Learning OJS: Journal Settings - Masthead.](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+* Enter this information in Journal Settings > Masthead > Journal Identity > Journal Title. See [Learning OJS: Journal Settings - Masthead.](/learning-ojs/en/journal-setup#masthead).
     
 **Alternative title (including the translation of the title)** (optional)
 
 * If the journal has an acronym or abbreviated title, or if your journal is multilingual and uses a translated title, include it here. This field can be left blank.    
-* Enter this information in in Journal Settings > Masthead > Journal Identity > Journal Title in the respective language tab. For language setup instructions see [Learning OJS: Website settings - Languages.](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#languages)
+* Enter this information in in Journal Settings > Masthead > Journal Identity > Journal Title in the respective language tab. For language setup instructions see [Learning OJS: Website settings - Languages.](/learning-ojs/en/settings-website#languages)
 * To add an abbreviated title, enter this information in Settings > Masthead > Journal Identity > Journal Abbreviation.
     
 **Link to the journal’s homepage**
@@ -81,14 +81,14 @@ The DOAJ requires journals to adopt a form of Libre Open Access—a type of open
 **ISSN (print)** (only add if you have one)
 
 * Enter this information in two locations:
-	* Journal Settings > Masthead > Publishing Details > ISSN (this is not a public field and is used for 3rd party metadata services). See [Learning OJS: Journal Settings - Masthead.](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead)
-	* Add the ISSN to your journal footer for it to appear on your site. See [Learning OJS: Website Settings - Appearance setup](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#setup).
+	* Journal Settings > Masthead > Publishing Details > ISSN (this is not a public field and is used for 3rd party metadata services). See [Learning OJS: Journal Settings - Masthead.](/learning-ojs/en/journal-setup#masthead)
+	* Add the ISSN to your journal footer for it to appear on your site. See [Learning OJS: Website Settings - Appearance setup](/learning-ojs/en/settings-website#setup).
     
 **ISSN (online)**
 
 * Enter this information in two locations:
-	* Journal Settings > Masthead > Publishing Details > ISSN (this is not a public field and is used for 3rd party metadata services). See [Learning OJS: Journal Settings - Masthead.Learning OJS: Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
-	* Add the ISSN your journal footer for it to appear on your site. See [Learning OJS: Website Settings - Appearance setup](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#setup).
+	* Journal Settings > Masthead > Publishing Details > ISSN (this is not a public field and is used for 3rd party metadata services). See [Learning OJS: Journal Settings - Masthead.Learning OJS: Journal Settings](/learning-ojs/en/journal-setup#masthead).
+	* Add the ISSN your journal footer for it to appear on your site. See [Learning OJS: Website Settings - Appearance setup](/learning-ojs/en/settings-website#setup).
     
 **Up to 6 subject keywords in English**
 
@@ -103,18 +103,18 @@ The DOAJ requires journals to adopt a form of Libre Open Access—a type of open
 **Publisher’s name**
 
 * Enter this information in two locations:
-	* Journal Settings > Masthead > Publishing Details > Publisher (this is not a public field and is used for 3rd party metadata services). See [Learning OJS: Journal Settings - Masthead.](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
-	* Journal Settings > Contact > Mailing Address (information entered here will appear on the Contact page of your site where DOAJ can see it). See [Learning OJS: Journal Settings - Masthead.](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead)
+	* Journal Settings > Masthead > Publishing Details > Publisher (this is not a public field and is used for 3rd party metadata services). See [Learning OJS: Journal Settings - Masthead.](/learning-ojs/en/journal-setup#masthead).
+	* Journal Settings > Contact > Mailing Address (information entered here will appear on the Contact page of your site where DOAJ can see it). See [Learning OJS: Journal Settings - Masthead.](/learning-ojs/en/journal-setup#masthead)
     
 **Publisher’s country**
 
-* Enter this information at Journal Settings > Contact > Mailing Address. A full mailing address is preferred. See [Learning OJS: Journal Settings - Masthead.](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+* Enter this information at Journal Settings > Contact > Mailing Address. A full mailing address is preferred. See [Learning OJS: Journal Settings - Masthead.](/learning-ojs/en/journal-setup#masthead).
 * The country will appear on the Contact page of your site.
 
 #### Other organisation, if applicable (Optional)
 
 **Other organisation's name** and **Other organisation's country**
-* Information about a society or institution that sponsors or supports the journal can be entered in Journal Settings > Masthead > Description > About the Journal. See [Learning OJS: Journal Settings - Masthead.Learning OJS: Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+* Information about a society or institution that sponsors or supports the journal can be entered in Journal Settings > Masthead > Description > About the Journal. See [Learning OJS: Journal Settings - Masthead.Learning OJS: Journal Settings](/learning-ojs/en/journal-setup#masthead).
 * You may want to create a special section on the About the Journal page about a sponsoring organization. Both fields can be left blank.
 
 ### Copyright & licensing
@@ -134,12 +134,12 @@ The DOAJ requires journals to adopt a form of Libre Open Access—a type of open
 	* Public domain
 	* Publisher’s own license
     
-For more information see [the Creative Commons page on licenses](https://creativecommons.org/about/cclicenses/) and [Journal Policies and Workflows: Creative Commons Licenses.](https://docs.pkp.sfu.ca/journal-policies-workflows/en/copyright-licensing#creative-commons-licenses)
+For more information see [the Creative Commons page on licenses](https://creativecommons.org/about/cclicenses/) and [Journal Policies and Workflows: Creative Commons Licenses.](/journal-policies-workflows/en/copyright-licensing#creative-commons-licenses)
     
 ***Where can we find this information?***
 
-* Select the CC license in OJS at Distribution Settings > License. See [Learning OJS: Distribution Settings - License](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution#license) and [Journal Policies and Workflows: Where to add Copyright and Licensing Information in OJS](https://docs.pkp.sfu.ca/journal-policies-workflows/en/copyright-licensing#where-to-add-copyright-and-licensing-information-in-ojs). The license you select here will be added to article metadata and will appear on article landing pages.
-* Additionally, to display general information about which license the journal uses, you can add it to your Copyright Notice under Workflow Settings > Author Guidelines > Copyright Notice. It will be displayed on the public Submission page. You can also add it to your [About the Journal page](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead), to [the footer of your site](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#appearance), or another place.
+* Select the CC license in OJS at Distribution Settings > License. See [Learning OJS: Distribution Settings - License](/learning-ojs/3.4/en/settings-distribution#license) and [Journal Policies and Workflows: Where to add Copyright and Licensing Information in OJS](/journal-policies-workflows/en/copyright-licensing#where-to-add-copyright-and-licensing-information-in-ojs). The license you select here will be added to article metadata and will appear on article landing pages.
+* Additionally, to display general information about which license the journal uses, you can add it to your Copyright Notice under Workflow Settings > Author Guidelines > Copyright Notice. It will be displayed on the public Submission page. You can also add it to your [About the Journal page](/learning-ojs/en/journal-setup#masthead), to [the footer of your site](/learning-ojs/en/settings-website#appearance), or another place.
 * If your journal uses more than one license type, do not select a single license under Distribution settings. Instead, specify the conditions of license assignment under Workflow Settings > Author Guidelines > Copyright Notice. It will be displayed on the journal’s Submissions page.
 
 #### Embedded licenses
@@ -154,7 +154,7 @@ For more information see [the Creative Commons page on licenses](https://creativ
 
 **For all the licenses you have indicated above, do authors retain the copyright and full publishing rights without restrictions?**
 
-* Select “Yes” or “No”. Answer "No" if authors transfer copyright or assign any exclusive rights to the journal or the publisher (including commercial rights). For more information see [Journal Policies and Workflows: Copyright and Licensing](https://docs.pkp.sfu.ca/journal-policies-workflows/en/copyright-licensing).
+* Select “Yes” or “No”. Answer "No" if authors transfer copyright or assign any exclusive rights to the journal or the publisher (including commercial rights). For more information see [Journal Policies and Workflows: Copyright and Licensing](/journal-policies-workflows/en/copyright-licensing).
  
 ***Where can we find this information?***
 
@@ -176,11 +176,11 @@ For more information see [the Creative Commons page on licenses](https://creativ
 	* Open peer review
 	* Other
     
-The type of review must be clearly labeled and described. “Editorial Review” is only valid for journals in Arts or Humanities. Non-humanities journals may not use this option with the DOAJ. For more on different review types, see [Learning OJS: Editorial Workflow - Understanding Different Types of Review](https://docs.pkp.sfu.ca/learning-ojs/en/editorial-workflow#understanding-different-types-of-review)
+The type of review must be clearly labeled and described. “Editorial Review” is only valid for journals in Arts or Humanities. Non-humanities journals may not use this option with the DOAJ. For more on different review types, see [Learning OJS: Editorial Workflow - Understanding Different Types of Review](/learning-ojs/en/editorial-workflow#understanding-different-types-of-review)
     
 ***Where can we find this information?***
 
-* You can enter the details of your journal’s review in Journal Settings > Masthead > Description > About the Journal. See [Learning OJS: Journal Settings - Masthead](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+* You can enter the details of your journal’s review in Journal Settings > Masthead > Description > About the Journal. See [Learning OJS: Journal Settings - Masthead](/learning-ojs/en/journal-setup#masthead).
 * If your journal has different review processes for different sections, you can add those details in each section’s policy under Journal Settings > Sections > Edit > Section Policy. Information entered here will be displayed publicly on the Submissions page and also presented to authors during submission.
 * You can also create a special section on the About the Journal page to describe the review process and provide a link to it.
 
@@ -199,22 +199,22 @@ The type of review must be clearly labeled and described. “Editorial Review”
 
 **Link to the journal’s Aims & Scope**
 
-* Enter this information in Journal Settings > Masthead > Description > About the Journal. See [Learning OJS: Journal Settings - Masthead](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+* Enter this information in Journal Settings > Masthead > Description > About the Journal. See [Learning OJS: Journal Settings - Masthead](/learning-ojs/en/journal-setup#masthead).
 * You may want to create a section in the About the Journal text box for the journal’s Aims & Scope. It will appear publicly on the About > About the Journal page.
     
 **Link to the journal’s Editorial board**
 
-* Enter this information under Journal Settings > Masthead > Key Information > Editorial Team. See [Learning OJS: Journal Settings - Masthead](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+* Enter this information under Journal Settings > Masthead > Key Information > Editorial Team. See [Learning OJS: Journal Settings - Masthead](/learning-ojs/en/journal-setup#masthead).
 * This will appear publicly under About > Editorial Team.
 
 **Link to the journal’s Instructions for Authors**
 
-* Enter this information in Workflow Settings > Submission > Author Guidelines. See [Learning OJS: Workflow Settings - Author Guidelines](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#author-guidelines).
+* Enter this information in Workflow Settings > Submission > Author Guidelines. See [Learning OJS: Workflow Settings - Author Guidelines](/learning-ojs/en/settings-workflow#author-guidelines).
 * Information entered in Author Guidelines and Submission Preparation Checklist will appear publicly on the Submissions page.
     
 **Average number of weeks between article submission & publication**
 
-* You should include a number here for the average number of weeks taken by your journal from submission of the paper to online publication. You can calculate this number as explained in [Plan S: Statistics](https://docs.pkp.sfu.ca/plan-s/en/#statistics) guide.
+* You should include a number here for the average number of weeks taken by your journal from submission of the paper to online publication. You can calculate this number as explained in [Plan S: Statistics](/plan-s/en/#statistics) guide.
     
 
 ### Business Model
@@ -229,9 +229,9 @@ The type of review must be clearly labeled and described. “Editorial Review”
  ***Where can we find this information?***
 
 * You can enter APC-related information in one or more of the following places:
-	* Website Settings > Setup > Information > For Authors. It will appear in the “Information: For Authors” block on the sidebar or footer (depending on journal theme). See [Learning OJS: Website Settings - Information setup](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#information).
-	* Workflow Settings > Submission > Submission Preparation Checklist and/or Author Guidelines. It will appear on the public Submission page. See [Learning OJS: Workflow Settings - Checklist](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#checklist).
-	* Journal Settings > Masthead > Description > About the Journal. It will appear on the About page. See [Learning OJS: Journal Settings - Masthead](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+	* Website Settings > Setup > Information > For Authors. It will appear in the “Information: For Authors” block on the sidebar or footer (depending on journal theme). See [Learning OJS: Website Settings - Information setup](/learning-ojs/en/settings-website#information).
+	* Workflow Settings > Submission > Submission Preparation Checklist and/or Author Guidelines. It will appear on the public Submission page. See [Learning OJS: Workflow Settings - Checklist](/learning-ojs/en/settings-workflow#checklist).
+	* Journal Settings > Masthead > Description > About the Journal. It will appear on the About page. See [Learning OJS: Journal Settings - Masthead](/learning-ojs/en/journal-setup#masthead).
     
  DOAJ requires that you include information about charges even if they are zero.
   
@@ -278,8 +278,8 @@ Journals are encouraged to follow these best practices, but they are NOT REQUIRE
 
 _Institutional archives and publishers’ own online archives are not valid._
     
-* If you are a member of LOCKSS or CLOCKSS, enable archiving in Distribution Settings > Archiving > LOCKSS and CLOCKSS. See [Learning OJS: Distribution Settings - Archiving](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution#archiving).
-* The PKP PN is available for free as part of OJS. Please read the [PKP Preservation Network Guide](https://docs.pkp.sfu.ca/pkp-pn/en/) for more information.
+* If you are a member of LOCKSS or CLOCKSS, enable archiving in Distribution Settings > Archiving > LOCKSS and CLOCKSS. See [Learning OJS: Distribution Settings - Archiving](/learning-ojs/3.4/en/settings-distribution#archiving).
+* The PKP PN is available for free as part of OJS. Please read the [PKP Preservation Network Guide](/pkp-pn/en/) for more information.
 
 ***Where can we find this information? (If Archived)***
 
@@ -299,7 +299,7 @@ _Institutional archives and publishers’ own online archives are not valid._
     
 ***Where can we find this information? (If existing policy)***
 
-* In OJS, display the journal’s Author Self-Archiving Policy on your About page or under Author Guidelines or as part of the Copyright Statement. Read more at [Journal Policies and Workflows: Self-Archiving Policies](https://docs.pkp.sfu.ca/journal-policies-workflows/en/oa-policies#self-archiving-policies).
+* In OJS, display the journal’s Author Self-Archiving Policy on your About page or under Author Guidelines or as part of the Copyright Statement. Read more at [Journal Policies and Workflows: Self-Archiving Policies](/journal-policies-workflows/en/oa-policies#self-archiving-policies).
 * If the policy was added to one of the above databases, link to the policy page there.
     
 ### Unique identifiers & structured data
@@ -314,11 +314,11 @@ _Institutional archives and publishers’ own online archives are not valid._
 	* Other
 	* The journal does not use persistent article identifiers
 
-OJS can generate DOIs as part of the metadata and allows deposit of those DOIs directly to CrossRef, DataCite, or mEDRA (with respective membership) . See the [DOI Plugin Guide](https://docs.pkp.sfu.ca/doi-plugin/en/) and [the Crossref OJS Manual](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/) for more details on how to set up DOIs in OJS.
+OJS can generate DOIs as part of the metadata and allows deposit of those DOIs directly to CrossRef, DataCite, or mEDRA (with respective membership) . See the [DOI Plugin Guide](/doi-plugin/en/) and [the Crossref OJS Manual](/crossref-ojs-manual/en/) for more details on how to set up DOIs in OJS.
     
 ## Upgrading from OJS 2 to 3
 
 If you have upgraded from OJS 2 to OJS 3 after your DOAJ application was accepted, you will need to do the following:
 * Check that the journal information required in the application is still present on your journal website and in the same places. Information about the journal is included on different pages in OJS 2 and OJS 3.
 * Submit an update request to DOAJ where page URLs have changed (e.g. About, Contact, etc.).
-* If you send article metadata to DOAJ, check that [the DOAJ export plugin](https://docs.pkp.sfu.ca/admin-guide/3.3/en/data-import-and-export#doaj-export-plugin) is enabled and the API key is entered.
+* If you send article metadata to DOAJ, check that [the DOAJ export plugin](/admin-guide/3.3/en/data-import-and-export#doaj-export-plugin) is enabled and the API key is entered.

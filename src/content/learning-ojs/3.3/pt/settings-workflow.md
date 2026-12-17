@@ -98,7 +98,7 @@ Clique no botão **Salvar** para registrar suas alterações.
 
 ![OJS 3.3 notificação da tela de submissão do autor.](./assets/learning-ojs3.1-jm-settings-review-reminders.png)
 
-Observe que algumas configurações do sistema devem ser definidas pelo Administrador do Site para enviar e-mail. Consulte o [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/email) para obter mais informações.
+Observe que algumas configurações do sistema devem ser definidas pelo Administrador do Site para enviar e-mail. Consulte o [Administrator's Guide](/admin-guide/en/email) para obter mais informações.
 
 ### Orientações ao avaliador
 
@@ -193,7 +193,7 @@ Esta seção permite configurar os e-mails que serão enviados do sistema.
 
 ### Modelos de e-mail
 
-O OJS facilita a comunicação do fluxo de trabalho por meio do uso de mensagens de modelos de e-mail. Observe que algumas configurações são necessárias para enviar e-mail. Consulte o [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/email) para obter mais informações.
+O OJS facilita a comunicação do fluxo de trabalho por meio do uso de mensagens de modelos de e-mail. Observe que algumas configurações são necessárias para enviar e-mail. Consulte o [Administrator's Guide](/admin-guide/en/email) para obter mais informações.
 
 Você pode visualizar e modificar os modelos de e-mail pré-estabelecidos. Você visualizará uma lista na guia “Modelos de E-mail”. O título e o resumo de cada um são exibidos na lista.
 

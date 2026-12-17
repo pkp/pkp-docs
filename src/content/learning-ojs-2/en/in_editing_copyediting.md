@@ -2,7 +2,7 @@
 
 ## The "Section Editor as Copyeditor" Process
 
-Copyediting consists of checking the submission for grammatical or stylistic errors. The journal has two options for the copyediting process. In [Chapter 5 ](https://docs.pkp.sfu.ca/learning-ojs-2/en/step_four_management)the Journal Manager can choose to have the Editor or Section Editor act as the Copyeditor, or allow the Editor or Section Editor to select a separate Copyeditor.
+Copyediting consists of checking the submission for grammatical or stylistic errors. The journal has two options for the copyediting process. In [Chapter 5 ](/learning-ojs-2/en/step_four_management)the Journal Manager can choose to have the Editor or Section Editor act as the Copyeditor, or allow the Editor or Section Editor to select a separate Copyeditor.
 
 If you as the Section Editor are doing the copyediting, follow the 3 copyediting steps:
 
@@ -49,7 +49,7 @@ This will generate with prepared email template text automatically provided.
 ![Send Email](images/chapter8/copyeditor_assign_4.png)  
 
 
-For details on the Copyeditor's tasks and the order in which they are performed, see Chapter 10: [Copyeditors](https://docs.pkp.sfu.ca/learning-ojs-2/en/copyeditors).
+For details on the Copyeditor's tasks and the order in which they are performed, see Chapter 10: [Copyeditors](/learning-ojs-2/en/copyeditors).
 
 Once the Copyeditor has completed the first stage of copyediting, both you and the Author will receive an email notification. The Author will review the changes and make any final changes of their own. You will be able to access both revisions from the copyediting section of the submission record. Remember to use the Acknowledge icon to let the Author and Copyeditor know that you have received their revisions.
 

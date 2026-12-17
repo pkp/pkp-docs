@@ -38,7 +38,7 @@ Agora, com os temas disponíveis, volte à guia Aparência e experimente os dife
 5. Abra a página inicial do seu site em uma nova aba ou janela do seu navegador para ver como o site fica com o novo tema ou subtema e com diferentes opções de configuração.
 6. Se as alterações não estiverem ativas, talvez seja necessário limpar o cache no menu Administração.
 
-A partir do OJS/OMP/OPS 3.3, o **Tema Padrão** foi auditado externamente para acessibilidade e adere às práticas recomendadas, como contraste de cores, navegação pelo teclado e foco de formulário/link. [PKP Accessibility Statement](https://docs.pkp.sfu.ca/accessibility-statement/) contém mais detalhes.
+A partir do OJS/OMP/OPS 3.3, o **Tema Padrão** foi auditado externamente para acessibilidade e adere às práticas recomendadas, como contraste de cores, navegação pelo teclado e foco de formulário/link. [PKP Accessibility Statement](/accessibility-statement/) contém mais detalhes.
 
 Se desejar fazer pequenas alterações no design e layout do seu site, pode carregar uma folha de estilo de jornal em Definições do site > Aspecto > Avançado.
 
@@ -50,7 +50,7 @@ Se desejar fazer pequenas alterações no design e layout do seu site, pode carr
 
 - **Imagem de fundo do cabeçalho**: habilite essa função se você quiser que a imagem da página inicial carregada seja mostrada como fundo de cabeçalho.
 
-Para mais opções de personalização de temas, consulte o [Designing Your Journal](https://docs.pkp.sfu.ca/designing-your-journal/en/). Observe que as alterações feitas nos temas podem afetar a acessibilidade dos periódicos.
+Para mais opções de personalização de temas, consulte o [Designing Your Journal](/designing-your-journal/en/). Observe que as alterações feitas nos temas podem afetar a acessibilidade dos periódicos.
 
 ### Configurar
 
@@ -68,9 +68,9 @@ Em Configurar, você pode carregar imagens (logotipo, miniatura, homepage) na p�
 
 Onde você pode fazer upload de sua folha de estilo de revista, Favicon e conteúdo adicional.
 
-- **Folha de estilos da revista**: essa função deve ser usada para carregar uma folha de estilo única para seu periódico. Instruções sobre como modificar o CSS estão disponíveis no guia [Projetando seu diário: criando uma folha de estilo](https://docs.pkp.sfu.ca/designing-your-journal/en/creating-stylesheet).
+- **Folha de estilos da revista**: essa função deve ser usada para carregar uma folha de estilo única para seu periódico. Instruções sobre como modificar o CSS estão disponíveis no guia [Projetando seu diário: criando uma folha de estilo](/designing-your-journal/en/creating-stylesheet).
 
-Se quiser fazer mudanças mais significativas no design ou dar ao seu site um visual inteiramente único, você pode desenvolver seu próprio tema ou subtema. As instruções estão disponíveis no [Guia de Temas PKP](https://docs.pkp.sfu.ca/pkp-theming-guide/en/).
+Se quiser fazer mudanças mais significativas no design ou dar ao seu site um visual inteiramente único, você pode desenvolver seu próprio tema ou subtema. As instruções estão disponíveis no [Guia de Temas PKP](/pkp-theming-guide/en/).
 
 - **Favicon**: essa função permite adicionar um [favicon](https://en.wikipedia.org/wiki/Favicon) a ser exibido na barra de endereços do navegador do leitor.
 
@@ -229,7 +229,7 @@ Lembre-se de clicar em Salvar para gravar a modificação.
 
 O OJS 3 tem uma série de plugins que você pode habilitar para ajudar a melhorar a experiência do usuário e a capacidade de descoberta de seu conteúdo e periódico. Esta seção definirá os diferentes plugins disponíveis no OJS e como configurá-los e utilizá-los.
 
-Como alguns dos plugins abaixo são plugins de terceiros, pode ser necessário baixar o arquivo zip do GitHub e carregá-lo em seu periódico. Para informações gerais sobre plugins e como instalá-los e ativá-los, consulte [Learning OJS 3 - Plugins](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#plugins).
+Como alguns dos plugins abaixo são plugins de terceiros, pode ser necessário baixar o arquivo zip do GitHub e carregá-lo em seu periódico. Para informações gerais sobre plugins e como instalá-los e ativá-los, consulte [Learning OJS 3 - Plugins](/learning-ojs/en/settings-website#plugins).
 
 Observe que como o PKP não mantém plugins de terceiros, não podemos garantir que ele funcionará com sua versão do OJS.
 

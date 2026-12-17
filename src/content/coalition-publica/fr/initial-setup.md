@@ -218,4 +218,3 @@ Dans votre fichier de configuration OJS (​`config.inc.php`​ dans le réperto
 Vous n’aurez pas à mémoriser la valeur de ce paramètre, mais si vous le perdez, tous ceux utilisant les ​*Clés API​* devront en obtenir une nouvelle.
 
 Un coup le paramètre renseigné, sauvegardez le fichier.
-

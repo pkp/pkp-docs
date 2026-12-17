@@ -15,4 +15,4 @@ Learning OJS 3.5:
 
 ---
 
-Previous versions of Learning OJS available here: [OJS 3.4](https://docs.pkp.sfu.ca/learning-ojs/3.4/), [OJS 3.3](https://docs.pkp.sfu.ca/learning-ojs/3.3/)
+Previous versions of Learning OJS available here: [OJS 3.4](/learning-ojs/3.4/), [OJS 3.3](/learning-ojs/3.3/)

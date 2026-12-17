@@ -6,7 +6,7 @@ title: Recursos adicionais - Criando Conteúdo Acessível
 
 Apresentamos a seguir uma lista não extensa de recursos adicionais sobre a criação de conteúdo acessível.
 
-- [Projetando sua revista: temas inclusivos e acessíveis](https://docs.pkp.sfu.ca/designing-your-journal/en/inclusive-and-accessible-theming) - Um guia introdutório desenvolvido por PKP sobre como criar ou modificar sua revista para torná-la mais inclusiva e acessível para mais leitores.
+- [Projetando sua revista: temas inclusivos e acessíveis](/designing-your-journal/en/inclusive-and-accessible-theming) - Um guia introdutório desenvolvido por PKP sobre como criar ou modificar sua revista para torná-la mais inclusiva e acessível para mais leitores.
 
 - [Tutorial de Acessibilidade na Web da Estrutura da Página](https://www.w3.org/WAI/tutorials/page-structure/) - Seção de tutoriais de acessibilidade Web da W3C sobre os conceitos de Estrutura da Página, que é importante para navegação e processamento eficientes.
 

@@ -85,7 +85,7 @@ Indexing services and repositories that use OAI to harvest metadata will need to
 
 ## Capture Statistics {#statistics}
 
-Updated information on statistics will be available here at a later date. For now, you may wish to consult the [Learning OMP 3.4 chapter on statistics](https://docs.pkp.sfu.ca/learning-omp/en/statistics) to learn how to view and manage statistics about articles and readership.
+Updated information on statistics will be available here at a later date. For now, you may wish to consult the [Learning OMP 3.4 chapter on statistics](/learning-omp/en/statistics) to learn how to view and manage statistics about articles and readership.
 
 
 ## Catalog Management {#catalog-management}

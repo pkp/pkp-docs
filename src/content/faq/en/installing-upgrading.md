@@ -33,4 +33,4 @@ You may also be encountering a plugin bug, where plugins have attempted to acces
 
 This is a difficult question to answer generally, as it depends on your server's operating system, web server, PHP setup, and hosting environment.
 
-Start with your hosting provider’s documentation and support, or with your system administrator, and with the following instructions on the [PKP Administrator’s Guide on permissions](https://docs.pkp.sfu.ca/admin-guide/en/troubleshooting#permissions-file-access-etc).
+Start with your hosting provider’s documentation and support, or with your system administrator, and with the following instructions on the [PKP Administrator’s Guide on permissions](/admin-guide/en/troubleshooting#permissions-file-access-etc).

@@ -4,7 +4,7 @@ title: Journal Visibility, Discoverability, Impact, Promotion - Student Journal 
 
 # Visibility, Discoverability, Impact, Promotion
 
-These sections summarize strategies that will help expand your readership beyond the campus community, help potential authors identify the journal as a possible place of publication, and help editors analyze your journal’s impact in the field. More details are outlined in PKP’s [Getting Found, Staying Found](https://docs.pkp.sfu.ca/getting-found-staying-found/en/) guide. If your journal is affiliated with an institution, contact your institutional contact or librarian for assistance and check about the allocation of responsibility for the following tasks.
+These sections summarize strategies that will help expand your readership beyond the campus community, help potential authors identify the journal as a possible place of publication, and help editors analyze your journal’s impact in the field. More details are outlined in PKP’s [Getting Found, Staying Found](/getting-found-staying-found/en/) guide. If your journal is affiliated with an institution, contact your institutional contact or librarian for assistance and check about the allocation of responsibility for the following tasks.
 
 ## Visibility 
 
@@ -73,22 +73,22 @@ DOIs provide stable links to digital journal content: even if an article moves, 
 
 DOIs are purchased through Registration Authorities such as [CrossRef](https://www.crossref.org/services/content-registration/), [DataCite](https://datacite.org/dois.html) or [mEDRA](https://www.medra.org/). Check whether your institution/library already has an arrangement with an agency and whether your journal can use this service.
 
-PKP provides [documentation on how to set up DOIs in OJS](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/) and how to use a few related plugins for statistics and citation tracking.
+PKP provides [documentation on how to set up DOIs in OJS](/crossref-ojs-manual/en/) and how to use a few related plugins for statistics and citation tracking.
 
 ### OJS content enhancement plugins
 
 OJS comes with a few content enhancement plugins that can help **boost a journal’s visibility and usability**:
 
-* [Citation Style Language Plugin](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#citation-style-language-plugin) adds auto-generated citation in different styles to article landing pages.
-* [Most Read Articles Plugin](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#most-read-plugin) creates a “most read articles” section in the journal’s sidebar with the 5 most viewed articles (with links) in the last week, along with the number of views per article.
-* [Recommend Similar Articles](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#recommend-similar-articles-plugin) and [Recommend Articles by Author](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#recommend-articles-by-author-plugin) plugins insert a list of recommended articles on the article landing page.
-* [Keyword cloud](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#keyword-cloud-plugin) displays a cloud of keywords in the sidebar that can be clicked to navigate to tagged content.
+* [Citation Style Language Plugin](/learning-ojs/en/settings-website#citation-style-language-plugin) adds auto-generated citation in different styles to article landing pages.
+* [Most Read Articles Plugin](/learning-ojs/en/settings-website#most-read-plugin) creates a “most read articles” section in the journal’s sidebar with the 5 most viewed articles (with links) in the last week, along with the number of views per article.
+* [Recommend Similar Articles](/learning-ojs/en/settings-website#recommend-similar-articles-plugin) and [Recommend Articles by Author](/learning-ojs/en/settings-website#recommend-articles-by-author-plugin) plugins insert a list of recommended articles on the article landing page.
+* [Keyword cloud](/learning-ojs/en/settings-website#keyword-cloud-plugin) displays a cloud of keywords in the sidebar that can be clicked to navigate to tagged content.
  
 These plugins should be available in the journal’s Plugin Gallery for you to enable - if not, ask your OJS platform administrator to install them.
 
 ## Discoverability
 
-Discoverability is about readers and potential authors being able to find your content. Discoverability strategies may include getting your journal listed in directories, indexes, and databases. For an overview of different types of indexes and databases, see [Getting Found, Staying Found: Indexes and Databases](https://docs.pkp.sfu.ca/getting-found-staying-found/en/getting-found-visibility#indexes-and-databases).
+Discoverability is about readers and potential authors being able to find your content. Discoverability strategies may include getting your journal listed in directories, indexes, and databases. For an overview of different types of indexes and databases, see [Getting Found, Staying Found: Indexes and Databases](/getting-found-staying-found/en/getting-found-visibility#indexes-and-databases).
 
 For a webinar overview of these discoverability strategies see the **[video recording](https://ualberta.aviaryplatform.com/playlists/307/show/playlist_resource_id/8442/collection_resource_file_id/181149) and [slides](https://hdl.handle.net/1807/127666)** from the **Tips and Tricks to Make your Journal Content Discoverable Online** presentation at the Student Journal Forum 2023.
 
@@ -96,7 +96,7 @@ For a webinar overview of these discoverability strategies see the **[video reco
 
 **[Google](https://www.google.com/)** crawls the web and automatically adds new sites to its index, but it can take some time for Google to find new URLs. If you can’t find your journal on Google, you can [submit your URL manually](https://www.google.com/webmasters/tools/submit-url).
 
-**[Google Scholar](https://scholar.google.ca/)** identifies scholarly papers based largely on their format. [PKP’s Google Scholar Indexing guide](https://docs.pkp.sfu.ca/google-scholar/en/) provides guidance around the indexing of OJS journals in Google Scholar.
+**[Google Scholar](https://scholar.google.ca/)** identifies scholarly papers based largely on their format. [PKP’s Google Scholar Indexing guide](/google-scholar/en/) provides guidance around the indexing of OJS journals in Google Scholar.
 
 [Google Scholar’s inclusion guidelines](https://scholar.google.com/intl/en/scholar/inclusion.html) specify that **articles should meet the following criteria**:
 * Articles should be in PDF format.
@@ -111,7 +111,7 @@ For a webinar overview of these discoverability strategies see the **[video reco
 * File storage solutions, such as Google Drive or Dropbox are generally not discoverable by search engines.
 * Display platforms like [ISSUU](https://issuu.com/) convert your PDF into an image that is not readable by search engines. If you use them, make sure you have another way of distributing your content as readable text/PDF with respective metadata.
  
-For further instructions, see the [Google Scholar Indexing guide](https://docs.pkp.sfu.ca/google-scholar/en/) and [Getting Found, Staying Found: Search Engines](https://docs.pkp.sfu.ca/getting-found-staying-found/en/getting-found-visibility#search-engines).
+For further instructions, see the [Google Scholar Indexing guide](/google-scholar/en/) and [Getting Found, Staying Found: Search Engines](/getting-found-staying-found/en/getting-found-visibility#search-engines).
 
 ### Directories
 
@@ -123,7 +123,7 @@ DOAJ indexes high quality, open access, peer-reviewed journals. It accepts stude
 
 Check if your institution’s library provides assistance with preparing a DOAJ application. Here are additional application resources:
 * [DOAJ’s guide to applying](https://doaj.org/apply/guide/)
-* [PKP's DOAJ application guide for OJS journals](https://docs.pkp.sfu.ca/doaj/en/)
+* [PKP's DOAJ application guide for OJS journals](/doaj/en/)
 
 **2.  [CUR’s Undergraduate Research Journal Listing](https://www.cur.org/engage/undergraduate/journals/listing/)**
 
@@ -135,7 +135,7 @@ UlrichsWeb is a subscription directory of journal information. You might have ac
 
 ### Databases and indexes
 
-Databases are searchable collections of journal articles with metadata and full-text articles. Indexes are similar, except they only contain metadata (article title, authors, abstract, etc.). For more details on the different types of indexes and databases, see the [Getting Found, Staying Found: Indexes and Databases](https://docs.pkp.sfu.ca/getting-found-staying-found/en/getting-found-visibility#indexes-and-databases).
+Databases are searchable collections of journal articles with metadata and full-text articles. Indexes are similar, except they only contain metadata (article title, authors, abstract, etc.). For more details on the different types of indexes and databases, see the [Getting Found, Staying Found: Indexes and Databases](/getting-found-staying-found/en/getting-found-visibility#indexes-and-databases).
 
 Many indexes and databases will consider student journals for inclusion, or reach out to journals they are interested in. Because the application process can be quite involved, start by selecting and prioritizing where to apply first:
 
@@ -146,7 +146,7 @@ Many indexes and databases will consider student journals for inclusion, or reac
 * A subject librarian in your discipline and/or your faculty advisor may also offer useful recommendations.  
 
 2. **Check application requirements** and consider which applications should be part of the short, medium vs long-term planning:
-* [PKP's Index Application Guide](https://docs.pkp.sfu.ca/indexing-guide/en/) summarizes the requirements for a few known indexes, such as Web of Science, Scopus, and PubMed.
+* [PKP's Index Application Guide](/indexing-guide/en/) summarizes the requirements for a few known indexes, such as Web of Science, Scopus, and PubMed.
 * Index/database websites would usually outline their requirements and process, or have contact information to request these details.
 3.  **Keep records** of all your applications - you will be reusing a lot of the same content.
 4.  Some **revisions to your journal might be required**; for example, transparent policies about editorial processes and/or fees.
@@ -162,13 +162,13 @@ A simple way to make your journal more accessible is to have it included in your
 
 ## Impact
 
-There are many different ways to track impact at the journal, article, and author level. See [Getting Found, Staying Found: Research Impact Metrics](https://docs.pkp.sfu.ca/getting-found-staying-found/en/getting-found-increasing-impact#research-impact-metrics) for various ways of measuring these metrics.
+There are many different ways to track impact at the journal, article, and author level. See [Getting Found, Staying Found: Research Impact Metrics](/getting-found-staying-found/en/getting-found-increasing-impact#research-impact-metrics) for various ways of measuring these metrics.
 
 ### Article downloads
 
 You can **enable and display article downloads in OJS** using the following tools:
 
-* [Usage Statistics Plugin](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#usage-statistics-plugin) displays publicly the number of article downloads on the article page, in bar or line graph format. Depending on your OJS version, it may require Administrator access to be enabled.
+* [Usage Statistics Plugin](/learning-ojs/en/settings-website#usage-statistics-plugin) displays publicly the number of article downloads on the article page, in bar or line graph format. Depending on your OJS version, it may require Administrator access to be enabled.
 
  ![Bar and line graphs of article downloads.](./assets/article_downloads_bar_line_graphs.png)   
 
@@ -176,7 +176,7 @@ You can **enable and display article downloads in OJS** using the following tool
 
 ![Paperbuzz display of PDF and HTML views.](./assets/paperbuzz_views.png)  
 
-* [Article stats visualization](https://docs.pkp.sfu.ca/learning-ojs/en/statistics#articles) shows to the journal manager/editor (internally) the graph and table representations of article usage, including abstract views and full-text downloads.
+* [Article stats visualization](/learning-ojs/en/statistics#articles) shows to the journal manager/editor (internally) the graph and table representations of article usage, including abstract views and full-text downloads.
 
 ![Article views and downloads graph for editors.](./assets/article_stats_internal.png)  
     
@@ -185,7 +185,7 @@ You can **enable and display article downloads in OJS** using the following tool
 You can **track and display citation statistics** in the following ways:
 
 1.  Google Scholar’s [citation tracking](http://scholar.google.com/citations) for authors. This free tool can be used with any journal platform indexed by Google Scholar. It allows authors to see how many times and where their article was cited. Authors must register for an account, and complete a user profile.
-2.  [OJS Crossref/Scopus plugin](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/citationsplugin) adds to OJS article pages a display of citations and citation counts from Scopus, Crossref, Google Scholar and/or Europe PubMedCentral. Crossref membership is required to display citation counts from Crossref.
+2.  [OJS Crossref/Scopus plugin](/crossref-ojs-manual/en/citationsplugin) adds to OJS article pages a display of citations and citation counts from Scopus, Crossref, Google Scholar and/or Europe PubMedCentral. Crossref membership is required to display citation counts from Crossref.
 
 ![Crossref/Scopus citation plugin display on article page.](./assets/crossref_scopus_citedby.png)      
 
@@ -206,21 +206,20 @@ Tracking readership statistics can help you understand your audience. These stat
 Most content management software includes features for tracking page views and downloads. Make sure that any tool you use is transparent in your privacy policy and compliant with your jurisdiction or country. 
 
 **In OJS, you can use the following tools**:
-* [Usage Statistics Report](https://docs.pkp.sfu.ca/learning-ojs/3.3/en/statistics#usage-statistics-report) provides granular data on monthly views for the journal homepage, issue TOCs, article abstract/landing pages, and file views in CSV format.
-* [Custom Report](https://docs.pkp.sfu.ca/learning-ojs/3.3/en/statistics#generate-custom-report) allows you to generate a granular usage report, including breakdowns by countries and time periods.
+* [Usage Statistics Report](/learning-ojs/3.3/en/statistics#usage-statistics-report) provides granular data on monthly views for the journal homepage, issue TOCs, article abstract/landing pages, and file views in CSV format.
+* [Custom Report](/learning-ojs/3.3/en/statistics#generate-custom-report) allows you to generate a granular usage report, including breakdowns by countries and time periods.
 
 External tools like [Google Analytics](https://analytics.google.com/analytics/web/#/) and [Matomo](https://matomo.org/) can be used via the respective OJS plugins; [Plausible](https://plausible.io/) can be configured using the “Custom Header” plugin. These tools allow you to collect more detailed information, such as seeing how long people are spending on each page, tracking unique and repeat visitors, and monitoring how frequently visitors view your site, etc.
 
 ## Promotion
 
-Student journals can be promoted through departmental websites, mailing lists, classroom visits, posters, social media, and word of mouth. If your goal is to expand your readership beyond your campus community, the [Getting Found, Staying Found: Promotion and Marketing](https://docs.pkp.sfu.ca/getting-found-staying-found/en/getting-found-visibility#promotion-and-marketing) provides an overview of strategies for making your journal more visible in academic communities and on the web.
+Student journals can be promoted through departmental websites, mailing lists, classroom visits, posters, social media, and word of mouth. If your goal is to expand your readership beyond your campus community, the [Getting Found, Staying Found: Promotion and Marketing](/getting-found-staying-found/en/getting-found-visibility#promotion-and-marketing) provides an overview of strategies for making your journal more visible in academic communities and on the web.
 
 Here are a few **strategies used by student journal editors to promote their content**:
 * Use OJS’s social media plugins, such as the [Shariff plugin](https://github.com/ojsde/shariff) to add social media sharing buttons to article landing pages, sidebar or footer.
 * When sharing articles, encourage authors to use DOIs, for consistency and tracking.
-* Create and publicize brief video abstracts. See [Learning OJS guide for instructions on publishing multimedia](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#prepare-and-add-galley-files).
+* Create and publicize brief video abstracts. See [Learning OJS guide for instructions on publishing multimedia](/learning-ojs/en/production-publication#prepare-and-add-galley-files).
 * Host open webinars for each published issue with authors invited to talk about their work.
 * Host a regular conference that both helps create an audience and generate a steady flow of submissions.
 * Manage journal’s presence on or invite authors to post their articles on ResearchGate and Academia.edu.
-* Run a social media group that attracts an audience by sharing research, job, and volunteering opportunities in the field. 
-
+* Run a social media group that attracts an audience by sharing research, job, and volunteering opportunities in the field.

@@ -43,9 +43,9 @@ While we will do our best to keep this guide up-to-date, the Plan S documentatio
 
 A transparent and clear review policy lends journals credibility and helps potential authors anticipate the upcoming process.
 
-For information on what to include in your review policy, see the [Peer Review Policy](https://docs.pkp.sfu.ca/journal-policies-workflows/en/editorial-workflow-policies#peer-review-policy) section of our Journal Policies and Workflows guide.
+For information on what to include in your review policy, see the [Peer Review Policy](/journal-policies-workflows/en/editorial-workflow-policies#peer-review-policy) section of our Journal Policies and Workflows guide.
 
-Enter this information in Journal Settings > Masthead > About the Journal. You may want to create a special section on the About the Journal page to describe the review process. See [Learning OJS: Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+Enter this information in Journal Settings > Masthead > About the Journal. You may want to create a special section on the About the Journal page to describe the review process. See [Learning OJS: Journal Settings](/learning-ojs/en/journal-setup#masthead).
 
 ### Editorial policies
 
@@ -58,21 +58,21 @@ Editorial policies and decision-making processes should be transparent and can b
 
 Journals may also consider creating a custom “journal policies” page if more space is needed.
 
-For information on what to include in your editorial policies, see the [Ethics Statements and Policies](https://docs.pkp.sfu.ca/journal-policies-workflows/en/ethics-statements) section of our Journal Policies and Workflows guide.
+For information on what to include in your editorial policies, see the [Ethics Statements and Policies](/journal-policies-workflows/en/ethics-statements) section of our Journal Policies and Workflows guide.
 
 ### Statistics
 
 > at least [basic statistics](https://www.coalition-s.org/faq/i-am-a-publisher-do-i-have-to-provide-annual-statistics-about-the-numbers-of-reviews-in-my-journal-only-for-published-articles-or-also-include-rejected-articles/) must be published annually, covering in particular the number of submissions, the number of reviews requested, the number of reviews received, the approval rate, and the average time between submission and publication.
 
-Statistics can be compiled in OJS by following the guidelines in the [Learning OJS: Statistics](https://docs.pkp.sfu.ca/learning-ojs/en/statistics) guide. Below is specific information on obtaining the statistics required by Plan S.
+Statistics can be compiled in OJS by following the guidelines in the [Learning OJS: Statistics](/learning-ojs/en/statistics) guide. Below is specific information on obtaining the statistics required by Plan S.
 
-**Number of submissions**: This can be found in the [Editorial Activity report](https://docs.pkp.sfu.ca/learning-ojs/en/statistics#editorial-activity), and the dates can be customized to obtain an annual report.
+**Number of submissions**: This can be found in the [Editorial Activity report](/learning-ojs/en/statistics#editorial-activity), and the dates can be customized to obtain an annual report.
 
-**Number of reviews requested and received**: This can be found using the [Report Generator](https://docs.pkp.sfu.ca/learning-ojs/en/statistics#report-generator) by downloading the Review Report. Download the report in CSV, filter for the relevant dates, and obtain a count of the number of items in the “Date Notified” column (for reviews requested) and the number in the “Date Completed” column (for reviews received). 
+**Number of reviews requested and received**: This can be found using the [Report Generator](/learning-ojs/en/statistics#report-generator) by downloading the Review Report. Download the report in CSV, filter for the relevant dates, and obtain a count of the number of items in the “Date Notified” column (for reviews requested) and the number in the “Date Completed” column (for reviews received). 
 
 - To see only the number of reviews requested and received for published articles, download the Articles report and import the Status column to the Review Report. You can then filter the results to those with a “Published” status and count the number of assigned and completed reviews only for these articles.
 
-**Approval rate**: This can be found in the [Editorial Activity report](https://docs.pkp.sfu.ca/learning-ojs/en/statistics#editorial-activity) under “Acceptance Rate.”
+**Approval rate**: This can be found in the [Editorial Activity report](/learning-ojs/en/statistics#editorial-activity) under “Acceptance Rate.”
 
 **Average time between submission and publication**: 
 
@@ -94,11 +94,11 @@ Stats can be shared with the Editorial Policies under “About the Journal” or
 
 Plan S requires that journals allow authors to retain copyright to their work at no additional cost. Authors must retain the right to make their work fully and immediately open access, either by publishing in the journal with an open license (Creative Commons or equivalent), or by placing the Version of Record (VoR) or Author Accepted Manuscript (AAM) in an open access repository with no embargo.
 
-Journals should develop a transparent open access statement which includes the self-archiving policy for placing work in an open access repository. Learn [about open access policies](https://docs.pkp.sfu.ca/journal-policies-workflows/en/oa-policies) in our Journal Policies and Workflows guide.
+Journals should develop a transparent open access statement which includes the self-archiving policy for placing work in an open access repository. Learn [about open access policies](/journal-policies-workflows/en/oa-policies) in our Journal Policies and Workflows guide.
 
 Plan S requires authors to publish under a Creative Commons Attribution 4.0 International License (CC BY 4.0) by default. As secondary alternatives, CC BY-SA and CC0 are also accepted. A CC BY-ND license on individual articles must be explicitly requested and justified by the grantee. See [Section II Part 2](https://www.coalition-s.org/guidance-on-the-implementation-of-plan-s/#2_Plan_S_Compliance) for details.
 
-To incorporate copyright details and a Creative Commons license in your journal, follow the steps described here: [Where to add copyright and licensing information in OJS](https://docs.pkp.sfu.ca/journal-policies-workflows/en/copyright-licensing#where-to-add-copyright-and-licensing-information-in-ojs).
+To incorporate copyright details and a Creative Commons license in your journal, follow the steps described here: [Where to add copyright and licensing information in OJS](/journal-policies-workflows/en/copyright-licensing#where-to-add-copyright-and-licensing-information-in-ojs).
 
 ## Mandatory technical conditions for all publication venues
 
@@ -111,8 +111,8 @@ Plan S requires the use of persistent identifiers, preferably DOIs (Digital Obje
 OJS has a DOI integration that allows journals to automatically assign DOIs to articles and register them with DOI registration agencies. To get started:
 
 1. Purchase membership with a DOI registration agency, such as [Crossref](https://www.crossref.org), [Datacite](https://datacite.org/) or [mEDRA](https://www.medra.org/). Annual membership dues and content registration fees may apply. Your institution, library or consortium may already have such a membership arrangement and may be able to add your journal under their umbrella.
-2. Receive a DOI prefix from your registration agency and enter it in the DOI plugin, and select your preferred suffix pattern as explained in the [DOI plugin guide](https://docs.pkp.sfu.ca/doi-plugin/en/doi-plugin#configuring-the-doi-plugin).
-3. Receive credentials from your registration agency and [enter them in the Crossref plugin](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/config) or [Datacite/mEDRA plugins](https://docs.pkp.sfu.ca/doi-plugin/en/doi-registration#using-registration-plugins). Check the automatic registration checkbox to enable DOIs to be registered upon issue publication.
+2. Receive a DOI prefix from your registration agency and enter it in the DOI plugin, and select your preferred suffix pattern as explained in the [DOI plugin guide](/doi-plugin/en/doi-plugin#configuring-the-doi-plugin).
+3. Receive credentials from your registration agency and [enter them in the Crossref plugin](/crossref-ojs-manual/en/config) or [Datacite/mEDRA plugins](/doi-plugin/en/doi-registration#using-registration-plugins). Check the automatic registration checkbox to enable DOIs to be registered upon issue publication.
 
 OJS 3.2+ supports article versioning - a new version can be created and published, while previous versions remain accessible and clearly identified as superseded. The DOI assigned to the article will always point to the most recent version. It is recommended to update DOI metadata with a registration agency in case of metadata changes.
 
@@ -129,7 +129,7 @@ To use the plugin, your journal needs:
 - An ISSN
 - To have published at least one article
 
-[Enable the PKP PN plugin in the Plugin Gallery](https://docs.pkp.sfu.ca/pkp-pn/en/#installation--upgrade) and accept the terms of use. Past issues will take a few weeks to deposit, and new issues will be deposited upon publication. You can check the Status in the plugin and refer to [Troubleshooting tips](https://docs.pkp.sfu.ca/pkp-pn/en/#troubleshooting) if needed.
+[Enable the PKP PN plugin in the Plugin Gallery](/pkp-pn/en/#installation--upgrade) and accept the terms of use. Past issues will take a few weeks to deposit, and new issues will be deposited upon publication. You can check the Status in the plugin and refer to [Troubleshooting tips](/pkp-pn/en/#troubleshooting) if needed.
 
 2. **LOCKSS**. Outside of the LOCKSS-based PKP PN, a journal can choose to join the [Global LOCKSS Network](https://www.lockss.org/join-lockss/networks/global-lockss-network) directly. Annual fees apply.
 
@@ -157,7 +157,7 @@ Article metadata is information about an article, such as title, authors, abstra
 
 In OJS, article metadata is entered during article submission by the author or editor (if submitting on their behalf) and can later be edited by editors prior to publication.
 
-1. Creating high-quality metadata. [Better Practices in Journal Metadata](https://docs.pkp.sfu.ca/metadata-practices/en/) explains how to create accurate metadata in OJS and how to avoid and correct common errors.
+1. Creating high-quality metadata. [Better Practices in Journal Metadata](/metadata-practices/en/) explains how to create accurate metadata in OJS and how to avoid and correct common errors.
 2. Enabling funder metadata. Plan S requires article metadata to include information on cOAlition S funding, at minimum the name of the funder and the grant number/identifier. To enable funder metadata:
 - Navigate to Workflow Settings > Submission > Metadata
 - Enable supporting agencies metadata
@@ -172,7 +172,7 @@ Additionally, the OJS Funding plugin is available for 3.3+ out of the box. It ad
 
 > Machine-readable information on the Open Access status and the license embedded in the article, in standard non-proprietary format.
 
-1. Add copyright/licensing information to article metadata. To include machine-readable copyright and licensing information see: [Where to add copyright and licensing information in OJS](https://docs.pkp.sfu.ca/journal-policies-workflows/en/copyright-licensing#where-to-add-copyright-and-licensing-information-in-ojs).
+1. Add copyright/licensing information to article metadata. To include machine-readable copyright and licensing information see: [Where to add copyright and licensing information in OJS](/journal-policies-workflows/en/copyright-licensing#where-to-add-copyright-and-licensing-information-in-ojs).
 2. Add copyright/licensing information to the article itself. This would be done during galley formatting outside of OJS. To generate a CC license statement for the article, use the [CC license selection tool](https://creativecommons.org/choose/). It can be added in:
 - PDF galley in the footer or on the first or last page
 - XML or HTML galleys in respective elements/tags
@@ -191,7 +191,7 @@ ORCID iD is a persistent digital identifier that distinguishes individual resear
 
 ORCID plugin is available for OJS 3.1.2+ out of the box. It can be used for free with a Public API, or for a fee with a Member API that provides additional functionality. Your institution or library may already be an ORCID member and may be able to provide your journal with Member API credentials.
 
-For details on how to receive free Public or Member credentials and set up the plugin see the [ORCID Plugin guide](https://docs.pkp.sfu.ca/orcid/en/).
+For details on how to receive free Public or Member credentials and set up the plugin see the [ORCID Plugin guide](/orcid/en/).
 
 2. **Research Organization Registry (ROR)**
 
@@ -252,7 +252,7 @@ Step by step instructions for registering and using the plugin are provided in t
 
 > Linking to data, code, and other research outputs that underlie the publication and are available in external repositories.
 
-Currently, OJS editors can add a link from an article to an externally hosted research data/code by adding a remote galley. The [Learning OJS guide](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#upload-a-multimedia-file-linked-from-an-external-site) explains how to do this for a video; the same process would apply to linking to an externally hosted dataset.
+Currently, OJS editors can add a link from an article to an externally hosted research data/code by adding a remote galley. The [Learning OJS guide](/learning-ojs/en/production-publication#upload-a-multimedia-file-linked-from-an-external-site) explains how to do this for a video; the same process would apply to linking to an externally hosted dataset.
 
 ### Open citation data
 
@@ -260,7 +260,7 @@ Currently, OJS editors can add a link from an article to an externally hosted re
 
 Plan S recommends that journals provide open citation data in a way that is shareable, freely accessible and reusable. Being an open access journal does not automatically mean that journal’s citations are open.
 
-One of the ways to make your references open is to submit them to Crossref. In OJS, this can be done by using the [Crossref Reference Linking plugin](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/references). The plugin will deposit references to Crossref and return DOIs to include in article references in OJS. There is no additional charge to Crossref members for using the plugin.
+One of the ways to make your references open is to submit them to Crossref. In OJS, this can be done by using the [Crossref Reference Linking plugin](/crossref-ojs-manual/en/references). The plugin will deposit references to Crossref and return DOIs to include in article references in OJS. There is no additional charge to Crossref members for using the plugin.
 
 All references you register with Crossref are automatically set to open. This is a change implemented in June 2022; Crossref no longer offers an option to members to restrich their references.
 
@@ -270,7 +270,7 @@ All references you register with Crossref are automatically set to open. This is
 
 > The journal/platform must be registered in the Directory of Open Access Journals (DOAJ) or in the process of being registered.
 
-OJS journals are encouraged to follow the steps in our [DOAJ application guide](https://docs.pkp.sfu.ca/doaj/) to apply for inclusion with the DOAJ.
+OJS journals are encouraged to follow the steps in our [DOAJ application guide](/doaj/) to apply for inclusion with the DOAJ.
 
 ### No mirror / sister subscription journal
 
@@ -286,9 +286,9 @@ Journals that charge Article Processing Charges (APCs) should be transparent abo
 
 There are two steps to setting up APCs in OJS:
 
-1. [Enable payments](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution#enable-payments) in the distribution settings and choose whether payments will be processed manually (for example, outside of OJS through mailed-in cheques), or through PayPal. 
+1. [Enable payments](/learning-ojs/3.4/en/settings-distribution#enable-payments) in the distribution settings and choose whether payments will be processed manually (for example, outside of OJS through mailed-in cheques), or through PayPal. 
 
-2. Visit Payments > Payment Type and complete the settings for [Author fees](https://docs.pkp.sfu.ca/learning-ojs/en/subscriptions#author-fees). 
+2. Visit Payments > Payment Type and complete the settings for [Author fees](/learning-ojs/3.4/en/subscriptions#author-fees). 
 
 When an article is accepted (after peer review), the editor will be prompted to inform the author via email. At this stage an option will appear to request payment or waive the APC. Editors are encouraged to customize the “Editor_Decision_Accept” email template to include instructions for authors on the steps for making the payment. 
 

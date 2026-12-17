@@ -18,7 +18,7 @@ El PKP PN funciona como un archivo oscuro, lo que significa que los usuarios fin
 
 Es importante tener en cuenta que archivar el contenido de la revista en el PKP PN no es lo mismo que hacer una copia de seguridad del sitio. El archivo PKP PN no se puede utilizar si se pierde contenido en el sitio y es necesario restaurarlo. Las copias de seguridad frecuentes de cada sitio deben realizarse por separado.
 
-Además de garantizar el acceso a largo plazo a su contenido, tener una estrategia de conservación y archivación digital y hacer esto explícito como parte de una política es uno de los componentes clave del proceso de aplicación [DOAJ](https://docs.pkp.sfu.ca/doaj/en/) y uno de los criterios para recibir el Sello de DOAJ.
+Además de garantizar el acceso a largo plazo a su contenido, tener una estrategia de conservación y archivación digital y hacer esto explícito como parte de una política es uno de los componentes clave del proceso de aplicación [DOAJ](/doaj/en/) y uno de los criterios para recibir el Sello de DOAJ.
 
 ## Instalación y configuración
 
@@ -41,7 +41,7 @@ Para configurar el plugin, necesitarás iniciar sesión como Administrador.
 5. Una vez que el plugin ha sido actualizado o habilitado, se hace clic en Configuración para revisar y aceptar los términos de uso. El campo de identificador de la revista se llenará automáticamente.
 6. Hacer clic en "Guardar"
 
-![La pantalla del plugin PKP PN con las casillas de verificación completadas, automáticamente rellenadas en el campo Identificador de la revista y botón Guardar](./assets/pkp-pn-terms.png)
+![La pantalla del plugin PKP PN con las casillas de verificación completadas, automáticamente rellenadas en el campo Identificador de la revista y botón Guardar](../en/assets/pkp-pn-terms.png)
 
 ## Usar el Plugin
 
@@ -68,13 +68,13 @@ La opción de reinicio para el depósito de números se reempaquetará y enviar�
 
 Para comprobar el estado del plugin PKP PN, es posible hacer clic en la flecha azul al lado del título del plugin seguido por Estado.
 
-![El menú PKP PN se expandió en la pantalla de la Galería de Plugins, con una flecha apuntando al enlace Estado](./assets/pkp-pn-status-button.png)
+![El menú PKP PN se expandió en la pantalla de la Galería de Plugins, con una flecha apuntando al enlace Estado](../en/assets/pkp-pn-status-button.png)
 
 La clave a buscar en la página de estado de PKP PN sería la columna de estado de LOCKSS. Si la preservación de un número es exitosa, el estado de LOCKSS indicará “**Acuerdo**, significa que toda la red está de acuerdo en que hay una copia consistente del asunto archivado.
 
 El menú de estado identificará el tipo, tipo ID del objeto, número de elementos marcados y varios estados.
 
-![La pantalla de estado del plugin PKP PN demostrando los parámetros de estado de LOCKSS para varios problemas](./assets/pkp-pn-status-menu.png)
+![La pantalla de estado del plugin PKP PN demostrando los parámetros de estado de LOCKSS para varios problemas](../en/assets/pkp-pn-status-menu.png)
 
 * **ID**: El identificador interno de la base de datos del deposito.
 * **Tipo**: Si el depósito es un número o un artículo. Por el momento, sólo se están empaquetando los números. Cada número se exporta y almacena como una bolsa comprimida. La bolsa tiene información sobre la revista (título de la revista, ISSN, etc.) e información sobre derechos de autor y licencias sobre cada artículo en el número.
@@ -97,7 +97,7 @@ Las columnas clave son:
 
 El siguiente diagrama proporciona un resumen visual del proceso de depósito.
 
-![Gráfico de flujo de trabajo del PKP PN](./assets/pkp-pn-status-chart.png)
+![Gráfico de flujo de trabajo del PKP PN](../en/assets/pkp-pn-status-chart.png)
 
 *Información adicional sobre el estado del depósito y errores estará disponible con el lanzamiento de OJS 3.3.*
 
@@ -111,7 +111,7 @@ Para comprobar tu estado de archivado externamente, por favor visita el [Keepers
 
 Tenga en cuenta que el Keepers Registry actualiza sus datos de existencias del PKP PN mensualmente.
 
-![Imagen demostrando un registro en el  Keepers Registry](./assets/pkp-pn-keepers-registry.png)
+![Imagen demostrando un registro en el  Keepers Registry](../en/assets/pkp-pn-keepers-registry.png)
 
 ### Abandonar el PKP PN
 
@@ -121,9 +121,9 @@ Para dejar de depositar su contenido en el PKP PN, simplemente es necesario desa
 
 ### He activado el plugin y los términos de uso no aparecen después de hacer clic en actualizar
 
-![Un ejemplo de los términos de uso que no se muestran en la pantalla de configuración del plugin PKP PN.](./assets/pkp-pn-refresh-terms.png)
+![Un ejemplo de los términos de uso que no se muestran en la pantalla de configuración del plugin PKP PN.](../en/assets/pkp-pn-refresh-terms.png)
 
-Comprueba que has introducido un ISSN en la [Configuración de la revista](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead). Una vez que esta información esté en la revista, aparecerán las Condiciones de uso.
+Comprueba que has introducido un ISSN en la [Configuración de la revista](/learning-ojs/en/journal-setup#masthead). Una vez que esta información esté en la revista, aparecerán las Condiciones de uso.
 
 ### El estado del plugin continúa mostrando "Estado de la red: El PLN de PKP aún no sabe sobre este diario" y no hay problemas en la lista de depósitos
 
@@ -134,7 +134,7 @@ Si el mensaje persiste durante más de 24 horas, es posible que no se haya confi
 Si el problema persiste y la revista está alojada por PKP Publishing Services, será necesario ponerse en contacto. Para las revistas autoalojadas, se recomienda crear un mensaje en el [Foro de la comunidad PKP](https://forum.pkp.sfu.ca/) e incluir el título y la URL de la revista.
 
 ![Imagen demostrando la pantalla de estado del plugin que muestra 
- que el PKP PLN todavía no sabe de este diario. error](./assets/pkp-pn-unknown-journal.png)
+ que el PKP PLN todavía no sabe de este diario. error](../en/assets/pkp-pn-unknown-journal.png)
 
 ### El estado de LOCKSS indica que está en acuerdo, pero no puedo ver mi revista en las listas de Keepers o de revistas PKP PN
 

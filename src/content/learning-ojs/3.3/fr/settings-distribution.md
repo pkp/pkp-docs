@@ -65,7 +65,7 @@ Sélectionnez le mode de paiement des frais que vous utiliserez sous **Plugiciel
 
 Si vous sélectionnez **Paiement des Frais par PayPal** , des champs supplémentaires apparaîtront.
 
-Pour accepter des paiement PayPal, vous devrez allez à Paramètres Site Web > Plugiciels et activer le Plugiciel PayPal, puis effectuez l'installation et la configuration supplémentaires expliquées dans le [Guide de Plugiciel PayPal](https://docs.pkp.sfu.ca/using-paypal-for-ojs-and-ocs/en/). Grâce à ce processus, vous obtiendrez les valeurs des champs **Nom de Compte**, **ID du Client**, et **Clé secrète**.
+Pour accepter des paiement PayPal, vous devrez allez à Paramètres Site Web > Plugiciels et activer le Plugiciel PayPal, puis effectuez l'installation et la configuration supplémentaires expliquées dans le [Guide de Plugiciel PayPal](/using-paypal-for-ojs-and-ocs/en/). Grâce à ce processus, vous obtiendrez les valeurs des champs **Nom de Compte**, **ID du Client**, et **Clé secrète**.
 
 ![](./assets/learning-ojs3.2-jm-settings-dist-paypalsettings.png)
 

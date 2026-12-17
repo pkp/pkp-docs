@@ -286,4 +286,4 @@ SUBSCRIPTION_PURCHASE_INSTL | Cet e-mail informe le responsable des abonnements 
 SUBSCRIPTION_RENEW_INDL | Cet e-mail informe le gestionnaire d'abonnements qu'un abonnement individuel a été renouvelé en ligne. Il fournit des informations récapitulatives sur l'abonnement et un lien d'accès rapide à l'abonnement renouvelé. | System | Responsable des abonnements |
 SUBSCRIPTION_RENEW_INSTL | Cet e-mail informe le gestionnaire d'abonnements qu'un abonnement individuel a été renouvelé en ligne. Il fournit des informations récapitulatives sur l'abonnement et un lien d'accès rapide à l'abonnement renouvelé. | Système | Responsable des abonnements |
 USER_REGISTER | Cet e-mail est envoyé à un utilisateur nouvellement enregistré pour l'accueillir dans le système et lui fournir un enregistrement de son nom d'utilisateur et de son mot de passe. | Système | Utilisateur |
-USER_VALIDATE | Cet e-mail est envoyé à un utilisateur nouvellement enregistré pour valider son compte de messagerie. | Système | Utilisateur | 
+USER_VALIDATE | Cet e-mail est envoyé à un utilisateur nouvellement enregistré pour valider son compte de messagerie. | Système | Utilisateur |

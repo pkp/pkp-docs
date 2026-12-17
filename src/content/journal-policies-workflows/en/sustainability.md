@@ -35,7 +35,7 @@ Many journals charge Article Processing Charges to authors or their institutions
 
 If your journal charges APCs, the costs should be transparent and easy to find on the journal website. In the interest of transparency, it’s a good idea to include a statement about APCs even if your journal does not charge any fees for authors to publish in the journal. 
 
-Follow the steps in Learning OJS to [set up APCs in OJS](https://docs.pkp.sfu.ca/learning-ojs/en/subscriptions.html#author-fees).
+Follow the steps in Learning OJS to [set up APCs in OJS](/learning-ojs/3.4/en/subscriptions.html#author-fees).
 
 ## Subscription models
 
@@ -47,13 +47,13 @@ By setting up a paywall, you can require readers to pay for access to your journ
 
 Similar to the APC model mentioned above, subscription costs present a barrier to users who do not have an institutional affiliation, and institutions who cannot afford access to subscription content. 
 
-You can learn about how to set up various types of subscriptions and payments in OJS from the [Subscriptions chapter of Learning OJS](https://docs.pkp.sfu.ca/learning-ojs/en/subscriptions.html).
+You can learn about how to set up various types of subscriptions and payments in OJS from the [Subscriptions chapter of Learning OJS](/learning-ojs/3.4/en/subscriptions.html).
 
 ### Subscriptions with embargoes (or “delayed open-access”)
 
 Journals may choose to enforce embargoes with subscriptions, which refers to the practice of keeping content exclusive to paying subscribers during a fixed period of time. Embargo periods allow journals to recoup publishing costs from institutions and researchers who require immediate access to newly published research, while providing no-fee access to other reader groups at a later date. While embargoes are typically either 6 or 12 months, there are journals with embargoes as short as 1 month and as long as 6 years. The length you choose for your embargo will depend on the urgency of the research published and expectations of recency in the journal's field (for example, medical research may be a better candidate for a shorter embargo period), as well as the expected impact of the embargo on the number of subscriptions and subscription renewals. It may be helpful to research the embargo periods of similar journals in the same field.
 
-You can enable an embargo period in OJS in the [Distribution Settings under Access](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution#access) by selecting a timeframe from the Delayed Open Access drop-down menu. 
+You can enable an embargo period in OJS in the [Distribution Settings under Access](/learning-ojs/3.4/en/settings-distribution#access) by selecting a timeframe from the Delayed Open Access drop-down menu. 
 
 ## Hybrid model
 
@@ -63,4 +63,4 @@ Typically, authors who opt to pay APCs to publish their work OA will also retain
 
 The hybrid open access model has been cited as an approach for journals to transition from fully subscription-based to fully open access. However, it’s worth noting that [open access mandates such as Plan S](https://www.coalition-s.org/why-hybrid-journals-do-not-lead-to-full-and-immediate-open-access/) do not support the hybrid model of open access, since journals benefit twice from researchers (collecting both subscription fees and APCs), and there is evidence that the transition to full OA is not occurring as expected.
 
-To publish a combination of subscription and open access articles in a single issue, follow the steps in [Learning OJS > Distribution Settings](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution#access) to set an issue as “subscription” and then mark individual articles as open access.
+To publish a combination of subscription and open access articles in a single issue, follow the steps in [Learning OJS > Distribution Settings](/learning-ojs/3.4/en/settings-distribution#access) to set an issue as “subscription” and then mark individual articles as open access.

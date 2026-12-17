@@ -53,7 +53,7 @@ En OJS 3.3 los autores pueden subir varios archivos a la vez, también pueden ar
 
 <figure class="video_container">
   <video controls="true" allowfullscreen="true">
-    <source src="./assets/submission3.3-files.mp4" type="video/mp4">
+    <source src="/assets/submission3.3-files.mp4" type="video/mp4">
   </video><figcaption>Arrastra y suelta varios archivos en OJS 3.3.</figcaption>
 </figure>
 

@@ -113,6 +113,3 @@ Lastly, you will select the copyedited files to send to the Production stage. Al
 Hit **Record Decision** to confirm.
 
 The Copyediting stage is now complete.
-
-
-

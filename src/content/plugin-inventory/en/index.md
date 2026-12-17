@@ -16,7 +16,7 @@ This guide contains information on how to install and enable plugins, as well as
 
 OJS/OMP/OPS include a built-in Plugin Gallery with supported plugins created by PKP and third-party contributors. Many of these are not included by default, but can be installed by a Site Administrator and activated by any roles with access to OJS/OMP/OPS site settings.
 
-In addition to those available in the Plugin Gallery, Site Administrators can also install custom or third-party external plugins available through other providers. If you are interested in developing your own plugins, please consult [Developer Documentation: Plugin Guide](https://docs.pkp.sfu.ca/dev/plugin-guide/en/) for details.
+In addition to those available in the Plugin Gallery, Site Administrators can also install custom or third-party external plugins available through other providers. If you are interested in developing your own plugins, please consult [Developer Documentation: Plugin Guide](/dev/plugin-guide/en/) for details.
 
 ## Install, Enable, and Configure Plugins {#install}
 
@@ -458,7 +458,7 @@ Provides a sidebar block with a "Make a Submission" link.
 
 Allows the manager to manually record receipt of a user's payment (outside of this software).
 
-* [Manual Fee Payment plugin guide](/learning-ojs/en/subscriptions#payments)
+* [Manual Fee Payment plugin guide](/learning-ojs/3.4/en/subscriptions#payments)
 
 ### Manuscript (Default child theme)
 
@@ -545,7 +545,7 @@ Displays free altmetrics (an alternative to traditional citation-based metrics) 
 Supports the processing of payments the PayPal service. Payment types include author processing charges (single fee), reader fees (articles and issues), general fees.
 
 * [PayPal plugin guide](/using-paypal-for-ojs-and-ocs/en/)
-* [PayPal instructions in Payments](/learning-ojs/en/subscriptions#payments)
+* [PayPal instructions in Payments](/learning-ojs/3.4/en/subscriptions#payments)
 
 ### PDF.JS PDF Viewer
 
@@ -707,7 +707,7 @@ Allows searches done in one journal (within a multi-journal installation) to be 
 
 Provides sidebar subscription information in journals with enabled subscriptions.
 
-* [Subscription Block plugin guide](/learning-ojs/en/subscriptions#subscription-block)
+* [Subscription Block plugin guide](/learning-ojs/3.4/en/subscriptions#subscription-block)
 
 ### Subscription SSO
 

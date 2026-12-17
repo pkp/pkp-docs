@@ -7,7 +7,7 @@ showPageTOC: true
 
 ## Manage Subscriptions {#manage-subscriptions}
 
->Note: The information in this guide is applicable to OJS/OMP/OPS versions 3.4 and 3.5. For information on Managing Subscriptions in an earlier version, please refer to the relevant chapter in [Learning OJS 3.3](https://docs.pkp.sfu.ca/learning-ojs/3.3/en/subscriptions) or the appropriate version.
+>Note: The information in this guide is applicable to OJS/OMP/OPS versions 3.4 and 3.5. For information on Managing Subscriptions in an earlier version, please refer to the relevant chapter in [Learning OJS 3.3](/learning-ojs/3.3/en/subscriptions) or the appropriate version.
 {:.notice} 
 
 Once you’ve created your subscription policies and subscription types, you can create, manage, and edit subscriptions using the Individual Subscriptions and Institutional Subscriptions tabs in the Payments menu.

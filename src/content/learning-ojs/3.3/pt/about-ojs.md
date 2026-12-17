@@ -46,7 +46,7 @@ O OJS 3.3 tem um menu simplificado de painel de navegação e novas funcionalida
 
 Muitas dessas mudanças são aplicáveis também ao Open Monograph Press (OMP) e Open Preprint Systems (OPS).
 
-Caso esteja atualizando da versão OJS 2 e queira assistir a uma visão geral sobre as mudanças do OJS 3.X, acesse [O que tem de novo no OJS 3, na versão anterior deste guia](https://docs.pkp.sfu.ca/learning-ojs/3.1/en/introduction#whats-new-in-ojs-3), e o guia PKP [Atualizando do OJS 2 para OJS 3](https://docs.pkp.sfu.ca/upgrading-ojs-2-to-3/). Por favor, note que você precisará atualizar primeiramente da versão OJS 2 para a OJS 3.2 e, em seguida, para a versão OJS 3.3.
+Caso esteja atualizando da versão OJS 2 e queira assistir a uma visão geral sobre as mudanças do OJS 3.X, acesse [O que tem de novo no OJS 3, na versão anterior deste guia](/learning-ojs/3.1/en/introduction#whats-new-in-ojs-3), e o guia PKP [Atualizando do OJS 2 para OJS 3](/upgrading-ojs-2-to-3/). Por favor, note que você precisará atualizar primeiramente da versão OJS 2 para a OJS 3.2 e, em seguida, para a versão OJS 3.3.
 
 Para um resumo de mudanças no OJS 3.3 que são relevantes para desenvolvedores e desenvolvimento, por favor veja as [Notas de lançamento para o OJS/OMP/OPS v3.3](https://docs. pkp. sfu. ca/dev/release-notebooks/en/3.3-release-notebook)
 
@@ -78,7 +78,7 @@ Durante o processo de submissão, os autores podem carregar múltiplos arquivos 
 
 <figure class="video_container">
   <video controls="true" allowfullscreen="true">
-    <source src="./assets/learning-ojs3.3-upload-submission-files.mp4" type="video/mp4">
+    <source src="/assets/learning-ojs3.3-upload-submission-files.mp4" type="video/mp4">
   </video>
   <figcaption>Um vídeo curto que demonstra como arquivos podem ser carregados no OJS 3.3.</figcaption>
 </figure>
@@ -152,7 +152,7 @@ Também aceitamos testes de software e contribuições de relatos de bugs.
 
 O PKP oferece os seguintes recursos de suporte grátis para OJS:
 
-* [PKP Docs Hub](https://docs.pkp.sfu.ca/): Guias do usuário, documentação do desenvolvedor e dicas de publicação para todos os nossos softwares. Também inclui links para vídeos desenvolvidos pela comunidade.
+* [PKP Docs Hub](/): Guias do usuário, documentação do desenvolvedor e dicas de publicação para todos os nossos softwares. Também inclui links para vídeos desenvolvidos pela comunidade.
 * [Fórum da comunidade PKP](https://forum.pkp.sfu.ca/): um fórum de discussão on-line onde você pode fazer e responder perguntas, além de compartilhar ideias.
 * [PKP School](https://pkpschool.sfu.ca/): uma coleção de cursos on-line, abertos e individualizados, desenvolvidos por especialistas do PKP em inglês e espanhol. Inclui tutoriais em vídeo sobre como configurar sua revista, o fluxo de trabalho editorial no OJS 3 e como se tornar um editor.
 

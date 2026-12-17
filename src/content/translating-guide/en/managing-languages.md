@@ -39,7 +39,7 @@ The first step is to see which languages are already installed and enabled on yo
 
 **For Site Administrators**: Go to Administration > Settings > Languages. You’ll see a list of installed languages with checkboxes to enable or disable them sitewide.
 
-**For Journal/Press/Server Managers**: Go to Settings > Website > Setup > Languages. From here, you can choose which of the installed languages are available for the user interface, forms, and submissions. Read more about these options and how they affect your publishing experience in our [PKP Multilingualism Guide](https://docs.pkp.sfu.ca/multiling-guide/en/locales#enabling-new-locales).
+**For Journal/Press/Server Managers**: Go to Settings > Website > Setup > Languages. From here, you can choose which of the installed languages are available for the user interface, forms, and submissions. Read more about these options and how they affect your publishing experience in our [PKP Multilingualism Guide](/multiling-guide/en/locales#enabling-new-locales).
 
 ### Check the PKP Website for Available Languages
 
@@ -53,7 +53,7 @@ If your desired language isn't listed, consider contributing a translation. Chec
 
 ## Install a Language {#install}
 
-Site Administrators can install new languages through the Administration dashboard. See [Learning OJS 3.5 for Site Administrators](https://docs.pkp.sfu.ca/learning-ojs/site-admin/en/#languages) for more information on how to install and manage languages in PKP software.
+Site Administrators can install new languages through the Administration dashboard. See [Learning OJS 3.5 for Site Administrators](/learning-ojs/site-admin/en/#languages) for more information on how to install and manage languages in PKP software.
 
 If you've translated the software into a new language that hasn't been officially released with a software update, you'll need to install it manually. This requires server access and some technical knowledge.
 
@@ -67,4 +67,4 @@ If your site uses an incomplete translation, you may see strange placeholder tex
 
 >Note: This does not apply to email templates. If an email template is missing in a language, the email will send as blank. {:.notice}
 
-When installed by a Site Administrator, the Default Translation plugin can be found and enabled from Website Settings > Plugins. No additional configuration of the plugin is required. For information about installing and enabling plugins, please consult the [Plugin Inventory & Guide](https://docs.pkp.sfu.ca/plugin-inventory/en/#install).
+When installed by a Site Administrator, the Default Translation plugin can be found and enabled from Website Settings > Plugins. No additional configuration of the plugin is required. For information about installing and enabling plugins, please consult the [Plugin Inventory & Guide](/plugin-inventory/en/#install).

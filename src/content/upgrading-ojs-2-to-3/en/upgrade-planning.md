@@ -134,7 +134,7 @@ Make sure that the journal team understands that changes made to the sandbox sit
 
 OJS 3 handles theming for the website differently than earlier versions of the software, so the look and feel of your journal will change. You will have new options for customizing this aspect of your journal site through the current selection of themes.
 
-If you have applied custom theming to your journal in OJS 2, that theme will not display properly in OJS 3. You may opt to use one of the available themes in OJS 3 or create a new custom theme that works with OJS 3. If you create a new custom theme, you should develop this prior to the upgrade so that you can put it in place on the production site immediately after the upgrade. Please refer to PKP’s [Designing Your Journal guide](https://docs.pkp.sfu.ca/designing-your-journal/en) for help in creating a custom look and feel for your journal. PKP’s [Theming Guide](https://docs.pkp.sfu.ca/pkp-theming-guide/en/) can be used to develop a custom theme for your journal.
+If you have applied custom theming to your journal in OJS 2, that theme will not display properly in OJS 3. You may opt to use one of the available themes in OJS 3 or create a new custom theme that works with OJS 3. If you create a new custom theme, you should develop this prior to the upgrade so that you can put it in place on the production site immediately after the upgrade. Please refer to PKP’s [Designing Your Journal guide](/designing-your-journal/en) for help in creating a custom look and feel for your journal. PKP’s [Theming Guide](/pkp-theming-guide/en/) can be used to develop a custom theme for your journal.
 
 ## Confirm your team is ready for the production upgrade
 

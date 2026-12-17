@@ -8,7 +8,7 @@ Agora que você tem [as credenciais ORCID obtidas, ativou e configurou o plugin]
 
 ## Informar seus interessados
 
-Uma vez que o seu plugin ORCID está ativado e em produção, você pode querer deixar seus stakeholders (autores, editores de periódicos, etc.) saberem que o plugin ORCID está disponível agora, e certifique-se de que eles sabem o que é ORCID e como ele pode ajudá-los. Há várias maneiras de o fazer. Uma dessas maneiras é utilizando o [recurso de Anúncios OJS](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#announcements) para anunciar aos usuários registrados que o plugin ORCID está em uso. Como parte de tal anúncio, você pode querer apontar usuários para a página do plugin [Sobre a página do plugin ORCID](./introduction.md) caso eles não estejam familiarizados com ORCID. Se o seu diário tem uma presença nas redes sociais ou uma newsletter você também pode informar os usuários por meio desses meios.
+Uma vez que o seu plugin ORCID está ativado e em produção, você pode querer deixar seus stakeholders (autores, editores de periódicos, etc.) saberem que o plugin ORCID está disponível agora, e certifique-se de que eles sabem o que é ORCID e como ele pode ajudá-los. Há várias maneiras de o fazer. Uma dessas maneiras é utilizando o [recurso de Anúncios OJS](/learning-ojs/en/settings-website#announcements) para anunciar aos usuários registrados que o plugin ORCID está em uso. Como parte de tal anúncio, você pode querer apontar usuários para a página do plugin [Sobre a página do plugin ORCID](./introduction.md) caso eles não estejam familiarizados com ORCID. Se o seu diário tem uma presença nas redes sociais ou uma newsletter você também pode informar os usuários por meio desses meios.
 
 ## Funcionalidades do plugin
 
@@ -62,7 +62,7 @@ Quando uma obra é adicionada a um registro ORCID, a "fonte" também é exibida.
 
 Usando a API do membro, é possível enviar os detalhes da avaliação para o perfil ORCID de um avaliador para dar crédito público pelo seu trabalho.
 
-Note que para que o plugin ORCID envie os detalhes do avaliador para ORCID, o periódico deve primeiro ter um [ISSN inserido nas Configurações do Periódico](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+Note que para que o plugin ORCID envie os detalhes do avaliador para ORCID, o periódico deve primeiro ter um [ISSN inserido nas Configurações do Periódico](/learning-ojs/en/journal-setup#masthead).
 
 Os avaliadores devem conectar seu ORCID manualmente a partir do seu perfil público, usando o botão "Criar ou Conectar seu iD ORCID". Atualmente, não há opção para os editores enviarem um convite aos avaliadores para conectarem suas ORCID, como eles podem para os autores. Os editores podem entrar em contato diretamente com os avaliadores (utilizando o recurso "Notificar" no OJS) com instruções para autenticar seu ORCID, da seguinte forma:
 
@@ -78,7 +78,7 @@ Uma vez que seu ORCID é autenticado, o editor pode convidar o avaliador para co
 
 ![adicionar revisor com ORCID conectado.](./assets/orcid_add_reviewer.png)
 
-O avaliador agora [completa sua avaliação](https://docs.pkp.sfu.ca/learning-ojs/en/reviewing) normalmente e faz uma recomendação para a submissão.
+O avaliador agora [completa sua avaliação](/learning-ojs/en/reviewing) normalmente e faz uma recomendação para a submissão.
 
 Uma vez que a avaliação foi concluída, o editor lê a avaliação e clica em "Confirmar".
 

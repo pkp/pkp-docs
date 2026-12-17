@@ -28,9 +28,9 @@ Algumas ferramentas permitem que você exporte para sistemas de terceiros, como 
 
 Se você quiser exportar dados do usuário, pode encontrar a opção para exportar como um arquivo de XML. Se preferir seus dados de usuário em formato de planilha, pode baixá-los como arquivo CSV em **Estatísticas > Usuários**.
 
-Para instruções detalhadas sobre importação e exportação veja o [Guia do Administrador](https://docs.pkp.sfu.ca/admin-guide/en/data-import-and-export).
+Para instruções detalhadas sobre importação e exportação veja o [Guia do Administrador](/admin-guide/en/data-import-and-export).
 
-Para mais informações sobre o Plugin de Exportação Crossref XML, veja o [Guia Crossref PKP](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/).
+Para mais informações sobre o Plugin de Exportação Crossref XML, veja o [Guia Crossref PKP](/crossref-ojs-manual/en/).
 
 ### Dentro de Plugins instalados, procure o Plugin Submissão Rápida;
 

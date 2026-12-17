@@ -95,7 +95,7 @@ To start, go to Press Setting followed by the Categories tab.
 
 <figure class="video_container">
   <video controls="true" allowfullscreen="true">
-    <source src="./assets/learning-omp3.3-press-setting-categories-1.mp4" type="video/mp4">
+    <source src="/assets/learning-omp3.3-press-setting-categories-1.mp4" type="video/mp4">
   </video>
   <figcaption>Video of the steps above being performed.</figcaption>
 </figure>
@@ -108,7 +108,7 @@ To start, go to Press Setting followed by the Categories tab.
 
 <figure class="video_container">
   <video controls="true" allowfullscreen="true">
-    <source src="./assets/learning-omp3.3-press-setting-categories-2.mp4" type="video/mp4">
+    <source src="/assets/learning-omp3.3-press-setting-categories-2.mp4" type="video/mp4">
   </video>
   <figcaption>Video of the steps above being performed.</figcaption>
 </figure>
@@ -167,10 +167,10 @@ The Settings > Workflow screen includes all submission, and review configuration
 
 Each tab of the workflow settings is documented in detail in Learning OJS 3.5 for Journal Managers.
 
-- To learn about the configurations on the Submissions tab, consult [the Configure Submission Settings section](https://docs.pkp.sfu.ca/learning-ojs/journal-managers/en/policies#submission-settings-config) of Learning OJS. This will teach you how to disable submissions, set author guidelines, choose what metadata (information about a submission) to collect, and configure components (the labels of the files included with submissions).
-- To learn about the configurations on the Review tab, consult [the Configure Basic Review Settings section](https://docs.pkp.sfu.ca/learning-ojs/journal-managers/en/policies#basic-review-settings)) of Learning OJS. This will teach you how to set the review type, enable reviewer suggestions from authors, configure review deadlines and review reminders, and create and edit review forms.
-- To learn about the Press Library tab, consult [the Use the Publisher Library for Documents section](https://docs.pkp.sfu.ca/learning-ojs/journal-managers/en/other-tools#publisher-library) of Learning OJS. Although it is referred to as the Press Library in OMP, the Press/Publisher library is a place to store frequently used or otherwise useful documents for your Editorial team to access easily.
-- Lastly, to learn about configuring Email templates, consult [the Configure and Customize Automated Emails section](https://docs.pkp.sfu.ca/learning-ojs/journal-managers/en/communications#email-templates) section of Learning OJS. This will teach you how to configure what kinds of automated emails are sent when a submission as received, as well as customize and edit all automated email templates.
+- To learn about the configurations on the Submissions tab, consult [the Configure Submission Settings section](/learning-ojs/journal-managers/en/policies#submission-settings-config) of Learning OJS. This will teach you how to disable submissions, set author guidelines, choose what metadata (information about a submission) to collect, and configure components (the labels of the files included with submissions).
+- To learn about the configurations on the Review tab, consult [the Configure Basic Review Settings section](/learning-ojs/journal-managers/en/policies#basic-review-settings)) of Learning OJS. This will teach you how to set the review type, enable reviewer suggestions from authors, configure review deadlines and review reminders, and create and edit review forms.
+- To learn about the Press Library tab, consult [the Use the Publisher Library for Documents section](/learning-ojs/journal-managers/en/other-tools#publisher-library) of Learning OJS. Although it is referred to as the Press Library in OMP, the Press/Publisher library is a place to store frequently used or otherwise useful documents for your Editorial team to access easily.
+- Lastly, to learn about configuring Email templates, consult [the Configure and Customize Automated Emails section](/learning-ojs/journal-managers/en/communications#email-templates) section of Learning OJS. This will teach you how to configure what kinds of automated emails are sent when a submission as received, as well as customize and edit all automated email templates.
 
 ## Distribution
 

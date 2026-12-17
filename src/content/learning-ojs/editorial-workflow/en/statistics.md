@@ -48,7 +48,7 @@ Editors and Journal Managers can view article-, issue-, and journal-level usage 
 
  
 
-![OJS 3.5 statistics menu](./OJS-dashboard-stats-3.5.png) 
+![OJS 3.5 statistics menu](./assets/OJS-dashboard-stats-3.5.png) 
 
  
 
@@ -68,7 +68,7 @@ Use the Articles menu to view article abstract and file views in both graph and 
 
  
 
-![OJS 3.5 articles menu daily/monthly view](./OJS-articles-daily-monthly-view-3.5.png) 
+![OJS 3.5 articles menu daily/monthly view](./assets/OJS-articles-daily-monthly-view-3.5.png) 
 
  
 
@@ -80,7 +80,7 @@ Use the Articles menu to view article abstract and file views in both graph and 
 
  
 
-![OJS 3.5 articles menu date range](./OJS-3.5-articles-date-range.png) 
+![OJS 3.5 articles menu date range](./assets/OJS-3.5-articles-date-range.png) 
 
  
 
@@ -92,7 +92,7 @@ You can narrow the results by clicking “Filters” and limiting the data to sp
 
  
 
-![OJS 3.5 articles menu filters](./OJS-3.5-articles-filters.png) 
+![OJS 3.5 articles menu filters](./assets/OJS-3.5-articles-filters.png) 
 
  
 
@@ -116,7 +116,7 @@ In the table, you can also use the Search function under Article Details to find
 
  
 
-![OJS 3.5 article menu details table](./OJS-3.5-article-details-table.png) 
+![OJS 3.5 article menu details table](./assets/OJS-3.5-article-details-table.png) 
 
 *Download the Report* 
 
@@ -130,7 +130,7 @@ Once data range filters are set, click Download Report. Slide out panel will sho
 
  
 
-![OJS 3.5 articles menu download report](./OJS-3.5-download-report.png) 
+![OJS 3.5 articles menu download report](./assets/OJS-3.5-download-report.png) 
 
  
 
@@ -148,7 +148,7 @@ Once data range filters are set, click Download Report. Slide out panel will sho
 
  
 
-![OJS 3.5 articles menu download options](./OJS-3.5-download-report-options.png) 
+![OJS 3.5 articles menu download options](./assets/OJS-3.5-download-report-options.png) 
 
   
 
@@ -160,7 +160,7 @@ Issue view and download statistics can be filtered by daily/monthly views, timef
 
  
 
-![OJS 3.5 issues menu download report](./OJS-3.5-download-issues-report.png) 
+![OJS 3.5 issues menu download report](./assets/OJS-3.5-download-issues-report.png) 
 
  
 
@@ -174,7 +174,7 @@ Once data range filters are set, click Download Report. Slide out panel will sho
 
  
 
-![OJS 3.5 issues menu download options](./OJS-3.5-issues-report-options.png) 
+![OJS 3.5 issues menu download options](./assets/OJS-3.5-issues-report-options.png) 
 
  
 
@@ -186,7 +186,7 @@ Journal view statistics can be filtered by daily/monthly views, timeframe
 
  
 
-![OJS 3.5 journal menu download report](./OJS-3.5-download-journal-report.png) 
+![OJS 3.5 journal menu download report](./assets/OJS-3.5-download-journal-report.png) 
 
  
 
@@ -198,7 +198,7 @@ Once data range filters are set, click Download Report. Slide out panel will sho
 
  
 
-![OJS 3.5 journal menu download options](./OJS-3.5-journal-report-options.png) 
+![OJS 3.5 journal menu download options](./assets/OJS-3.5-journal-report-options.png) 
 
   
 
@@ -212,7 +212,7 @@ Under Editorial Activity statistics, you can view a graph showing all active sub
 
  
 
-![OJS 3.5 editorial activity report](./OJS-3.5-editorial-activity-report.png) 
+![OJS 3.5 editorial activity report](./assets/OJS-3.5-editorial-activity-report.png) 
 
  
 
@@ -222,7 +222,7 @@ The Trends table can be filtered by timeframe and by section.
 
  
 
-![OJS 3.5 editorial activity trends](./OJS-3.5-editorial-activity-trends.png) 
+![OJS 3.5 editorial activity trends](./assets/OJS-3.5-editorial-activity-trends.png) 
 
  
 
@@ -250,7 +250,7 @@ The Total column is not a total number of accounts created; it identifies how ma
 
  
 
-![OJS 3.5 registered users](./OJS-3.5-registered-users.png) 
+![OJS 3.5 registered users](./assets/OJS-3.5-registered-users.png) 
 
 ## Counter R5 Reports 
 
@@ -266,7 +266,7 @@ The system generates reports that track the details associated with site usage a
 
 * Subscriptions Report: Provides information on any individual and institutional subscriptions. This report option is only available if subscriptions are enabled on the journal. (Content) 
 
-* COUNTER Reports: Provides COUNTER 5 reports for all journals on the OJS application. Provides monthly and year-to-date aggregate counts for abstract and galley views. (See the [Admin Guide](https://docs.pkp.sfu.ca/admin-guide/en/statistics.html) for information on accessing Counter R5 reports.) (Usage) 
+* COUNTER Reports: Provides COUNTER 5 reports for all journals on the OJS application. Provides monthly and year-to-date aggregate counts for abstract and galley views. (See the [Admin Guide](/admin-guide/en/statistics.html) for information on accessing Counter R5 reports.) (Usage) 
 
  
 
@@ -285,4 +285,4 @@ Paragraph locked by Muge Bakioglu
 
 * Robots, crawlers, bots: Nonhuman site visitors who may still view and download article data. These are usually identified as such to the server, and OJS does not count them in its usage metrics, as per the Project COUNTER Code of Practice. 
 
-* [Project COUNTER Code of Practice](https://www.countermetrics.org/code-of-practice/): Developed by COUNTER, the Code provides rules on what should be counted as a view, including specific rules for robot usage and multi-click abuse. OJS adheres to these rules when counting metrics. 
+* [Project COUNTER Code of Practice](https://www.countermetrics.org/code-of-practice/): Developed by COUNTER, the Code provides rules on what should be counted as a view, including specific rules for robot usage and multi-click abuse. OJS adheres to these rules when counting metrics.

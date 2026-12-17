@@ -22,3 +22,14 @@ jobs:
       run: |
         npm ci
         npm run build
+    - name: Run link checker
+      uses: lycheeverse/lychee-action@v2
+      with:
+        args: '_site/**/*.html'
+        format: markdown
+        output: /tmp/lychee.md
+    - name: Upload link checker report
+      uses: actions/upload-artifact@v7
+      with:
+        path: tmp/lychee.md
+        archive: false

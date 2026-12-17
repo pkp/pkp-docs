@@ -194,7 +194,7 @@ To style an individual HTML galley file:
 * Upload the CSS stylesheets with the appropriate **Component Type - HTML Stylesheet**
 
 To style all HTML galley files:
-If you are using a custom theme plugin, you can write a line of code to include a custom style for all HTML galleys. This will only apply to HTML galley files that do not have a style applied individually. More information on custom theming is available in the [PKP Theming Guide](https://docs.pkp.sfu.ca/pkp-theming-guide/en/).
+If you are using a custom theme plugin, you can write a line of code to include a custom style for all HTML galleys. This will only apply to HTML galley files that do not have a style applied individually. More information on custom theming is available in the [PKP Theming Guide](/pkp-theming-guide/en/).
 
 ##### Add images and multimedia to an HTML Galley
 
@@ -445,7 +445,7 @@ Each reference should be on a separate line and you should sure the text you pas
 
 When the article is published, the references will appear on the article page and the references will be submitted to CrossRef.
 
-After you have exported the article’s metadata to Crossref, you can insert the DOIs for the article references from Crossref if you use the Crossref Reference Linking plugin. Instructions on how to use the plugin are available in the [Crossref Plugin Guide](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/references).
+After you have exported the article’s metadata to Crossref, you can insert the DOIs for the article references from Crossref if you use the Crossref Reference Linking plugin. Instructions on how to use the plugin are available in the [Crossref Plugin Guide](/crossref-ojs-manual/en/references).
 
 Once you have the plugin set up and have exported the article's metadata to Crossref, you can insert the DOIs from Crossref back into the references:
 
@@ -644,7 +644,7 @@ The article URL will always point to the most recent version, with earlier versi
 
 ### DOIs and Indexing of Versions
 
-Where a DOI was assigned to the original version, it will not be changed automatically. Previously deposited CrossRef metadata will not be automatically updated. If article metadata was changed, we recommend updating CrossRef metadata in the CrossRef XML Export Plugin by manually depositing the updated article. For instructions on how to manually deposit an article see the PKP’s [CrossRef Plugin Guide - Manual Deposits](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/config#manual-deposits).
+Where a DOI was assigned to the original version, it will not be changed automatically. Previously deposited CrossRef metadata will not be automatically updated. If article metadata was changed, we recommend updating CrossRef metadata in the CrossRef XML Export Plugin by manually depositing the updated article. For instructions on how to manually deposit an article see the PKP’s [CrossRef Plugin Guide - Manual Deposits](/crossref-ojs-manual/en/config#manual-deposits).
 
 Indexing services and repositories that use OAI to harvest metadata will need to harvest the article metadata again in order to update to the new version.
 
@@ -656,7 +656,7 @@ It is best to check with a particular repository or index to learn what their pr
 
 Continuous publishing – also known as rolling publication schedule – is a way of publishing that prioritizes immediacy. When publishing continuously, articles are released as soon as they are ready. Journals may also choose to provide an early view prior to layout (also known as online first, in-press, post-print, first view, etc.).
 
-Some journals may find that a more frequent publication schedule can also help with [search engine optimization (SEO)](https://docs.pkp.sfu.ca/getting-found-staying-found/en/getting-found-visibility#search-engines) and provide a way to generate more frequent social media output.
+Some journals may find that a more frequent publication schedule can also help with [search engine optimization (SEO)](/getting-found-staying-found/en/getting-found-visibility#search-engines) and provide a way to generate more frequent social media output.
 
 The content should be considered final, and have already undergone review and copyediting. As the work may be cited right away, figures and appendices should be in place. To avoid confusion, if page numbers are subject to change, they should be avoided.
 
@@ -664,19 +664,19 @@ OJS is currently designed for a traditional publishing model where articles are 
 
 ### Use Current Issue - for Continuous Publishing
 
-* Create a [new issue](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#create-issue). Issues can be given a title in the Issue Data. We recommend using a title that communicates its ongoing nature.
+* Create a [new issue](/learning-ojs/en/production-publication#create-issue). Issues can be given a title in the Issue Data. We recommend using a title that communicates its ongoing nature.
 * Publish the new issue: while it is possible to publish an issue with 0 articles, an empty issue may be confusing to readers. We recommend that you publish the new issue after at least 1 article is assigned.
 * When the next article is ready, assign it to **Back Issues > Current Issue**. This article will be published immediately on the current issue page. If using DOIs, be sure to **Assign Identifier** before publishing. If your DOI registration is not automated, manually register your newest DOI.
 * Please note that default DOI patterns are generated using issue numbers:
 	 * If you plan to generate a DOI suffix based on vol/issue numbering, do not change the vol/issue later.
-	 * If you intend to change vol/issue numbering, do not generate a suffix using the default patterns. Choose to generate a custom pattern instead. See [DOI Configuration documentation](https://docs.pkp.sfu.ca/doi-plugin/en/) for more details.
-* After the Current Issue is completed, you may want to rename it according to the standard naming convention (e.g., Volume 2, Issue 5), by going to [Edit Issue](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#edit-issue).
+	 * If you intend to change vol/issue numbering, do not generate a suffix using the default patterns. Choose to generate a custom pattern instead. See [DOI Configuration documentation](/doi-plugin/en/) for more details.
+* After the Current Issue is completed, you may want to rename it according to the standard naming convention (e.g., Volume 2, Issue 5), by going to [Edit Issue](/learning-ojs/en/production-publication#edit-issue).
 * If you only changed the Issue Title:
 	* This field is not exported to CrossRef, DOAJ or PubMed, but it is used for DataCite. If you use DataCite, remember to update that record by resubmitting metadata via the DataCite plugin.
-* If you have enabled [the Citation Style Language plugin](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#citation-style-language-plugin) in your journal, this plugin should be disabled as you will have incorrect citations in the "How to Cite" block on your articles due to changing issue numbers. 
-* Consider using the [article versioning feature](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#versioning-of-articles) to publish the initial Early View version of the article. When the final version is ready, create a New Version and publish it.
+* If you have enabled [the Citation Style Language plugin](/learning-ojs/en/settings-website#citation-style-language-plugin) in your journal, this plugin should be disabled as you will have incorrect citations in the "How to Cite" block on your articles due to changing issue numbers. 
+* Consider using the [article versioning feature](/learning-ojs/en/production-publication#versioning-of-articles) to publish the initial Early View version of the article. When the final version is ready, create a New Version and publish it.
 
-Since new articles will be published immediately, build verification steps within your workflow by using the article [Preview features](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#preview-issue-and-articles) to check for accurate metadata and galleys.
+Since new articles will be published immediately, build verification steps within your workflow by using the article [Preview features](/learning-ojs/en/production-publication#preview-issue-and-articles) to check for accurate metadata and galleys.
 
 ### Use the Forthcoming Plugin - for Continuous Publishing
 
@@ -686,7 +686,7 @@ See the [Forthcoming plugin’s README file](https://github.com/ajnyga/forthcomi
 
 ### Use Custom Pages - for Continuous Publishing and Early View
 
-Create a Custom Page under [Navigation settings](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#navigation) and add articles to it.
+Create a Custom Page under [Navigation settings](/learning-ojs/en/settings-website#navigation) and add articles to it.
 
 This option is fully separate from the regular Submission Workflow, and requires a manual addition and removal of article metadata and/or full text.
 
@@ -694,7 +694,7 @@ On the blank Custom page, journals can provide:
 
 * A list of articles with minimal metadata and no full-text articles   
 * A list of articles with full metadata and no full-text articles
-* A list of articles with hyperlinks to full-text / early view versions (the files must be hosted elsewhere, such as in the [Publisher Library](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#publisher-library))
+* A list of articles with hyperlinks to full-text / early view versions (the files must be hosted elsewhere, such as in the [Publisher Library](/learning-ojs/en/settings-workflow#publisher-library))
 
 When a new article is ready to be shared, manually add it to the Custom Page. Then when the entire issue with the article or the final version of the same article is ready to be published, manually remove it from the Custom Page.
 
@@ -704,13 +704,13 @@ Content of custom pages will not appear in journal keyword searches, and article
 
 You may want to change some journal settings to reflect the change in publishing schedule:
 
-* [Default Copyright Year](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution): for a continuous publishing model, select the article’s publication date. This default can be overridden on a case-by-case basis.
-* [Journal Policies](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup): clearly communicate the publishing schedule and frequency within “About the Journal”.
-* [Customize the “Current Issue” label on the homepage](https://docs.pkp.sfu.ca/translating-guide/en/customize-locale#example-customize-the-current-issue-label-on-homepage): if you would like to change the "current issue" label on homepage to "current publications" or "current articles," you can do it via the Custom Locale Plugin (in OJS 3.2 or newer).  
+* [Default Copyright Year](/learning-ojs/3.4/en/settings-distribution): for a continuous publishing model, select the article’s publication date. This default can be overridden on a case-by-case basis.
+* [Journal Policies](/learning-ojs/en/journal-setup): clearly communicate the publishing schedule and frequency within “About the Journal”.
+* [Customize the “Current Issue” label on the homepage](/translating-guide/en/customize-locale#example-customize-the-current-issue-label-on-homepage): if you would like to change the "current issue" label on homepage to "current publications" or "current articles," you can do it via the Custom Locale Plugin (in OJS 3.2 or newer).  
 
 ### Communications
 
-If you would like to notify your readers when each new article is published, create an individual Announcement, as the automatic notification message for a new publication can only be sent when a new issue is published. See the [Website Settings](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website.html#announcements) chapter for information about Announcements.
+If you would like to notify your readers when each new article is published, create an individual Announcement, as the automatic notification message for a new publication can only be sent when a new issue is published. See the [Website Settings](/learning-ojs/en/settings-website.html#announcements) chapter for information about Announcements.
 
 If your journal had previously used a traditional issue-based model and has now switched to a continuous publishing model, you may need to update third-party agencies, including:
 

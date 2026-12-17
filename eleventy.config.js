@@ -43,6 +43,15 @@ export default function eleventy($config) {
   $config.addPassthroughCopy({ "node_modules/@zachleat/table-of-contents/table-of-contents.js": "assets/js/table-of-contents.js" });
   $config.addPassthroughCopy("src/assets/fonts");
   $config.addPassthroughCopy("src/assets/img");
+  $config.addPassthroughCopy("src/**/*.png", {
+		mode: "html-relative"
+  });
+  $config.addPassthroughCopy("src/**/*.jpg", {
+		mode: "html-relative"
+  });
+  $config.addPassthroughCopy("src/**/*.mp4", {
+		mode: "html-relative"
+  });
   $config.addPassthroughCopy("src/assets/js");
   $config.addPassthroughCopy("src/favicon.ico");
 

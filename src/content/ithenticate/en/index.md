@@ -20,7 +20,7 @@ It also integrates the iThenticate End User License Agreement (EULA), which user
 
 ## Upgrading the Plugin {#upgrading}
 
-If you are using OJS 3.3 or 3.4, you can update the iThenticate Plagiarism Detector Plugin [directly from the Plugin Gallery](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#plugin-gallery).
+If you are using OJS 3.3 or 3.4, you can update the iThenticate Plagiarism Detector Plugin [directly from the Plugin Gallery](/learning-ojs/en/settings-website#plugin-gallery).
 
 > **IMPORTANT**: Ensure that you have completed migration to iThenticate 2.0 before upgrading your plugin. 
 {:.warning}

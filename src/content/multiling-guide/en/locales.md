@@ -7,12 +7,12 @@ showPageTOC: true
 
 Once you have established the languages you would like to implement and how you would like each one to be used, whether as a user interface language or as a language option for submitted content, you will need to install and enable the relevant locale files. 
 
->Note: In OJS 3.5 and later, installing the relevant locale is *not* required in order to receive submissions and submission metadata (e.g. title, abstract, keywords) in another language. OJS 3.5+ users can proceed directly to the [Submissions section of this guide](https://docs.pkp.sfu.ca/multiling-guide/en/locales#submissions) if they only wish to accept/publish manuscripts in other languages without providing a translated journal site.
+>Note: In OJS 3.5 and later, installing the relevant locale is *not* required in order to receive submissions and submission metadata (e.g. title, abstract, keywords) in another language. OJS 3.5+ users can proceed directly to the [Submissions section of this guide](/multiling-guide/en/locales#submissions) if they only wish to accept/publish manuscripts in other languages without providing a translated journal site.
 {:.notice}
 
 ## Installing new locales
 
-New locales can be installed by your site administrator. For more information on how to install new locales you can read the [Manage Languages in PKP Software chapter](https://docs.pkp.sfu.ca/translating-guide/en/managing-languages#install-a-language) of the PKP Translating Guide.
+New locales can be installed by your site administrator. For more information on how to install new locales you can read the [Manage Languages in PKP Software chapter](/translating-guide/en/managing-languages#install-a-language) of the PKP Translating Guide.
 
 ## Enabling new locales
 
@@ -83,4 +83,4 @@ The Given Name and Family Name fields in user accounts are multilingual, meaning
 
 If you enable a new locale on your journal/press/preprint server, the new locale fields for the user names will be empty. You may be prompted to fill in other locale fields for user names when you enter user records. If you add a new locale and make it the primary locale, you may not be able to search participants by name in submissions or find that contributor metadata is missing on your submissions.
 
-The names of Roles (e.g. “Journal Editor,” “Author”) in OJS, OMP, and OPS are data, and they will not be affected by changes in the locale files. If you change a journal, press, or preprint server’s locale, you will have to translate the role names manually, which can be done by editing each role on the “Roles” tab of “Users and roles.” See [Learning OJS 3: Users and Roles](https://docs.pkp.sfu.ca/learning-ojs/en/users-and-roles) for instructions on editing roles.
+The names of Roles (e.g. “Journal Editor,” “Author”) in OJS, OMP, and OPS are data, and they will not be affected by changes in the locale files. If you change a journal, press, or preprint server’s locale, you will have to translate the role names manually, which can be done by editing each role on the “Roles” tab of “Users and roles.” See [Learning OJS 3: Users and Roles](/learning-ojs/en/users-and-roles) for instructions on editing roles.

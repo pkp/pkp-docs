@@ -26,7 +26,7 @@ Indexing and discovery services usually request metadata in English in addition 
 
 Google Scholar has stated that it can index articles where all metadata fields match the metadata included in the article galley, including the language/script used. Regardless of how many languages the metadata is available in, Google Scholar has stated they will only index those languages which have a translated version of the article galley to accompany them. However, Google Scholar has also stated that it looks for the article language in the URL rather than the metadata tags, and it will not index multilingual articles in OJS because the article language is not indicated in the URL (due to other technical issues this would cause).
 
-If you find that Google Scholar is not indexing your journal, consult the Google Scholar guide’s [Troubleshooting section](https://docs.pkp.sfu.ca/google-scholar/en/#troubleshooting-for-journal-managers-and-editors) for details.
+If you find that Google Scholar is not indexing your journal, consult the Google Scholar guide’s [Troubleshooting section](/google-scholar/en/#troubleshooting-for-journal-managers-and-editors) for details.
 
 ## PubMed
 
@@ -44,7 +44,7 @@ If the journal submits galley files in multiple languages, they can make a stand
 
 If you publish multilingual content and use DOIs from Crossref, also consider their [recommendation about journal titles](https://www.crossref.org/documentation/content-registration/verify-your-registration/troubleshooting-submissions/#00634): “if your journal is in more than one language, you need to choose one version of the [journal] title as the master entry”, which normally is the title registered with the ISSN authority.  [In other words](https://community.crossref.org/t/parallel-titles-for-a-given-issn/2183/4): “you need to pick one journal title and stick with it. And, the language of the journal title does not need to match the language of the article title.” In practice, this means entering the same journal title is all languges under the journal identity settings. Otherwise, it may cause an error when submitting the DOIs for registration with CrossRef or a problematic citation when using the CSL plugin's how-to-cite display. 
 
-For other indexing content requirements, see our [Index Application Guide](https://docs.pkp.sfu.ca/indexing-guide/en/).
+For other indexing content requirements, see our [Index Application Guide](/indexing-guide/en/).
 
 ## Site search
 

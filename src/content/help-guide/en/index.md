@@ -22,7 +22,7 @@ If you are unfamiliar with PKP software in general, a good place to start is the
 
 If you have a specific question and are familiar with PKP software, you can consult more specific guides included in the [Documentation Hub](https://docs.pkp.sfu.ca) and then move on to posting a question on the [PKP Forum](https://forum.pkp.sfu.ca/) if you do not find relevant information in the documentation.
 
-Finally, technical users may make use of the [PKP Technical Documentation](https://docs.pkp.sfu.ca/dev/) or the [GitHub Repositories](https://github.com/pkp/). In many cases, resolving technical issues may require technical expertise, particularly with server configuration and administration. Further, if you intend to customize the OJS codebase, expertise with the technologies that OJS is built on (e.g. PHP, JavaScript, HTML, CSS) will likely be required, for example, with the necessary components involved in [modifying themes](https://docs.pkp.sfu.ca/pkp-theming-guide/en/). The [development guide](https://docs.pkp.sfu.ca/dev/documentation/en/) provides a good overview of what is involved in developing and customizing PKP software.
+Finally, technical users may make use of the [PKP Technical Documentation](/dev/) or the [GitHub Repositories](https://github.com/pkp/). In many cases, resolving technical issues may require technical expertise, particularly with server configuration and administration. Further, if you intend to customize the OJS codebase, expertise with the technologies that OJS is built on (e.g. PHP, JavaScript, HTML, CSS) will likely be required, for example, with the necessary components involved in [modifying themes](/pkp-theming-guide/en/). The [development guide](/dev/documentation/en/) provides a good overview of what is involved in developing and customizing PKP software.
 
 #### PKP School
 
@@ -34,10 +34,10 @@ The following is a good overview of common needs and what potential start points
 
 | Type of need                                                                  | Potential starting point                                                                                 |
 |-------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| Unfamiliarity with OJS/OMP/OPS                                                | [Documentation Hub](https://docs.pkp.sfu.ca/); [PKP School](https://pkpschool.sfu.ca/)                   |
+| Unfamiliarity with OJS/OMP/OPS                                                | [Documentation Hub](/); [PKP School](https://pkpschool.sfu.ca/)                   |
 | Familiarity with PKP software, but a specific question regarding OJS/OMP/OPS. | [PKP Forum](https://forum.pkp.sfu.ca/)                                                                   |
-| Desire to customize PKP software                                              | [PKP Technical Docs](https://docs.pkp.sfu.ca/dev/), [GitHub Repositories](https://github.com/pkp/)       |
-| Questions/information related to particular plugins                           | [PKP Forum](https://forum.pkp.sfu.ca/), [Plugin Inventory](https://docs.pkp.sfu.ca/plugin-inventory/en/) |
+| Desire to customize PKP software                                              | [PKP Technical Docs](/dev/), [GitHub Repositories](https://github.com/pkp/)       |
+| Questions/information related to particular plugins                           | [PKP Forum](https://forum.pkp.sfu.ca/), [Plugin Inventory](/plugin-inventory/en/) |
 
 #### Documentation
 
@@ -47,30 +47,30 @@ The Documentation Hub also includes a variety of materials on privacy, discovera
 
 ##### General PKP guides (for non-technical audiences)
 
-- [Learning OJS 3](https://docs.pkp.sfu.ca/learning-ojs/): a comprehensive guide on how to use OJS for journal managers, editors, reviewers, and authors. It explains journal setup, editorial workflow, and OJS tools.
-- [Learning OMP 3](https://docs.pkp.sfu.ca/learning-omp/): explains how to use OMP to publish books and manage the editorial workflow.
-- [Learning OPS](https://docs.pkp.sfu.ca/learning-ops/en/): explains how to use OPS to publish preprints.
-- [PKP Software FAQ](https://docs.pkp.sfu.ca/faq/en/): list of frequently asked questions and responses related to PKP software.
+- [Learning OJS 3](/learning-ojs/): a comprehensive guide on how to use OJS for journal managers, editors, reviewers, and authors. It explains journal setup, editorial workflow, and OJS tools.
+- [Learning OMP 3](/learning-omp/): explains how to use OMP to publish books and manage the editorial workflow.
+- [Learning OPS](/learning-ops/en/): explains how to use OPS to publish preprints.
+- [PKP Software FAQ](/faq/en/): list of frequently asked questions and responses related to PKP software.
 
 ##### Technical guides (for technical audiences)
 
-- [PKP Administrators’ Guide](https://docs.pkp.sfu.ca/admin-guide/en/): for systems administrators of PKP software. It includes instructions on managing the server environment, importing and exporting, security, and configuring statistics and email.
-- [Upgrade Guide](https://docs.pkp.sfu.ca/dev/upgrade-guide/): for systems administrators, focused on how to complete OJS upgrades.
-- [Developer Documentation](https://docs.pkp.sfu.ca/dev/): a guide for coders who may want to customize or contribute to PKP software development.
+- [PKP Administrators’ Guide](/admin-guide/en/): for systems administrators of PKP software. It includes instructions on managing the server environment, importing and exporting, security, and configuring statistics and email.
+- [Upgrade Guide](/dev/upgrade-guide/): for systems administrators, focused on how to complete OJS upgrades.
+- [Developer Documentation](/dev/): a guide for coders who may want to customize or contribute to PKP software development.
 
 ##### General publishing guides (for non-technical audiences)
 
 There are a number of guides in the Documentation Hub devoted to various topics related to, but not specific to, PKP software. They are generally more focused on areas related to open access publishing such as:
 
-- [Creating Accessible Content](https://docs.pkp.sfu.ca/accessible-content/)
-- [Student Journal Toolkit](https://docs.pkp.sfu.ca/student-toolkit/en/)
-- [Plan-S Compliance](https://docs.pkp.sfu.ca/plan-s/)
+- [Creating Accessible Content](/accessible-content/)
+- [Student Journal Toolkit](/student-toolkit/en/)
+- [Plan-S Compliance](/plan-s/)
 
 ##### Documentation in Languages Other than English
 
-Limited documentation is published in languages other than English. Available translations are dependent on community contributions. Available translations are indicated on the landing page for the particular guide. For example, [Learning OJS 3.3](https://docs.pkp.sfu.ca/learning-ojs/3.3/) (offered in multiple languages).
+Limited documentation is published in languages other than English. Available translations are dependent on community contributions. Available translations are indicated on the landing page for the particular guide. For example, [Learning OJS 3.3](/learning-ojs/3.3/) (offered in multiple languages).
 
-For those interested in multilingual aspects of PKP software, including contributing to translations, users may wish to check out the [translation guide](https://docs.pkp.sfu.ca/translating-guide/en/) and [Using PKP software in Multiple Languages Guide](https://docs.pkp.sfu.ca/multiling-guide/en/).
+For those interested in multilingual aspects of PKP software, including contributing to translations, users may wish to check out the [translation guide](/translating-guide/en/) and [Using PKP software in Multiple Languages Guide](/multiling-guide/en/).
 
 #### Support Forum
 
@@ -102,9 +102,9 @@ Responses to forum posts in languages other than English, similar to PKP documen
 
 [GitHub](https://github.com) is the online space where PKP software development is managed and discussed. GitHub is a commonly used platform for open source software development because it makes the development process open and transparent and allows users to contribute code, provide input on issues or features, and reuse code for other projects.
 
-PKP stores all the code for its software applications (OJS, OMP, OPS) and plugins [in GitHub](https://github.com/pkp). As software developers build the software, they add their code to the GitHub repository and the code is packaged into [software releases](https://github.com/pkp/pkp-lib/tags). Different versions of the software are stored in the GitHub repository, and software developers can track what features, changes, and bug fixes are included in different software versions. An overview of the versioning system used by PKP software can be found in the [upgrade guide](https://docs.pkp.sfu.ca/dev/upgrade-guide/en/#a-note-on-versions).
+PKP stores all the code for its software applications (OJS, OMP, OPS) and plugins [in GitHub](https://github.com/pkp). As software developers build the software, they add their code to the GitHub repository and the code is packaged into [software releases](https://github.com/pkp/pkp-lib/tags). Different versions of the software are stored in the GitHub repository, and software developers can track what features, changes, and bug fixes are included in different software versions. An overview of the versioning system used by PKP software can be found in the [upgrade guide](/dev/upgrade-guide/en/#a-note-on-versions).
 
-Users can download software from GitHub and install it locally. Users can get patches and bug fixes from GitHub and apply them to their own software installations (much of this is explored in the [administrator’s guide](https://docs.pkp.sfu.ca/admin-guide/en/)). The code can also be used to develop other applications, so long as the rules of the [license](https://github.com/pkp/pkp-lib/blob/main/LICENSE) are respected.
+Users can download software from GitHub and install it locally. Users can get patches and bug fixes from GitHub and apply them to their own software installations (much of this is explored in the [administrator’s guide](/admin-guide/en/)). The code can also be used to develop other applications, so long as the rules of the [license](https://github.com/pkp/pkp-lib/blob/main/LICENSE) are respected.
 
 GitHub is also where software developers and PKP software users can suggest and discuss new features and report bugs (errors in the software). If you’re having an issue with OJS, OMP, or OPS that you think might be a bug, you can search on GitHub to see if it has already been reported and/or resolved (you may also be able to find this information through searching the forum). Then, if it has, you may be able to solve the issue by applying a patch or upgrading to a new version of the software, though this might have to be done by a systems administrator.
 
@@ -141,7 +141,7 @@ Once you’ve clarified your problem, search the Documentation Hub or the PKP Fo
 
 #### Differences in versions
 
-It is important to look for documentation and forum posts that are appropriate to your version of the software. For example, if you are using OJS version 3.2, try to look for relevant forum threads in which the other user reports using the same version of the software that you are using, or, at least, close to it. This might not always be possible, but it is worth noting that functionality of the software may vary from one version of the software to the next, more so between major versions than minor versions. For example, who a particular feature might work on version 3.3.0-8 might be minimally different than how it works in 3.3.0-11, but there may be greater differences between how that same feature operates in version 3.1 to how it works in 3.3. [Versions of PKP software are explained in more detail here](https://docs.pkp.sfu.ca/dev/upgrade-guide/en/#a-note-on-versions). PKP software is continually being developed with new enhancements, features, and bug fixes constantly being added.
+It is important to look for documentation and forum posts that are appropriate to your version of the software. For example, if you are using OJS version 3.2, try to look for relevant forum threads in which the other user reports using the same version of the software that you are using, or, at least, close to it. This might not always be possible, but it is worth noting that functionality of the software may vary from one version of the software to the next, more so between major versions than minor versions. For example, who a particular feature might work on version 3.3.0-8 might be minimally different than how it works in 3.3.0-11, but there may be greater differences between how that same feature operates in version 3.1 to how it works in 3.3. [Versions of PKP software are explained in more detail here](/dev/upgrade-guide/en/#a-note-on-versions). PKP software is continually being developed with new enhancements, features, and bug fixes constantly being added.
 
 #### Searching the Documentation Hub
 
@@ -188,7 +188,7 @@ Including the specific version number and software you are using will help those
 
 Providing a detailed explanation of the issue. Include what steps you have taken to try and resolve the issue and what the results were, which can be extremely helpful for PKP staff and community members who would like to help. It can be challenging for those trying to answer questions on the forum if only minimal information is provided and problems are not articulated properly. Users of the forum are also highly encouraged to share their expertise in working with various aspects of PKP software.
 
-When posting errors on the forum, those posting will be asked to provide error messages from their PHP error log. This [forum post](https://forum.pkp.sfu.ca/t/how-do-i-find-my-php-error-log/29374) provides some helpful advice on how to go about finding your PHP error log (please note that access to PHP error logs is typically done through those with server access). The [FAQ](https://docs.pkp.sfu.ca/faq/en/) also provides some helpful advice in this area as well.
+When posting errors on the forum, those posting will be asked to provide error messages from their PHP error log. This [forum post](https://forum.pkp.sfu.ca/t/how-do-i-find-my-php-error-log/29374) provides some helpful advice on how to go about finding your PHP error log (please note that access to PHP error logs is typically done through those with server access). The [FAQ](/faq/en/) also provides some helpful advice in this area as well.
 
 Take care to exclude any personal information when sharing screenshots or video demonstrations (e.g. through the use of blurring or redacting).
 
@@ -231,7 +231,7 @@ To search GitHub for an issue using an example of an editor on a journal using O
 
 A bug, in software terms, is generally considered an error, flaw, or fault in the design, development, or operation of the software that often leads to an incorrect, unexpected, or unintended result.
 
-The [contributor’s guide](https://docs.pkp.sfu.ca/dev/contributors/) provides a good overview of how bug fixes are identified and remedied, how new features are assessed and worked on, and how the software development process takes place in general for PKP software.
+The [contributor’s guide](/dev/contributors/) provides a good overview of how bug fixes are identified and remedied, how new features are assessed and worked on, and how the software development process takes place in general for PKP software.
 
 When encountering an issue using PKP software, there are some steps that can be followed to test an issue and determine if it might be a bug, and whether that bug has been previously fixed. It is important to thoroughly test an issue before identifying whether it may be a bug. In some cases, bugs may have already been identified, and there are solutions available for remedying the bug.
 

@@ -47,7 +47,7 @@ Or, if you have used the latest version of OJS 3.2.1-5, but the authors cannot a
 
 ## Author sent “request to authorize” email cannot do so, due to integration error {#integration-error}
 
-Redirect URIs are used by ORCID’s authentication service as a security measure. This prevents services from impersonating each other. Journals must register all redirect URIs: [see instructions to update or request new redirect URI(s)](https://docs.pkp.sfu.ca/orcid/en/installation-setup#orcid-redirect-uris).
+Redirect URIs are used by ORCID’s authentication service as a security measure. This prevents services from impersonating each other. Journals must register all redirect URIs: [see instructions to update or request new redirect URI(s)](/orcid/en/installation-setup#orcid-redirect-uris).
 
 Author will see an error message reading: "You have reached this page due to an error with the application's integration..."
 

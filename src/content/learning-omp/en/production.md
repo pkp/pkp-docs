@@ -211,12 +211,12 @@ We will explore each item in the menu below.
 * **Title & Abstract**: Edit the book title, subtitle, and abstract.
 * **Contributors**: Add, edit, or remove article contributors.
 **Chapters**: Add, edit or order chapters.
-* **Metadata**: Add or edit additional metadata requested by the press such as keywords.This item will only appear for presses who have enabled the collection of additional metadata in [their metadata settings (see Learning OJS 3.5 for info on these settings)](https://docs.pkp.sfu.ca/learning-ojs/journal-managers/en/policies#metadata-settings).
+* **Metadata**: Add or edit additional metadata requested by the press such as keywords.This item will only appear for presses who have enabled the collection of additional metadata in [their metadata settings (see Learning OJS 3.5 for info on these settings)](/learning-ojs/journal-managers/en/policies#metadata-settings).
 **Publication Formats**: Upload and approve the final files for publication, as explained above.
 **Catalog Entry**: Use this tab to add catalog information including date, series, series position, and category. 
 **Permissions & Disclosure**: Edit copyright holder, copyright year, and license. These are generally filled in automatically according to the press's settings. Use this tab to override these defaults.
 
->Note: If your press is using identifiers such as DOIs, you should consult the [DOIs and DOI Plugin guide](https://docs.pkp.sfu.ca/doi-plugin/en/) and the related [Crossref Plugin Guide](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/references) (if using Crossref services).
+>Note: If your press is using identifiers such as DOIs, you should consult the [DOIs and DOI Plugin guide](/doi-plugin/en/) and the related [Crossref Plugin Guide](/crossref-ojs-manual/en/references) (if using Crossref services).
 {:.notice}
 
 Edit the information on this tab in any relevant languages and be sure to click Save at the bottom of each page.
@@ -256,7 +256,7 @@ Depending on your market, the Audience, Ranges and Education values may be handl
 ### Representatives {#representatives}
 
 You can add Agents and Suppliers for your manuscript here by clicking Add Representative.
-![The Representatives Screen in OMP 3.5.](./assets/marketing-representatives-omp3.5.png)
+<!-- ![The Representatives Screen in OMP 3.5.](./assets/marketing-representatives-omp3.5.png) -->
 
 
 In the pop-up box, you can select whether you are adding an Agent or Supplier. Depending on the selection, additional fields will be generated.
@@ -273,7 +273,7 @@ To edit or delete a representative, click the blue arrow beside the name
 ### Publication Dates {#publication-dates}
 If your manuscript will have multiple chapters with differing publication dates, you can enable it here.
 
-![The Publication Dates Screen in OMP 3.5 with a cursor hovering over the Edit link.](./assets/marketing-publication-dates-omp3.5.png)
+<!-- ![The Publication Dates Screen in OMP 3.5 with a cursor hovering over the Edit link.](./assets/marketing-publication-dates-omp3.5.png) -->
 This will enable an extra field for publication dates when adding chapter files.
 
 ![Date Published option in the Edit chapter screen.](./assets/marketing-publication-dates-date-published-omp3.5.png) 
@@ -286,13 +286,3 @@ For multilingual books, the Title & Abstract, Metadata, Chapter, and Permission 
 To enter the submission multilingual metadata, click in the language you wish to include the translation. This can be done at any time under the publication menu item tabs.
 
 ![Multilingual fields under the Title & Abstract page.](./assets/multilingual-omp3.5.png)
-
-
-
-
-
-
-
-
-
-

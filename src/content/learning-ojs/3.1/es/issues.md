@@ -51,6 +51,3 @@ En esta pestaña se enumeran todos los números publicados.
 ![Captura de pantalla de números publicados](./assets/image53.png)
 
 Al igual que con los números futuros, el uso de la flecha azul revelará opciones similares a las descritas anteriormente (Editar, Vista previa, etc.).
-
-
-

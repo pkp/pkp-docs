@@ -115,7 +115,7 @@ Submission titles can now contain limited formatting, including bold, italic, un
 
 For more detailed information on these changes, see the December 2022 Development Update presentation by the PKP Development Team, available as a [slide deck](https://docs.google.com/presentation/d/e/2PACX-1vTpSVv_zY4RShrh3EfBZjHcRSYKVqDkzejDnESh6Bkg7uMgM8zFYZz-ha7j3iz_csTKump2_rI3YNWS/pub) and [video recording](https://www.youtube.com/watch?v=JEJJ1FVpao0).
 
-For a summary of changes in OJS 3.4 that are relevant to developers and development, please see the [Release Notebook for OJS OJS/OMP/OPS v3.4](https://docs.pkp.sfu.ca/dev/release-notebooks/en/3.4-release-notebook).
+For a summary of changes in OJS 3.4 that are relevant to developers and development, please see the [Release Notebook for OJS OJS/OMP/OPS v3.4](/dev/release-notebooks/en/3.4-release-notebook).
 
 ## Community Contributions
 
@@ -129,7 +129,7 @@ We also welcome software testing and bug reporting contributions.
 
 PKP offers the following free support resources for OJS:
 
-* [PKP Docs Hub](https://docs.pkp.sfu.ca/): User guides, developer documentation and publishing tips for all of our software. Also includes links to community developed videos.
+* [PKP Docs Hub](/): User guides, developer documentation and publishing tips for all of our software. Also includes links to community developed videos.
 * [PKP Community Forum](https://forum.pkp.sfu.ca/): An online discussion board where you can ask questions, answer questions, and share ideas.
 * [PKP School](https://pkpschool.sfu.ca/): A collection of online, open, and self-paced courses designed by PKP experts in English and Spanish. Includes video tutorials on Setting up Your Journal; the Editorial Workflow in OJS 3; and Becoming an Editor.
 

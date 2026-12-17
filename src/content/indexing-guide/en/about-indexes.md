@@ -16,7 +16,7 @@ Indexes and databases are online, searchable collections of information. There a
 * Indexes that harvest your full-text content
 * Indexes with in-built technical compatibility with OJS
 
-See [Getting Found, Staying Found](https://docs.pkp.sfu.ca/getting-found-staying-found/en/getting-found-visibility#indexes-and-databases) for more in-depth introductory and overview information about indexes.
+See [Getting Found, Staying Found](/getting-found-staying-found/en/getting-found-visibility#indexes-and-databases) for more in-depth introductory and overview information about indexes.
 
 ## How to choose indexes and databases for your journal
 
@@ -49,7 +49,7 @@ Some organizations may provide guidelines and their requirements for publishers 
 
 ### Direct harvesting from the journal to the indexing service
 
-Other indexes may harvest your content directly from your OJS site using the OAI-PMH protocol for harvesting metadata or screen scraping. Depending on the index, they may harvest the full text or just the metadata. For example, Google Scholar retrieves your content on a regular basis, with no need for manual notification of new issues or deposit of files or data. You can optimize your journal for Google Scholar indexing by following the guidance in the [Google Scholar Indexing guide](https://docs.pkp.sfu.ca/google-scholar/).
+Other indexes may harvest your content directly from your OJS site using the OAI-PMH protocol for harvesting metadata or screen scraping. Depending on the index, they may harvest the full text or just the metadata. For example, Google Scholar retrieves your content on a regular basis, with no need for manual notification of new issues or deposit of files or data. You can optimize your journal for Google Scholar indexing by following the guidance in the [Google Scholar Indexing guide](/google-scholar/).
 
 ### Indexing criteria and legal agreements
 

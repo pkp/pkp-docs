@@ -17,7 +17,7 @@ There are some additional tools to explore that may be useful as you start publi
 > New in OJS 3.4 and 3.5: DOI management is now a core feature, replacing the DOI plugin.
 {:.tip}
 
-You may wish to register Digital Object Identifiers (DOIs) to your journal’s content. To learn more about DOIs and DOI Registration Agencies, see PKP's documentation on [Digital Object Identifiers](https://docs.pkp.sfu.ca/doi-plugin/en/chapter1).
+You may wish to register Digital Object Identifiers (DOIs) to your journal’s content. To learn more about DOIs and DOI Registration Agencies, see PKP's documentation on [Digital Object Identifiers](/doi-plugin/en/chapter1).
 
 > To use DOIs, you’ll need to be a member of a DOI registration agency such as Crossref, DataCite, or mEDRA.
 {:.notice}
@@ -44,7 +44,7 @@ Next, navigate to the “Registration” section under the DOIs tab.
 ![A cursor hovering over the Registration Agency selection dropdown in the Registration section of the DOIs tab in Distribution Settings](./assets/distribution-dois-registration-3.5.png)
 
 
-> The registration tab requires one or more registration agency plugins enabled, such as the CrossRef Manager Plugin, Datacite Manager Plugin, or Medra Manager Plugin. For information about installing and enabling plugins, read the [Plugin Guide and Inventory](https://docs.pkp.sfu.ca/plugin-inventory/en/#introduction).
+> The registration tab requires one or more registration agency plugins enabled, such as the CrossRef Manager Plugin, Datacite Manager Plugin, or Medra Manager Plugin. For information about installing and enabling plugins, read the [Plugin Guide and Inventory](/plugin-inventory/en/#introduction).
 {:.notice}
 
 Here, you can select your chosen registration agency. Click “Enable automatic depositing” if DOIs should be automatically submitted to the registration agency, then follow the directions in the software to enter your membership credentials.

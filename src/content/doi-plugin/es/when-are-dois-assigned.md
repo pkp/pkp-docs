@@ -12,7 +12,7 @@ En términos generales, los DOIs deben asignarse en _OJS cuando se programan par
 
 Una vez configurados los DOIs en el plugin, en OJS/OMP/OPS versión 3.3 o anterior, deberá asignarlos a los objetos correspondientes. El proceso se ha renovado significativamente para OJS/OMP/OPS versión 3.4 y posteriores, donde los DOIs pueden gestionarse desde un área central. Próximamente se publicará la documentación sobre la asignación de DOIs para las versiones 3.4 y posteriores.
 
-Si tiene una gran cantidad de números atrasados, puede [utilizar el botón Asignar DOIs en la configuración del plugin DOI como se ha descrito anteriormente](https://docs.pkp.sfu.ca/doi-plugin/en/doi-plugin#assign-dois).
+Si tiene una gran cantidad de números atrasados, puede [utilizar el botón Asignar DOIs en la configuración del plugin DOI como se ha descrito anteriormente](/doi-plugin/en/doi-plugin#assign-dois).
 
 Sin embargo, para futuros objetos publicados, tendrá que crear y asignar el DOI manualmente. En las versiones 3.2 y 3.3, desde la pestaña Publicación del flujo de trabajo de un envío, encontrará el área de gestión de DOI en la barra lateral izquierda, dentro del menú "Identificadores". (En la versión 3.1, deberá hacer clic en "Metadatos" en la barra de navegación superior y, a continuación, en la pestaña "Identificadores").
 

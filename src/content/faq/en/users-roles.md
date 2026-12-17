@@ -7,21 +7,21 @@ showPageTOC: true
 
 ## How do I prevent users from self-registering?
 
-By default, OJS allows users to self-register as an Author, Reader, or Reviewer. You can turn off self-registration for any of these roles by finding the role in Users and Roles and clicking Edit, then unchecking "Allow user self-registration." For more information see [Learning OJS > Editing Roles](https://docs.pkp.sfu.ca/learning-ojs/en/users-and-roles#editing-roles).
+By default, OJS allows users to self-register as an Author, Reader, or Reviewer. You can turn off self-registration for any of these roles by finding the role in Users and Roles and clicking Edit, then unchecking "Allow user self-registration." For more information see [Learning OJS > Editing Roles](/learning-ojs/en/users-and-roles#editing-roles).
 
 You may also want to restrict self-registration altogether because your journal is only open to solicited submissions, because you’re a course-based journal (only allowing submissions from students registered in the class), or because your journal is discontinuing.
 
-To close registration, go to [Users & Roles > Site Access Options](https://docs.pkp.sfu.ca/learning-ojs/en/users-and-roles#site-access-options).
+To close registration, go to [Users & Roles > Site Access Options](/learning-ojs/en/users-and-roles#site-access-options).
 
 You can now select the radio button for “The Journal Manager will register all user accounts. Editors or Section Editors may register user accounts for reviewers.
 
 ## I lost/forgot my password. How do I retrieve it?
 
-Please see instructions in [Learning OJS 3](https://docs.pkp.sfu.ca/learning-ojs/en/users-and-roles#if-you-forgot-your-password).
+Please see instructions in [Learning OJS 3](/learning-ojs/en/users-and-roles#if-you-forgot-your-password).
 
 ## A user can’t reset their password. What do I do?
 
-You can refer them to the instructions in [Learning OJS 3 > Resetting Your Password](https://docs.pkp.sfu.ca/learning-ojs/en/user-accounts#resetting-your-password) for instructions on how to reset a password. If the user is having issues, please see instructions under [Users and Roles > If a User Can’t Log In](https://docs.pkp.sfu.ca/learning-ojs/en/users-and-roles#if-a-user-cant-log-in).
+You can refer them to the instructions in [Learning OJS 3 > Resetting Your Password](/learning-ojs/en/user-accounts#resetting-your-password) for instructions on how to reset a password. If the user is having issues, please see instructions under [Users and Roles > If a User Can’t Log In](/learning-ojs/en/users-and-roles#if-a-user-cant-log-in).
 
 ## When I try to log in, why am I sent back to the login page?
 
@@ -57,7 +57,7 @@ As a Journal, Press, or Conference Manager, you can "remove" and "disable" a use
 
 User deletion in OJS can only be done by using the Merge Users feature: you pick the user to be removed and merge their account into another one. We don't provide a one-click delete feature because users typically have a lot of information and actions attached to their account that must not be orphaned: submitted files, completed reviews, editorial decisions and so on. We essentially mandate that all of these items must be passed on to another user before the user can be removed from the system.
 
-Instructions on how to merge users is available in the Learning OJS user guide under [Users and Roles > Merge User](https://docs.pkp.sfu.ca/learning-ojs/en/users-and-roles).
+Instructions on how to merge users is available in the Learning OJS user guide under [Users and Roles > Merge User](/learning-ojs/en/users-and-roles).
 
 The command-line tool to merge users is `tools/mergeUsers.php`.
 
@@ -69,9 +69,9 @@ In a multi-journal installation, Journal Managers or Journal Editors will only b
 
 ## How do I send a message to my site’s users?
 
-The easiest way to send a notification to all registered users is to create an “Announcement.” In addition to sending a message to all users (who have not opted out of email notifications), an Announcement is also displayed on the journal homepage and saved as an archive. See [Website Settings > Announcements in Learning OJS 3](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#announcements) for details.
+The easiest way to send a notification to all registered users is to create an “Announcement.” In addition to sending a message to all users (who have not opted out of email notifications), an Announcement is also displayed on the journal homepage and saved as an archive. See [Website Settings > Announcements in Learning OJS 3](/learning-ojs/en/settings-website#announcements) for details.
 
-If you would like to send a message to all users in a particular role you can use the Notify feature. See [Bulk Email Notifications by Role](https://docs.pkp.sfu.ca/learning-ojs/en/users-and-roles#bulk-email-notifications-by-role) for details.
+If you would like to send a message to all users in a particular role you can use the Notify feature. See [Bulk Email Notifications by Role](/learning-ojs/en/users-and-roles#bulk-email-notifications-by-role) for details.
 
 For more refined communication with users and marketing communication, we recommend an external tool, such as Mailchimp. You can export your users in a CSV file under Tools > Import/Export and import them into the external tool.
 
@@ -79,19 +79,19 @@ If you want to communicate with a group of users who are all assigned to a parti
 
 ## When should I use the “Announcement” feature vs. “Notify by role” in OJS 3.3?
 
-[Announcements](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#announcements) are recommended when you want to post a notice to the journal website and / or send a broadcast email to all users registered with the journal.
+[Announcements](/learning-ojs/en/settings-website#announcements) are recommended when you want to post a notice to the journal website and / or send a broadcast email to all users registered with the journal.
  
-The Notify feature in OJS 3.3 needs to be enabled for the journal by the site administrator. When this option is enabled, emails can be sent to all users in one or more role, such as all journal managers and / or all section editors, etc. See [](https://docs.pkp.sfu.ca/learning-ojs/en/site-administration#site-settings) [Site Administration > Bulk Emails](https://docs.pkp.sfu.ca/learning-ojs/en/site-administration#bulk-emails) for instructions on enabling this feature. This option is recommended for sending practical, core service emails to users who are actively working on the journal. For example, you might send an email to all copy editors reminding them of the “house style” for a particular word use or spelling.
+The Notify feature in OJS 3.3 needs to be enabled for the journal by the site administrator. When this option is enabled, emails can be sent to all users in one or more role, such as all journal managers and / or all section editors, etc. See [](/learning-ojs/en/site-administration#site-settings) [Site Administration > Bulk Emails](/learning-ojs/en/site-administration#bulk-emails) for instructions on enabling this feature. This option is recommended for sending practical, core service emails to users who are actively working on the journal. For example, you might send an email to all copy editors reminding them of the “house style” for a particular word use or spelling.
 
-Once the Notify feature is enabled, you can send messages under [Users and Roles > Notify](https://docs.pkp.sfu.ca/learning-ojs/en/users-and-roles#email-users). Note that misuse of this figure to send unsolicited email may violate anti-spam laws in some jurisdictions and may result in your server’s emails being blocked as spam. Seek technical advice before enabling this feature and consider consulting with journal managers to ensure it is used appropriately.
+Once the Notify feature is enabled, you can send messages under [Users and Roles > Notify](/learning-ojs/en/users-and-roles#email-users). Note that misuse of this figure to send unsolicited email may violate anti-spam laws in some jurisdictions and may result in your server’s emails being blocked as spam. Seek technical advice before enabling this feature and consider consulting with journal managers to ensure it is used appropriately.
 
 ## What can I do about fake user accounts on my site?
 
 If you discover a large number of spam user accounts in your journal or press (for example, the fake accounts might have a name like "12 alekssafer alekssafer alekssafer"), you can remove the accounts and take steps to prevent additional spam accounts.
 
-The first step in solving this problem is to have your system administrator [enable ReCAPTCHA](https://docs.pkp.sfu.ca/admin-guide/en/securing-your-system#managing-spam) for your journal registration process. This should block or at least limit any further fake account creation.
+The first step in solving this problem is to have your system administrator [enable ReCAPTCHA](/admin-guide/en/securing-your-system#managing-spam) for your journal registration process. This should block or at least limit any further fake account creation.
 
-Once that is done, you can then begin to clear out the accounts. If you have access to the OJS server, you or your system administrator can [remove multiple users at a time](https://docs.pkp.sfu.ca/admin-guide/en/securing-your-system#cleaning-lots-of-users) with the “merge users” tool. However, if you are limited using your Journal Manager account you can do it using the Merge Users feature (See [Learning OJS: Users and Roles](https://docs.pkp.sfu.ca/learning-ojs/en/users-and-roles) > Merge User). You would mark the checkbox for one or more of the fake accounts, and then merge those accounts into another fake account, or into a temporary account, you create for this purpose. Once the fake accounts are merged, they are removed from OJS.
+Once that is done, you can then begin to clear out the accounts. If you have access to the OJS server, you or your system administrator can [remove multiple users at a time](/admin-guide/en/securing-your-system#cleaning-lots-of-users) with the “merge users” tool. However, if you are limited using your Journal Manager account you can do it using the Merge Users feature (See [Learning OJS: Users and Roles](/learning-ojs/en/users-and-roles) > Merge User). You would mark the checkbox for one or more of the fake accounts, and then merge those accounts into another fake account, or into a temporary account, you create for this purpose. Once the fake accounts are merged, they are removed from OJS.
 
 ## How do I add another site Administrator?
 

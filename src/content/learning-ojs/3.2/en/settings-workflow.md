@@ -73,7 +73,7 @@ Hit the **Save** button to record your changes.
 
 ![OJS 3.2 notification of author submission screen.](./assets/learning-ojs3.1-jm-settings-review-reminders.png)
 
-Note that some system settings must be configured by the Site Administrator to send email. See the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/email) for more information.
+Note that some system settings must be configured by the Site Administrator to send email. See the [Administrator's Guide](/admin-guide/en/email) for more information.
 
 ### Review Guidance
 
@@ -160,7 +160,7 @@ The section allows you to configure the emails that are sent out from the system
 
 ### Email Templates
 
-OJS facilitates work flow communication through the use of prepared email messages. You can view and modify these prepared email templates here. Please note, some configuration is required to send email. See the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/email) for more information.
+OJS facilitates work flow communication through the use of prepared email messages. You can view and modify these prepared email templates here. Please note, some configuration is required to send email. See the [Administrator's Guide](/admin-guide/en/email) for more information.
 
 #### Edit email templates
 

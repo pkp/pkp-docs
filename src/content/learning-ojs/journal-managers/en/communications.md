@@ -55,7 +55,7 @@ The announcement will appear in the list, with options to View, Edit, and Delete
 
 ## Send Email Notifications to All Users with a Specific Role {#bulk-emails}
 
-> Email configuration must be completed by a system administrator in order for the system to send emails to users. See the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/deploy-email) for more information. Furthermore, the Site Administrator must also enable bulk emails for your journal. See [Learning OJS for Site Administrators](https://docs.pkp.sfu.ca/learning-ojs/3.5/site-admin/en/#bulk-emails) for detailed instructions.
+> Email configuration must be completed by a system administrator in order for the system to send emails to users. See the [Administrator's Guide](/admin-guide/en/deploy-email) for more information. Furthermore, the Site Administrator must also enable bulk emails for your journal. See [Learning OJS for Site Administrators](/learning-ojs/3.5/site-admin/en/#bulk-emails) for detailed instructions.
 {:.warning}
 
 In addition to announcements, you can also contact multiple users using bulk emails. Bulk emails are emails sent to all users registered to the specified role(s). For example, you might use this feature to send an email to all Journal Managers, or an email to all Section Editors and Guest Editors.
@@ -70,7 +70,7 @@ You will receive a status notification indicating that the message was successfu
 
 ## Configure and Customize Automated Emails {#automated-emails}
 
-> Email configuration must be completed by a system administrator in order for the system to send automated emails to users. See the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/deploy-email) for more information.
+> Email configuration must be completed by a system administrator in order for the system to send automated emails to users. See the [Administrator's Guide](/admin-guide/en/deploy-email) for more information.
 {:.warning}
 
 OJS facilitates communication with users at various stages throughout the workflow with prepared email messages. From the Emails tab of the Workflow Settings, you can configure various settings related to when emails are sent, as well as the content of the emails sent.

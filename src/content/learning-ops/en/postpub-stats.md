@@ -56,7 +56,7 @@ Please keep in mind that metadata that accurately and unambiguously describes th
 
 The Server Manager can view all past and current versions of a preprint in the ‘All Versions’ drop-down button, which becomes available next to the ‘Relations’ button and the preprint Status. 
 
-For more information on versioning and editing a posted preprint, check the [Use Versioning for Substantial Changes to Published Content section of Learning OJS](https://docs.pkp.sfu.ca/learning-ojs/editorial-workflow/en/publication#versioning).
+For more information on versioning and editing a posted preprint, check the [Use Versioning for Substantial Changes to Published Content section of Learning OJS](/learning-ojs/editorial-workflow/en/publication#versioning).
 
 It is currently not possible to withdraw a posted preprint. There are ongoing discussions to integrate an option for this for a future release. In this case, it’s recommended that the Preprint Manager replace the existing PDF with a “placeholder” PDF indicating that it has been withdrawn and the reason.
 
@@ -82,7 +82,7 @@ Click on the ‘Download Report’ button to download a CSV/Excel spreadsheet wi
 
 #### Geographical and Institutional Statistics {#stats-geographical}
 
-When Geographical and Institutional Statistics have been enabled (see the [Administrator’s Guide for details](https://docs.pkp.sfu.ca/admin-guide/en/statistics)), OPS can collect data about readers’ locations and institutions for statistical reporting. To access these reports, click “Download Report” and choose the report you wish to access.
+When Geographical and Institutional Statistics have been enabled (see the [Administrator’s Guide for details](/admin-guide/en/statistics)), OPS can collect data about readers’ locations and institutions for statistical reporting. To access these reports, click “Download Report” and choose the report you wish to access.
 
 
 ### Editorial Activity Statistics {#stats-editorial}
@@ -99,4 +99,4 @@ Provides a summary of the number of users registered to your server and their ro
 
 ### Reports {#stats-reports}
 
-The Reports page provides access to a variety of reports from your preprint server. The list may be expanded by installing additional plugins. For information, see [the relevant section in Learning OJS](https://docs.pkp.sfu.ca/learning-ojs/).
+The Reports page provides access to a variety of reports from your preprint server. The list may be expanded by installing additional plugins. For information, see [the relevant section in Learning OJS](/learning-ojs/).

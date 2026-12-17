@@ -21,7 +21,7 @@ We use [Postman](https://www.getpostman.com/) to work with our REST API endpoint
 
 1. In Postman, go to **Collections**.
 2. Click **Import**.
-3. Enter `https://docs.pkp.sfu.ca/dev/api/OJS-api-postman-collection.json`.
+3. Enter `/dev/api/OJS-api-postman-collection.json`.
 4. Open the collection and click on the **Variables** tab.
 5. Enter the `baseUrl` and `apiToken` in the **Current Value** column to connect to the journal's API endpoint .
 

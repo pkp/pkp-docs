@@ -11,7 +11,7 @@ Bei der Installation von OJS haben Sie ein Administrator/innenkonto für die Web
 
 Sie können neue gehostete Zeitschrifteninstanzen erstellen, die Sprachunterstützung für Ihr System verwalten und andere administrative Funktionen ausführen.
 
-Weitere technische Informationen zur Verwaltung einer OJS-Seite, einschließlich Upgrades, E-Mail, Statistiken, Import und Export, finden Sie im [Administrator/innenhandbuch](https://docs.pkp.sfu.ca/admin-guide/en/) (in englischer Sprache).
+Weitere technische Informationen zur Verwaltung einer OJS-Seite, einschließlich Upgrades, E-Mail, Statistiken, Import und Export, finden Sie im [Administrator/innenhandbuch](/admin-guide/en/) (in englischer Sprache).
 
 ## Management der Website {#site-management}
 

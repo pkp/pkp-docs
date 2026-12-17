@@ -28,7 +28,7 @@ Please note that if an author has connected their ORCID record to their OJS/OPS 
 
 To invite co-authors/contributors to connect their ORCID iDs, check the checkbox “Send email to request ORCID authorization from contributor” from the Contributor’s Edit screen. For details, see this [video walkthrough of contributor invitation](https://www.youtube.com/watch?v=ny0pue6MKek&t=843s).
 
-To personalize the email sent to contributors, follow the instructions under [Email Templates](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#email-templates) to find the template : `ORCID_REQUEST_AUTHOR_AUTHORIZATION`
+To personalize the email sent to contributors, follow the instructions under [Email Templates](/learning-ojs/en/settings-workflow#email-templates) to find the template : `ORCID_REQUEST_AUTHOR_AUTHORIZATION`
 
 ![Check the checkbox to send email to request ORCID authorization from contributor.](./assets/Request_ORCID_contributor.png)
 
@@ -62,7 +62,7 @@ If a work is added via API, as in the case of OJS, the “source” will appear 
 
 Using the Member API, it is possible to send review details to a reviewer’s ORCID profile to give reviewers public credit for their work.
 
-Note that in order for the ORCID plugin to send reviewer details to ORCID, the journal must first have an [ISSN entered in the Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+Note that in order for the ORCID plugin to send reviewer details to ORCID, the journal must first have an [ISSN entered in the Journal Settings](/learning-ojs/en/journal-setup#masthead).
 
 Reviewers must connect their ORCID manually from their Public Profile by using the “Create or Connect your ORCID iD” button. Currently there is no option for editors to send an invitation to reviewers to connect their ORCID, as they can for authors. Editors may wish to contact reviewers directly (using the “Notify” feature in OJS) with directions for authenticating their ORCID, as follows:
 
@@ -78,7 +78,7 @@ Once their ORCID is authenticated, the editor can invite the reviewer to complet
 
 ![add reviewer with orcid connected.](./assets/orcid_add_reviewer.png)
 
-The reviewer now [completes their review](https://docs.pkp.sfu.ca/learning-ojs/en/reviewing) as normal and makes a recommendation for the submission.
+The reviewer now [completes their review](/learning-ojs/en/reviewing) as normal and makes a recommendation for the submission.
 
 Once the review is complete, the editor reads the review and clicks “Confirm.”
 
@@ -112,4 +112,4 @@ There may be a situation in which you need to remove an author’s ORCID iD. Thi
 
 ## Inform your stakeholders
 
-Once your ORCID plugin is enabled and in production, you might want to let your stakeholders (authors, journal editors, etc.) know that the ORCID plugin is now available, and make sure they know what ORCID is and how it can help them. There are a variety of ways to do this. One such way is by using the [OJS Announcements feature](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#announcements) to announce to registered users that the ORCID plugin is in use. As a part of such an announcement you may wish to point users to the [About the ORCID plugin page](./introduction.md) in case they are unfamiliar with ORCID. If you want to encourage reviewers to [add their review credits to their ORCID profiles](./using-plugin.md#review-credits-orcid-plugin-will-display-article-information-in-reviewers-orcid-record-member-api-only) (Member API only), you may also consider adding a mention of ORCID when you thank the reviewer after they have completed the review. If your journal has a social media presence or newsletter you can also inform users through those means as well.
+Once your ORCID plugin is enabled and in production, you might want to let your stakeholders (authors, journal editors, etc.) know that the ORCID plugin is now available, and make sure they know what ORCID is and how it can help them. There are a variety of ways to do this. One such way is by using the [OJS Announcements feature](/learning-ojs/en/settings-website#announcements) to announce to registered users that the ORCID plugin is in use. As a part of such an announcement you may wish to point users to the [About the ORCID plugin page](./introduction.md) in case they are unfamiliar with ORCID. If you want to encourage reviewers to [add their review credits to their ORCID profiles](./using-plugin.md#review-credits-orcid-plugin-will-display-article-information-in-reviewers-orcid-record-member-api-only) (Member API only), you may also consider adding a mention of ORCID when you thank the reviewer after they have completed the review. If your journal has a social media presence or newsletter you can also inform users through those means as well.

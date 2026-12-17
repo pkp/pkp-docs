@@ -60,4 +60,3 @@ Before we start, let’s clarify the types of accounts, as PayPal's names are a 
 ![The "Create Sandbox Account" settings screen from PayPal.](./assets/Paypal-10.png)
 
 5. After you have created each PayPal account, you can easily log in to any one of these PayPal accounts via a menu choice from your sandbox developer accounts, which makes this easy. After you are logged in to your pretend PayPal account, you can do everything a real PayPal user can do. For example, you can verify your PayPal account. (If the site asks for verification, which the real PayPal does by depositing two small transactions into your account, you can provide any dollar amount you wish.)
-

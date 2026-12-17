@@ -28,9 +28,9 @@ Some of the tools allow you to export to third-party systems, such as PubMed or 
 
 If you want to export user data, you can find the option to export it as an XML file here. If you prefer your user data in a spreadsheet format, you can download it as a CSV file from **Statistics > Users**.
 
-For detailed instructions on importing and exporting see the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/data-import-and-export).
+For detailed instructions on importing and exporting see the [Administrator's Guide](/admin-guide/en/data-import-and-export).
 
-For more information on the Crossref XML Export Plugin, see the [PKP Crossref Guide](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/).
+For more information on the Crossref XML Export Plugin, see the [PKP Crossref Guide](/crossref-ojs-manual/en/).
 
 ### Quick Submit Plugin
 

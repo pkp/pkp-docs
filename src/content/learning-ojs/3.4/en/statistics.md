@@ -9,7 +9,7 @@ title: Learning Open Journal Systems 3.4 - Statistics
 
 The statistics features of OJS allow you to view different numbers pertaining to the readership and user community of your site, including article and abstract views, subscription activity, editorial and review activity, and user counts separate by role.
 
-This section will describe the statistics report/visualization tools available in OJS and how to use them. If you are interested in how to manage statistics as a systems administrator, including configuring the statistics framework, and troubleshooting statistics, please view [the PKP Administrator’s Guide’s documentation on statistics](https://docs.pkp.sfu.ca/admin-guide/en/statistics).
+This section will describe the statistics report/visualization tools available in OJS and how to use them. If you are interested in how to manage statistics as a systems administrator, including configuring the statistics framework, and troubleshooting statistics, please view [the PKP Administrator’s Guide’s documentation on statistics](/admin-guide/en/statistics).
 
 For a video walkthrough of Statistics in OJS, see our [Setting up a journal in OJS 3.3. Module 13: Statistics](https://www.youtube.com/watch?v=fU1orCK7GSM&list=PLg358gdRUrDVTXpuGXiMgETgnIouWoWaY) video below.
 > ⚠️  This resource relates to an earlier version of the software and may not be up to date.
@@ -58,11 +58,11 @@ You also have the option of searching the statistics of a specific article by ti
 
 ### Geographical and Institutional Statistics
 
-When Geographical and Institutional Statistics have been enabled (see the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/statistics) for details), OJS can collect data about the readers' locations and institutions for statistical reporting. To access these reports, click "Download Report" and choose the report you wish to access.
+When Geographical and Institutional Statistics have been enabled (see the [Administrator's Guide](/admin-guide/en/statistics) for details), OJS can collect data about the readers' locations and institutions for statistical reporting. To access these reports, click "Download Report" and choose the report you wish to access.
 
 ![List of reports available from Download Report](./assets/download-report.png)
 
-This information is also available via the COUNTER SUSHI interface. See the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/statistics#counter) for details.
+This information is also available via the COUNTER SUSHI interface. See the [Administrator's Guide](/admin-guide/en/statistics#counter) for details.
 
 ## Editorial Activity
 

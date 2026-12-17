@@ -25,7 +25,7 @@ OPS is easy to install and configure. However, running a web service requires a 
 
 ## What's New in This Version of OPS
 
-For a detailed description of new features in OPS 3.4, see [What's New in This Version of OJS in the Learning OJS guide](https://docs.pkp.sfu.ca/learning-ojs/en/about-ojs#whats-new).
+For a detailed description of new features in OPS 3.4, see [What's New in This Version of OJS in the Learning OJS guide](/learning-ojs/en/about-ojs#whats-new).
 
 ## OPS Uses
 

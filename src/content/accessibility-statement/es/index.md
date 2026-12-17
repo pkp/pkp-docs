@@ -68,7 +68,7 @@ Aún quedan barreras que no pudieron eliminarse por completo. Estas están siend
 
 reCAPTCHA es un sistema y servicio de seguridad de terceros desarrollado por Google e integrado como una función opcional de OJS que se puede desactivar. Existen alternativas, como el [módulo OJS Honeypot](https://github.com/ulsdevteam/pkp-formHoneypot).
 
-- Contenido. El contenido del sitio web y el contenido publicado creado fuera de los estándares de accesibilidad pueden representar una barrera. Puede incluir, entre otros: imágenes enviadas sin texto alternativo, estructuras de encabezado mal estructuradas, enlaces inaccesibles, falta de subtítulos para las figuras y estructura incorrecta o incompleta de los datos tabulados. Si bien estos problemas están fuera del alcance del tema accesible predeterminado, PKP ofrece orientación a los editores sobre la [Creación de contenido accesible](https://docs.pkp.sfu.ca/accessible-content/).
+- Contenido. El contenido del sitio web y el contenido publicado creado fuera de los estándares de accesibilidad pueden representar una barrera. Puede incluir, entre otros: imágenes enviadas sin texto alternativo, estructuras de encabezado mal estructuradas, enlaces inaccesibles, falta de subtítulos para las figuras y estructura incorrecta o incompleta de los datos tabulados. Si bien estos problemas están fuera del alcance del tema accesible predeterminado, PKP ofrece orientación a los editores sobre la [Creación de contenido accesible](/accessible-content/).
 - Barreras restantes. Las demás barreras restantes se enumeran en el [Proyecto Github de Accesibilidad de PKP](https://github.com/pkp/pkp-lib/projects/16), que seguirá actualizándose a medida que se resuelvan los problemas.
 
 ## Contáctenos

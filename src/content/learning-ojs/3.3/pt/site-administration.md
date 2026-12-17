@@ -11,7 +11,7 @@ Como parte da instalação do OJS, você terá criado uma conta de usuário Admi
 
 Você poderá criar novas instâncias de revistas hospedadas, gerenciar o suporte a idiomas em seu sistema e executar outras funções administrativas.
 
-Mais informações técnicas sobre como administrar um site OJS, incluindo atualizações, e-mail, estatísticas e importação e exportação, estão disponíveis no [Guia do Administrador](https://docs.pkp.sfu.ca/admin-guide/en/).
+Mais informações técnicas sobre como administrar um site OJS, incluindo atualizações, e-mail, estatísticas e importação e exportação, estão disponíveis no [Guia do Administrador](/admin-guide/en/).
 
 ## Gestão do Site
 

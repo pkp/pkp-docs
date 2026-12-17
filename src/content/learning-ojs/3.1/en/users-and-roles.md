@@ -36,7 +36,7 @@ To send an email to a user that is unrelated to a submission:
 
 ![Email pop-up box for emailing a user]](./assets/learning-ojs-3-users-email.png)
 
-You cannot email multiple users at the same time except by using the Announcements feature. See the [Workflow Settings chapter](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow) for instructions on how to send announcements. It is also not possible to send a message to all users in one role, such as all reviewers registered on your site.
+You cannot email multiple users at the same time except by using the Announcements feature. See the [Workflow Settings chapter](/learning-ojs/en/settings-workflow) for instructions on how to send announcements. It is also not possible to send a message to all users in one role, such as all reviewers registered on your site.
 
 If you want to email multiple users or all users in a single role on a regular basis, you can use an external email marketing application such as Mailchimp. User records can be exported in XML using Tools > Import/Export > Users XML Plugin or an Administrator can export them from the database in CSV.
 
@@ -128,7 +128,7 @@ If the user still cannot log in, their account may have been disabled.  To re-en
 
 Users in the system must have one or more roles.
 
-Roles define what a user can do within the system. An Author can make submissions and little else. An Editor can manage submissions, and a Journal Manager can configure the journal's settings. See the [User Accounts chapter](https://docs.pkp.sfu.ca/learning-ojs/en/user-accounts#roles-in-ojs) for a list and description of every role.
+Roles define what a user can do within the system. An Author can make submissions and little else. An Editor can manage submissions, and a Journal Manager can configure the journal's settings. See the [User Accounts chapter](/learning-ojs/en/user-accounts#roles-in-ojs) for a list and description of every role.
 
 One user can have more than one role, for example, being a Journal Manager, Editor, and Author in the same journal.
 

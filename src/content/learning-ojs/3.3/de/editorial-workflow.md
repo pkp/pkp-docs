@@ -55,8 +55,8 @@ Verwenden Sie das Kontrollkästchen, um Aufgaben zum Löschen zu markieren (der 
 Wenn ein/e Autor/in eine neue Einreichung für Ihre Zeitschrift macht, erhalten die/der Autor/in und alle Beitragenden eine E-Mail zur Bestätigung. Die Redakteur/innen erhalten automatisch per E-Mail eine Benachrichtigung über die neue Einreichung. In einigen Fällen wird ein/e Redakteur/in automatisch der Einreichung zugeordnet. Welche Redakteur/innen die Benachrichtigung erhalten oder automatisch zugewiesen werden, hängt davon ab, wie Sie Ihr Journal eingerichtet haben (siehe [Rubrik bearbeiten](./journal-setup#edit-a-section)).
 
 - Wenn nur einer Person die Rolle Redakteur/in oder Zeitschriftenverwalter/in zugewiesen ist, wird diese Person automatisch zugewiesen und benachrichtigt.
-- Wenn ein oder mehrere Rubrikredakteur/innen der [Rubrik](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#sections) zugeordnet sind, in der die Einreichung erfolgt ist, wird ihnen automatisch die Einreichung zugewiesen und sie werden benachrichtigt.
-- Wenn ein oder mehrere Rubrikredakteur/innen der [Kategorie](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#categories) zugeordnet sind, in der die Einreichung erfolgt ist, wird ihnen automatisch die Einreichung zugewiesen und sie werden benachrichtigt.
+- Wenn ein oder mehrere Rubrikredakteur/innen der [Rubrik](/learning-ojs/en/journal-setup#sections) zugeordnet sind, in der die Einreichung erfolgt ist, wird ihnen automatisch die Einreichung zugewiesen und sie werden benachrichtigt.
+- Wenn ein oder mehrere Rubrikredakteur/innen der [Kategorie](/learning-ojs/en/journal-setup#categories) zugeordnet sind, in der die Einreichung erfolgt ist, wird ihnen automatisch die Einreichung zugewiesen und sie werden benachrichtigt.
 
 Die _Einreichungsbestätigung_ kann in der Liste der vorbereiteten E-Mail-Vorlagen vollständig deaktiviert werden. Weitere Informationen über das Deaktivieren und Aktivieren von E-Mail-Vorlagen finden Sie unter _E-Mail-Vorlagen deaktivieren_ im Kapitel [Workflow-Einstellungen](./settings-workflow).
 

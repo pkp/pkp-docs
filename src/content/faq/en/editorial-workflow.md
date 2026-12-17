@@ -45,7 +45,7 @@ Once you do this, you should be able to record a decision. If you cannot change 
 
 It is not possible to customize the Reviewer recommendations through OJS or OMP configuration settings. There is an open [GitHub ticket](https://github.com/pkp/pkp-lib/issues/1660) to improve this functionality for future releases.
 
-You can, however, use the [Custom Locale plugin](https://github.com/pkp/customLocale) to make minor wording changes of the Reviewer recommendation options. For example, you could change “Accept” to “Accept with minor changes.”  The Custom Locale Plugin offers an alternative to modifying the files on your server, by allowing you to set journal-by-journal overrides for locale key translations. Instructions on how to use the Custom Locale Plugin are available in the [PKP Translating Guide](https://docs.pkp.sfu.ca/translating-guide/en/customize-locale).
+You can, however, use the [Custom Locale plugin](https://github.com/pkp/customLocale) to make minor wording changes of the Reviewer recommendation options. For example, you could change “Accept” to “Accept with minor changes.”  The Custom Locale Plugin offers an alternative to modifying the files on your server, by allowing you to set journal-by-journal overrides for locale key translations. Instructions on how to use the Custom Locale Plugin are available in the [PKP Translating Guide](/translating-guide/en/customize-locale).
 
 You cannot delete or add recommendations with the Custom Locale Plugin.
 
@@ -55,7 +55,7 @@ You can access a log of all events and emails sent on a particular submission by
 
 If the Activity Log shows the message was sent but the user did not receive it, send test emails to determine whether the issue is specific to a user, submission, or action.
 
-For further email troubleshooting, see the [PKP Administrator’s Guide](https://docs.pkp.sfu.ca/admin-guide/en/email).
+For further email troubleshooting, see the [PKP Administrator’s Guide](/admin-guide/en/email).
 
 ## How do I make the galley file links appear in the issue table of contents?
 
@@ -63,7 +63,7 @@ First, ensure that the galley file is uploaded into the correct location. Only f
 
 Whether or not the galley file links appear on the issue table of contents page depends on which component type the galley file is and how the component type has been configured. If the link is not appearing on the table of contents, it is probably because it is a component type that has been configured as Dependent or Supplementary.
 
-See the [Production and Publication chapter](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#galley-file-component-types) and [Workflow Settings chapter](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#components) in Learning OJS 3 for instructions on how to edit and configure component types so the galley file link will appear in the table of contents.
+See the [Production and Publication chapter](/learning-ojs/en/production-publication#galley-file-component-types) and [Workflow Settings chapter](/learning-ojs/en/settings-workflow#components) in Learning OJS 3 for instructions on how to edit and configure component types so the galley file link will appear in the table of contents.
 
 ## Why are the HTML galley files not being displayed or identified properly?
 
@@ -105,6 +105,6 @@ You may want to disable submissions if your journal is no longer publishing or y
 
 To disable new submissions to the journal, you will need to be in the Journal Manager role. 
 
-If you are using OJS 3.0, 3.1, or 3.2, you can do this by restricting section submitters, as described in the [Learning OJS 3 guide: Journal Settings > Sections](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#restrict-section-submitters).
+If you are using OJS 3.0, 3.1, or 3.2, you can do this by restricting section submitters, as described in the [Learning OJS 3 guide: Journal Settings > Sections](/learning-ojs/en/journal-setup#restrict-section-submitters).
 
-If you are using OJS 3.3 or newer you can more easily disable submissions to the journal as a whole and to particular sections. See [the Workflow Settings chapter of Learning OJS 3](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#disable-submissions).
+If you are using OJS 3.3 or newer you can more easily disable submissions to the journal as a whole and to particular sections. See [the Workflow Settings chapter of Learning OJS 3](/learning-ojs/en/settings-workflow#disable-submissions).

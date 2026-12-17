@@ -157,7 +157,7 @@ The role end date will be automatically registered when the role is removed from
 
 ## Allow Users to Connect with ORCID {#orcid}
 
-ORCID is now a core function of OMP. To enable ORCID integration, click the checkbox, then enter your credentials. If you are unsure of your credentials or need assistance obtaining them, you can read more from the [Installation and Setup chapter of the ORCiD plugin](https://docs.pkp.sfu.ca/orcid/en/installation-setup), as instructions remain the same.
+ORCID is now a core function of OMP. To enable ORCID integration, click the checkbox, then enter your credentials. If you are unsure of your credentials or need assistance obtaining them, you can read more from the [Installation and Setup chapter of the ORCiD plugin](/orcid/en/installation-setup), as instructions remain the same.
 
 ![ORCID Configuration Window](./assets/orcid-3.5.png)
 

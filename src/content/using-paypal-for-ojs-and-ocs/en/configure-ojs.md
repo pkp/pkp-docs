@@ -18,7 +18,7 @@ Enter your credentials under the Paypal Payment Settings. Check the box for Test
 
 ![The Payments tab under Distribution Settings in OJS, with "Paypal Fee Payment" selected under payment method.](assets/Paypal-ojs3-2.png)
 
-For more information about payments in OJS 3 [see the Learning OJS 3 guide](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution#payments).
+For more information about payments in OJS 3 [see the Learning OJS 3 guide](/learning-ojs/3.4/en/settings-distribution#payments).
 
 ## OJS 2.x
 
@@ -30,11 +30,11 @@ Go to Website Settings > Plugins > Installed Plugins and find the PayPal Fee Pay
 ![The Paypal Fee Payment plugin enabled in the OJS Plugin Gallery.](./assets/Paypal-11.png)
 
 ## Set up payments
-Please see [Learning OJS](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution#payments) for how to enable payments. Ensure that you select **Paypal Fee Payment** as a **Payment Method**. After you select Paypal Fee Payment, fields will appear below for _*Account Name**, **Client ID**, and **Secret**_. Follow the instructions in the [PayPal documentation](https://developer.paypal.com/docs/integration/admin/manage-apps/#create-or-edit-sandbox-and-live-apps) to generate the credentials to enter into the OJS fields. Make sure to check off the box for Test Mode before saving. 
+Please see [Learning OJS](/learning-ojs/3.4/en/settings-distribution#payments) for how to enable payments. Ensure that you select **Paypal Fee Payment** as a **Payment Method**. After you select Paypal Fee Payment, fields will appear below for _*Account Name**, **Client ID**, and **Secret**_. Follow the instructions in the [PayPal documentation](https://developer.paypal.com/docs/integration/admin/manage-apps/#create-or-edit-sandbox-and-live-apps) to generate the credentials to enter into the OJS fields. Make sure to check off the box for Test Mode before saving. 
 
 ![The Payments tab under Distribution Settings in OJS, with "Paypal Fee Payment" selected under payment method.](./assets/Paypal-12.png)
 
-Next, go to the [Subscriptions chapter](https://docs.pkp.sfu.ca/learning-ojs/en/subscriptions.html) in Learning OJS 3 and follow the instructions to set up your payment types and subscription types, if applicable.
+Next, go to the [Subscriptions chapter](/learning-ojs/3.4/en/subscriptions.html) in Learning OJS 3 and follow the instructions to set up your payment types and subscription types, if applicable.
 
 ## Test Transactions 
 On OJS set up a test transaction that you can use to test whether payments are being successfully processed. For this example, we will be using an Article Processing Fee.
@@ -53,6 +53,3 @@ If your test transactions are not successful, please check the following:
 * API app is set on sandbox.
 * OJS plugin is set to Test Mode.
 * API credentials from the sandbox has been copied correctly to OJS.
-
-
-

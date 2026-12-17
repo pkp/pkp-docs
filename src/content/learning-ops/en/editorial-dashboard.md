@@ -86,7 +86,7 @@ Moderators receive a weekly email summary of submissions which require editorial
 * Newly submitted revisions
 * Submissions in the production stage which have been inactive for 30 or more days
 
-A moderator can opt out of email notifications by changing [notification settings in their profile](https://docs.pkp.sfu.ca/learning-ojs/about-ojs/en/#edit-profile) or clicking on the unsubscribe link.
+A moderator can opt out of email notifications by changing [notification settings in their profile](/learning-ojs/about-ojs/en/#edit-profile) or clicking on the unsubscribe link.
 
 ### Get to Know the Submission Record {#submission-record}
 
@@ -157,7 +157,7 @@ The **Notes** tab of the Activity Log can be used to add editorial notes. These 
 
 **Library**: The Library is accessible to Authors and Moderators from the top right of every submission page. It is a general file storage for documents that may include conflict-of-interest forms, galley approval forms, etc. 
 
-This submission-specific Library is different from the server-wide [Publisher Library](https://docs.pkp.sfu.ca/learning-ojs/journal-managers/en/other-tools#publisher-library) that is meant for general files and can generate public links to them.
+This submission-specific Library is different from the server-wide [Publisher Library](/learning-ojs/journal-managers/en/other-tools#publisher-library) that is meant for general files and can generate public links to them.
 
 Users throughout the editorial workflow can access all the files in the Publisher Library by opening the submission-specific Library and clicking "View Document Library".
 

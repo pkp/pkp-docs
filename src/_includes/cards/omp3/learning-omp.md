@@ -5,7 +5,7 @@ A visual, step-by-step guide to managing a press with Open Monograph Press. [Vie
 
 ---
 
-- [Editorial Interface](learning-omp/en/editorial-interface)
+- [Editorial Dashboard](learning-omp/en/editorial-dashboard)
 - [User Accounts](learning-omp/en/user-accounts)
 - [Catalog Management](learning-omp/en/catalog-management)
 - ... and [more](learning-omp/en/).

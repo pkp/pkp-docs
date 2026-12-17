@@ -25,7 +25,7 @@ Los servicios de indexación y descubrimiento suelen solicitar metadatos en ingl
 
 Google Scholar ha declarado que puede indexar artículos en donde todos los campos de metadatos coinciden con los metadatos incluidos en la galerada del artículo, incluido el idioma utilizado. Independientemente del número de idiomas en que estén disponibles los metadatos, Google Scholar ha declarado que sólo indexará aquellos idiomas que vayan acompañados de una versión traducida de la galerada del artículo. Sin embargo, Google Scholar también ha declarado que busca el idioma del artículo en la URL y no en las etiquetas de metadatos, y no indexará artículos multilingües en OJS porque el idioma del artículo no se indica en la URL (debido a otros problemas técnicos que esto causaría).
 
-Si observa que Google Scholar no indexa su revista, consulte la sección [Solución de problemas (disponible en inglés)](https://docs.pkp.sfu.ca/google-scholar/en/#troubleshooting-for-journal-managers-and-editors) de la guía de Google Scholar para obtener más información.
+Si observa que Google Scholar no indexa su revista, consulte la sección [Solución de problemas (disponible en inglés)](/google-scholar/en/#troubleshooting-for-journal-managers-and-editors) de la guía de Google Scholar para obtener más información.
 
 ## PubMed
 
@@ -41,7 +41,7 @@ Cuando los metadatos se exportan para su depósito en CrossRef, el DOI registrad
 
 Si la revista hace el envío de archivos de galeradas en varios idiomas, puede realizar un depósito independiente para cada uno de ellos. Para obtener más información, consulte la  [Documentación de Crossref (disponible en inglés)](https://www.crossref.org/documentation/content-registration/structural-metadata/components/).
 
-Para conocer otros requisitos de indexación, consulte la  [Guía de aplicación de indexación](https://docs.pkp.sfu.ca/indexing-guide/en/).
+Para conocer otros requisitos de indexación, consulte la  [Guía de aplicación de indexación](/indexing-guide/en/).
 
 ## Búsqueda en el sitio
 

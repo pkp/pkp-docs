@@ -68,7 +68,7 @@ Ainda há barreiras restantes que não puderam ser completamente eliminadas. Est
 
 reCAPTCHA é um sistema de segurança e serviço de terceiros desenvolvido pela Google e integrado como uma funcionalidade opcional do OJS que pode ser desabilitada. Existem alternativas, como, por exemplo, o [Plugin Honeypot do OJS](https://github.com/ulsdevteam/pkp-formHoneypot).
 
-- Conteúdo: Conteúdo: Conteúdo do website e publicações criadas fora dos padrões de acessibilidade podem representar barreiras de accessibilidade. Tais barreiras podem incluir, entre outras coisas: imagens enviadas sem texto alternativo, cabeçalhos mal estruturados, links inacessíveis, falta de legendas para figuras  e estrutura incorreta ou incompleta de dados tabulados (table). Embora estejam fora do escopo de Acessibilidade do Tema Padrão, o PKP oferece orientações aos editores sobre [Criação de Conteúdo Acessível](https://docs.pkp.sfu.ca/accessible-content/).
+- Conteúdo: Conteúdo: Conteúdo do website e publicações criadas fora dos padrões de acessibilidade podem representar barreiras de accessibilidade. Tais barreiras podem incluir, entre outras coisas: imagens enviadas sem texto alternativo, cabeçalhos mal estruturados, links inacessíveis, falta de legendas para figuras  e estrutura incorreta ou incompleta de dados tabulados (table). Embora estejam fora do escopo de Acessibilidade do Tema Padrão, o PKP oferece orientações aos editores sobre [Criação de Conteúdo Acessível](/accessible-content/).
 - Barreiras restantes: Barreiras restantes: As outras barreiras restantes estão listadas no [Projeto Github de Acessibilidade do PKP](https://github.com/pkp/pkp-lib/projects/16) que continuará sendo atualizado conforme as barreiras forem resolvidas.
 
 ## Entre em Contato

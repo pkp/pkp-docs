@@ -6,7 +6,7 @@ version: 3.2
 
 <figure class="video_container">
   <video controls="true" allowfullscreen="true">
-    <source src="./assets/learning-omp3.2-dashboard.mp4" type="video/mp4">
+    <source src="/assets/learning-omp3.2-dashboard.mp4" type="video/mp4">
   </video>
   <figcaption>Video highlighting each of the editorial interface elements.</figcaption>
 </figure>

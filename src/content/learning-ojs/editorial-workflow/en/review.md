@@ -322,5 +322,4 @@ Previous reviews from earlier rounds will be provided to Reviewers for their ref
 
 
 > Read [Cancel a Review Round](/#cancel) to learn how to cancel a round after it has been started.
-{:.notice} 
-
+{:.notice}

@@ -45,4 +45,3 @@ Jos unohdat salasanan, voit pyytää uuden valitsemalla lehden kotisivun oikeast
 Jos haluat muuttaa salasanaasi, kirjaudu sisään järjestelmään, siirry käyttäjäprofiiliin ja sieltä Salasana-välilehdelle. Anna lomakkeeseen nykyinen salasana ja tämän jälkeen uusi salasana kahdesti ja paina **Tallenna**.
 
 ![](./assets/learning-ojs3.1-ed-change-pw1.png)
-

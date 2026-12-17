@@ -46,9 +46,9 @@ OJS 3.3 dispose d'un menu de navigation simplifié pour le tableau de bord et de
 
 Nombre de ces changements sont également applicables à Open Monograph Press (OMP) et à Open Preprint Systems (OPS).
 
-Si vous effectuez une mise à niveau à partir d'OJS 2 et que vous souhaitez avoir un aperçu des modifications apportées à OJS 3.X, consultez [Quoi de neuf dans OJS 3 dans une version précédente de ce guide](https://docs.pkp.sfu.ca/learning-ojs/3.1/en/introduction#whats-new-in-ojs-3) et le guide de PKP sur [la mise à niveau d'OJS 2 à OJS 3](https://docs.pkp.sfu.ca/upgrading-ojs-2-to-3/). Veuillez noter que vous devrez d'abord passer d'OJS 2 à OJS 3.2, puis à OJS 3.3.
+Si vous effectuez une mise à niveau à partir d'OJS 2 et que vous souhaitez avoir un aperçu des modifications apportées à OJS 3.X, consultez [Quoi de neuf dans OJS 3 dans une version précédente de ce guide](/learning-ojs/3.1/en/introduction#whats-new-in-ojs-3) et le guide de PKP sur [la mise à niveau d'OJS 2 à OJS 3](/upgrading-ojs-2-to-3/). Veuillez noter que vous devrez d'abord passer d'OJS 2 à OJS 3.2, puis à OJS 3.3.
 
-Pour un résumé des changements dans OJS 3.3 qui sont pertinents pour les développeurs et le développement, veuillez consulter le [Release Notebook for OJS OJS/OMP/OPS v3.3](https://docs.pkp.sfu.ca/dev/release-notebooks/en/3.3-release-notebook).
+Pour un résumé des changements dans OJS 3.3 qui sont pertinents pour les développeurs et le développement, veuillez consulter le [Release Notebook for OJS OJS/OMP/OPS v3.3](/dev/release-notebooks/en/3.3-release-notebook).
 
 ### Interface du tableau de bord et menus de navigation
 
@@ -78,7 +78,7 @@ Lors de la soumission, les auteurs peuvent télécharger plusieurs fichiers à l
 
 <figure class="video_container">
   <video controls="true" allowfullscreen="true">
-    <source src="./assets/learning-ojs3.3-upload-submission-files.mp4" type="video/mp4">
+    <source src="/assets/learning-ojs3.3-upload-submission-files.mp4" type="video/mp4">
   </video>
   <figcaption>Une courte vidéo qui démontre comment les fichiers peuvent être téléchargés dans OJS 3.3.</figcaption>
 </figure>
@@ -152,7 +152,7 @@ Nous apprécions également les tests de logiciels et les contributions aux rapp
 
 PKP offre les ressources de support gratuites suivantes pour OJS :
 
-* [PKP Docs Hub](https://docs.pkp.sfu.ca/) : guides d'utilisation, documentation pour les développeurs et conseils de publication pour tous nos logiciels. Cela inclut également des liens vers des vidéos développées par la communauté.
+* [PKP Docs Hub](/) : guides d'utilisation, documentation pour les développeurs et conseils de publication pour tous nos logiciels. Cela inclut également des liens vers des vidéos développées par la communauté.
 * [PKP Community Forum](https://forum.pkp.sfu.ca/): Un forum de discussion en ligne où vous pouvez poser des questions, répondre à des questions et partager des idées.
 * [PKP School](https://pkpschool.sfu.ca/): Une collection de cours en ligne, ouverts et autodidactes, conçus par des experts de PKP en anglais et en espagnol. Comprend des tutoriels vidéo sur la configuration de votre revue, le flux de travail éditorial dans OJS 3 et comment devenir un éditeur.
 

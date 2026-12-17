@@ -60,7 +60,7 @@ You may often see DOIs communicated as URLs: “https://dx.doi.org/10.4212/cjhp.
 
 ### Setting up DOIs in OJS
 
-Journals publishing with OJS will find it very easy to work with DOIs. However, some initial setup steps are required. First, you will need to register with [Crossref](https://www.crossref.org/membership/), which does require an annual fee. Further integration regarding OJS’ integration with Crossref can be found in the [Crossref manual](https://docs.pkp.sfu.ca/crossref-ojs-manual/). You will then need to enable the DOI plugin within the OJS Journal Settings. [Using DOIs and the DOI plugin](https://docs.pkp.sfu.ca/doi-plugin/) provides you with the detailed steps you need to follow to configure DOIs for OJS.
+Journals publishing with OJS will find it very easy to work with DOIs. However, some initial setup steps are required. First, you will need to register with [Crossref](https://www.crossref.org/membership/), which does require an annual fee. Further integration regarding OJS’ integration with Crossref can be found in the [Crossref manual](/crossref-ojs-manual/). You will then need to enable the DOI plugin within the OJS Journal Settings. [Using DOIs and the DOI plugin](/doi-plugin/) provides you with the detailed steps you need to follow to configure DOIs for OJS.
 
 ### Registering your DOIs in OJS
 
@@ -138,7 +138,7 @@ Another important way to enhance your SEO is by having a modern site that provid
 
 > “Usability and user experience are second order influences on search engine ranking success. They provide an indirect but measurable benefit to a site's external popularity, which the engines can then interpret as a signal of higher quality. This is called the "no one likes to link to a crummy site" phenomenon.” [(Fishkin & Moz, 2015, p. 27)](https://moz.com/beginners-guide-to-seo).
 
-For OJS users, designing an appropriate site can be achieved through the new OJS theming capabilities.  In particular, OJS 3 offers significant improvements when it comes to user experience and usability, having undergone significant user testing in its development. For guidance on how to customize the look and feel of the OJS software, please consult the [PKP Theming Guide](https://docs.pkp.sfu.ca/pkp-theming-guide/en/).
+For OJS users, designing an appropriate site can be achieved through the new OJS theming capabilities.  In particular, OJS 3 offers significant improvements when it comes to user experience and usability, having undergone significant user testing in its development. For guidance on how to customize the look and feel of the OJS software, please consult the [PKP Theming Guide](/pkp-theming-guide/en/).
 
 ### Getting Found and Getting Social
 
@@ -187,7 +187,7 @@ Indexes and databases are online, searchable collections of information. Sometim
 
 Indexes can broadly be categorized as commercial and open. Both have their advantages and disadvantages and are explored in further detail in the sections that follow. It is important to note that commercial products are not Open Access products. They are designed to provide access to a limited audience, and as such limit your publication's exposure. It is important to broaden one’s indexing strategy beyond commercial indexes and take advantage of multiple different indexes -- both commercial and noncommercial -- to seek the maximum exposure of your journal or publication to a wide variety of audiences.
 
-Those seeking maximum exposure for journals are advised to pursue inclusion in as many indexes as is appropriate and possible. A strategic approach is to target indexes for your journal that address the needs of the scholarly community engaging with your publication. These vary from one discipline to the next. For more information about choosing indexes, see PKP's [Indexing Application Guide](https://docs.pkp.sfu.ca/indexing-guide/en/).
+Those seeking maximum exposure for journals are advised to pursue inclusion in as many indexes as is appropriate and possible. A strategic approach is to target indexes for your journal that address the needs of the scholarly community engaging with your publication. These vary from one discipline to the next. For more information about choosing indexes, see PKP's [Indexing Application Guide](/indexing-guide/en/).
 
 ### Open indexes
 
@@ -201,7 +201,7 @@ Some popular open indexes include the [Directory of Open Access Journals (DOAJ)]
 
 * [Directory of Open Access Journals (DOAJ) Application Guide](/doaj/en/) 
 * [Google Scholar Indexing Guide](/google-scholar/)
-* [PubMed Central and MedLine indexing guide](https://docs.pkp.sfu.ca/indexing-guide/en/pubmed-central-medline)
+* [PubMed Central and MedLine indexing guide](/indexing-guide/en/pubmed-central-medline)
 
 ### Commercial indexes and aggregators
 
@@ -211,7 +211,7 @@ Some indexes may be focused on a single discipline, such as [PsycInfo](https://w
 
 One important consideration is the ownership of intellectual property. Often, part of the agreements that some commercial organizations will ask journals to sign will include a clause requiring that the journals have the rights to be able to grant the right for the index to include the journal’s content as part of the database. In order to do this, the journal must have had an appropriate policy that has assigned the journal the appropriate rights to redistribute this content. Journal managers may wish to consult [this document that provides guidance for working with commercial aggregators](http://goo.gl/98YgL).
 
-See PKP’s [Index Application Guide](https://docs.pkp.sfu.ca/indexing-guide/en/) for guidance on applying for Web of Science and Scopus.
+See PKP’s [Index Application Guide](/indexing-guide/en/) for guidance on applying for Web of Science and Scopus.
 
 ### Knowledge Bases and ERM
 
@@ -261,7 +261,7 @@ It might be tempting to rely on an article abstract in place of a media release,
 
 ![Press release](assets/chapter1/press-release.jpg)
 
-Image source: Air Force Departmental Publishing Office (AFDPO) [Public domain], via [Wikimedia Commons](https://en.wikipedia.org/wiki/Inverted_pyramid_(journalism)-Check).
+Image source: Air Force Departmental Publishing Office (AFDPO) [Public domain], via [Wikimedia Commons](https://en.wikipedia.org/wiki/Inverted_pyramid_(journalism)).
 
 It is increasingly common that funders require projects to include a knowledge translation or mobilization component. Getting a story into the local community paper may or may not fulfill this requirement, but an article or mention in an industry magazine such as _Nature_, _Aviation Week_, or _CPA Magazine_ might. News reporters rarely spend time researching stories on their own. They rely on trusted sources. Unless they are assigned to a beat, which is rare now, most reporters will need explicit guidance to understand your subject area. Reporters rely on media releases to understand and shape a story. Media releases point out the relevance of an article to the media outlet’s audience, position an author as an expert and invite reporters to connect with the expert. Keep in mind that reporters may not be able to read the original journal article and may not have the necessary disciplinary background to interpret it appropriately.
 

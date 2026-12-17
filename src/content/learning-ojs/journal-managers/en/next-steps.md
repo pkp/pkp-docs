@@ -30,15 +30,15 @@ Read them for yourself or distribute them to your journal’s community.
 
 OJS supports the use of plugins created by PKP and its community to further extend its functionality. Learning about plugins can help you connect with external services
 
-You can read about the features available through plugins and how to enable them in our [Plugin Guide and Inventory](https://docs.pkp.sfu.ca/plugin-inventory/en/). Work with your Site Administrator to install plugins that will help you publish.
+You can read about the features available through plugins and how to enable them in our [Plugin Guide and Inventory](/plugin-inventory/en/). Work with your Site Administrator to install plugins that will help you publish.
 
 
 ## Other Useful Guides {#guides}
 
 Below are some other guides that may be useful for polishing your journal’s presence or learning more about the software.
 
-* [Designing Your Journal](https://docs.pkp.sfu.ca/designing-your-journal/en/) - Tips for making your Open Journal Systems (OJS) journal attractive, accessible, and unique.
-* [Using QuickSubmit for Back Issues](https://docs.pkp.sfu.ca/quicksubmit/en/) - Learn how to quickly add previously published content. Useful if you are moving to OJS from another platform or analog publishing.
-* [Using PKP Software in Multiple Languages](https://docs.pkp.sfu.ca/multiling-guide/en/) - Tips for using multilingualism options wisely in OJS for journals publishing in multiple languages.
+* [Designing Your Journal](/designing-your-journal/en/) - Tips for making your Open Journal Systems (OJS) journal attractive, accessible, and unique.
+* [Using QuickSubmit for Back Issues](/quicksubmit/en/) - Learn how to quickly add previously published content. Useful if you are moving to OJS from another platform or analog publishing.
+* [Using PKP Software in Multiple Languages](/multiling-guide/en/) - Tips for using multilingualism options wisely in OJS for journals publishing in multiple languages.
 
-Whatever you want to accomplish with OJS, [PKP’S Docs Hub](https://docs.pkp.sfu.ca/) has a wealth of guides on other topics for you to explore.
+Whatever you want to accomplish with OJS, [PKP’S Docs Hub](/) has a wealth of guides on other topics for you to explore.

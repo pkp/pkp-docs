@@ -5,7 +5,7 @@ showPageTOC: true
 
 # Copyright and licensing
 
-The [Getting Found, Staying Found, Increasing Impact](https://docs.pkp.sfu.ca/getting-found-staying-found/en/getting-found-increasing-impact#copyright-and-licensing) guide contains a comprehensive introduction into copyright for publishing. The below chapter is adapted from the [University of Toronto Libraries’ Journal Production Services Publishing Guide](https://jps.library.utoronto.ca/index.php/pubguide). It should help editors decide on the copyright/licensing policy to adapt for the journal and guide them where to enter appropriate information in OJS.
+The [Getting Found, Staying Found, Increasing Impact](/getting-found-staying-found/en/getting-found-increasing-impact#copyright-and-licensing) guide contains a comprehensive introduction into copyright for publishing. The below chapter is adapted from the [University of Toronto Libraries’ Journal Production Services Publishing Guide](https://jps.library.utoronto.ca/index.php/pubguide). It should help editors decide on the copyright/licensing policy to adapt for the journal and guide them where to enter appropriate information in OJS.
 
 There are two primary copyright holding models journals should consider:
 
@@ -73,7 +73,7 @@ Here is an overview of the various CC licenses:
 Source: Adapted  from [“How to attribute Creative Commons Photos”](https://resources.creativecommons.org/how-to-attribute-creative-commons-photos/) by Foter. Licensed under a [CC-BY-SA 3.0 license](https://creativecommons.org/licenses/by-sa/3.0/).
 
 If you receive funding, be sure to check whether the funding policy requires distribution under a particular CC license.
-For more information on CC licenses, see [Getting Found Staying Found Guide - Creative Commons Licenses](https://docs.pkp.sfu.ca/getting-found-staying-found/en/getting-found-increasing-impact#creative-commons-licenses) and [Creative Commons FAQs](https://creativecommons.org/faq/).
+For more information on CC licenses, see [Getting Found Staying Found Guide - Creative Commons Licenses](/getting-found-staying-found/en/getting-found-increasing-impact#creative-commons-licenses) and [Creative Commons FAQs](https://creativecommons.org/faq/).
 
 ## Where to add copyright and licensing information in OJS?
 
@@ -82,7 +82,7 @@ There are 3 places in OJS where you can add the above information, depending on 
 **1: Designate the copyright holder and add license terms that will appear on the article page.**
 
 Enter this information under **Settings > Distribution > License**.
-For additional details about this section see  [Learning OJS 3: Distributions Settings - License](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution#license).
+For additional details about this section see  [Learning OJS 3: Distributions Settings - License](/learning-ojs/3.4/en/settings-distribution#license).
 
 ![The OJS 3.2 Distribution Settings.](./assets/journal-policies-distribution-settings.png)
 

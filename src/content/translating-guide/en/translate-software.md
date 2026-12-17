@@ -92,4 +92,3 @@ Paste some or all of the erroneous text into the search and press "Search" to lo
 ### Use Your New Translation
 
 To learn how to use the new language you have translated the software into on your installation, see [the Install a Language instructions in this guide](./managing-languages.md#install).
-

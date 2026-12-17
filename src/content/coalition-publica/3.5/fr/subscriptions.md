@@ -38,7 +38,7 @@ Déconnectez-vous de votre instance OJS et connectez-vous de nouveau en utilisan
 
 Allez à votre Profil utilisateur (typiquement disponible dans le coin en haut à droite). Ouvrez l’onglet Clé API :
 
-![Menu profil avec l'onglet Clé API sélectionné qui a des options pour activer l'accès API ou générer une nouvelle clé API.](./assets/ProfilCléAPI.png)
+![Menu profil avec l'onglet Clé API sélectionné qui a des options pour activer l'accès API ou générer une nouvelle clé API.](./assets/ProfilCleAPI.png)
 
 Il pourrait y avoir déjà du contenu dans la boîte Clé API​ . Si c’est le cas, ignorez-le. Suivez les étapes suivantes: 
 
@@ -49,5 +49,3 @@ Il pourrait y avoir déjà du contenu dans la boîte Clé API​ . Si c’est le
 5. Appuyez sur le bouton « Enregistrer »
 
 Ceci fait, la boîte « Clé API » devrait maintenant avoir une longue chaîne de lettres et chiffres.  Cette clé permettra à Érudit d'effectuer des actions en tant que cet utilisateur nouvellement créé et de télécharger du contenu sous embargo ou non publié. Copiez celle-ci et fournissez-la par courriel à votre contact Coalition Publica. **Veillez à décocher la case « Générer une nouvelle clé API » pour éviter que la clé que vous partagez avec Coalition Publica ne soit écrasée par inadvertance.**
-
-

@@ -12,7 +12,7 @@ The Custom Locale plugin lets you change or replace text on your site without ed
 
 If you want to share your translations with everyone who uses the software (not just your site), [add your translation in Weblate](./translate-software). However, there are some situations in which customizing a translation on your local installation is preferred, and this plugin is the best option for these cases.
 
-Please see [How Languages and Locales Work](https://docs.pkp.sfu.ca/translating-guide/en/managing-languages) in this guide for an explanation of how languages and locale files work in PKP software. 
+Please see [How Languages and Locales Work](/translating-guide/en/managing-languages) in this guide for an explanation of how languages and locale files work in PKP software. 
 
 ## Install and Enable the Custom Locale Plugin
 

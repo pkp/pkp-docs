@@ -99,9 +99,3 @@ Al hacer clic en Borrar caché de plantillas, se borran todas las versiones en c
 
 ## Borrar registros de ejecución de tareas programadas
 Si se han habilitado las tareas programadas para la revista, al hacer clic en Borrar registros de ejecución de tareas programadas se eliminarán los archivos de registro de ejecución de tareas del servidor. Los archivos de registro de ejecución incluyen fechas que corresponden a tareas programadas previamente completadas (por ejemplo, el envío automático de recordatorios de revisión por correo electrónico).
-
-
-
-
-
-

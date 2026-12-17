@@ -30,7 +30,7 @@ Once the setting is enabled, a notification is displayed indicating that submiss
 
 This section determines what types of metadata will be allowed for each submission, as well as how it is collected during the submission process. Optional metadata fields include keywords, references, supporting agencies, and data availability statements. If you choose to enable these fields, you'll be presented with further options to request, require, or not ask authors to provide a draft of metadata (editors can review & can revise author-contributed metadata).
 
-Some indexing agencies have specific requirements for metadata. See [Better Practices in Journal Metadata](https://docs.pkp.sfu.ca/metadata-practices/) for guidelines.
+Some indexing agencies have specific requirements for metadata. See [Better Practices in Journal Metadata](/metadata-practices/) for guidelines.
 
 ### Components
 
@@ -101,7 +101,7 @@ Hit the **Save** button to record your changes.
 
 ![OJS 3.3 notification of author submission screen.](./assets/learning-ojs3.1-jm-settings-review-reminders.png)
 
-Note that some system settings must be configured by the Site Administrator to send email. See the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/email) for more information.
+Note that some system settings must be configured by the Site Administrator to send email. See the [Administrator's Guide](/admin-guide/en/email) for more information.
 
 ### Review Guidance
 
@@ -203,7 +203,7 @@ The section allows you to configure the emails that are sent out from the system
 
 ### Email Templates
 
-OJS facilitates work flow communication through the use of prepared email messages. Please note, some configuration is required to send email. See the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/email) for more information.
+OJS facilitates work flow communication through the use of prepared email messages. Please note, some configuration is required to send email. See the [Administrator's Guide](/admin-guide/en/email) for more information.
 
 You can view and modify the prepared email templates here. The title and summary of each email template is displayed in the list.
 

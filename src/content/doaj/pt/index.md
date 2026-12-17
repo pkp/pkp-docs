@@ -17,9 +17,9 @@ Editores que desejem ter seu periódico incluído no Directory of Open Access Jo
 Você está pronto? Seu periódico deve:
 
 1. Ser online e de acesso totalmente aberto.
-2. Ter título reconhecido e [ISSN](https://docs.pkp.sfu.ca/getting-found-staying-found/en/getting-found-visibility#issns)
+2. Ter título reconhecido e [ISSN](/getting-found-staying-found/en/getting-found-visibility#issns)
 3. Ter publicado ao menos 5 artigos de pesquisa no último ano.
-4. Ter uma licença Creative Commons ou equivalente aplicada a todos os artigos. Para maiores informações, consulte [Direitos autorais e licenciamento](https://docs.pkp.sfu.ca/getting-found-staying-found/en/getting-found-increasing-impact#copyright-and-licensing).
+4. Ter uma licença Creative Commons ou equivalente aplicada a todos os artigos. Para maiores informações, consulte [Direitos autorais e licenciamento](/getting-found-staying-found/en/getting-found-increasing-impact#copyright-and-licensing).
 
 ## A inscrição no DOAJ
 
@@ -37,7 +37,7 @@ Para maiores informações sobre o significado das perguntas, consulte [o Guia L
 
 **1) Título do Periódico** [ **D** ]
 
-- Adicione o título em Configurações do periódico > Equipe Editorial. Consulte o [Capítulo 5: Configurações do periódico](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead) .
+- Adicione o título em Configurações do periódico > Equipe Editorial. Consulte o [Capítulo 5: Configurações do periódico](/learning-ojs/en/journal-setup#masthead) .
 
 **2) URL** [ **D** ]
 
@@ -50,28 +50,28 @@ Para maiores informações sobre o significado das perguntas, consulte [o Guia L
 **4) ISSN do Periódico (impresso)** (adicionar apenas se tiver) [ **D** ]
 
 - Esta informação precisa ser adicionada em dois locais:
-  - Configurações do periódico >  Equipe Editorial > ISSN. Consulte o [Capítulo 5: Configurações do periódico](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead) .
-  - Adicione ao rodapé do seu periódico para que apareça em seu site. Consulte o [Capítulo 5: Configurações do periódico](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#appearance).
+  - Configurações do periódico >  Equipe Editorial > ISSN. Consulte o [Capítulo 5: Configurações do periódico](/learning-ojs/en/journal-setup#masthead) .
+  - Adicione ao rodapé do seu periódico para que apareça em seu site. Consulte o [Capítulo 5: Configurações do periódico](/learning-ojs/en/settings-website#appearance).
 
 - O ISSN aparecerá no rodapé de todas as páginas do seu site.
 
 **5) ISSN do periódico (eletrônico)** [ **D** ]
 
 - Esta informação precisa ser adicionada em dois locais:
-  - Configurações do periódico >  Equipe Editorial > ISSN. Consulte o [Capítulo 5: Configurações do periódico](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead) .
-  - Adicione ao rodapé do seu periódico para que ele apareça em seu site. Consulte o [Capítulo 5: Configurações do periódico](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#appearance) .
+  - Configurações do periódico >  Equipe Editorial > ISSN. Consulte o [Capítulo 5: Configurações do periódico](/learning-ojs/en/journal-setup#masthead) .
+  - Adicione ao rodapé do seu periódico para que ele apareça em seu site. Consulte o [Capítulo 5: Configurações do periódico](/learning-ojs/en/settings-website#appearance) .
 
 - O ISSN aparecerá no rodapé de todas as páginas do seu site.
 
 **6) Editora** [ **D** ]
 
 - Insira esta informação em dois locais:
-  - Configurações do periódico >  Equipe Editorial > Editor (será fornecido aos serviços de metadados de terceiros, mas não aparecerá publicamente em seu site). Consulte o [Capítulo 5: Configurações do diário](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#appearance) .
-  - Configurações do periódico > Contato> Endereço para correspondência (o nome do editor aparecerá na página Contato do seu site, uma exigência do DOAJ). Consulte o [Capítulo 5: Configurações do periódico](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#appearance).
+  - Configurações do periódico >  Equipe Editorial > Editor (será fornecido aos serviços de metadados de terceiros, mas não aparecerá publicamente em seu site). Consulte o [Capítulo 5: Configurações do diário](/learning-ojs/en/settings-website#appearance) .
+  - Configurações do periódico > Contato> Endereço para correspondência (o nome do editor aparecerá na página Contato do seu site, uma exigência do DOAJ). Consulte o [Capítulo 5: Configurações do periódico](/learning-ojs/en/settings-website#appearance).
 
 **7) Sociedade ou Instituição**
 
-- As informações sobre uma sociedade ou instituição que financia o periódico podem ser inseridas em Configurações do periódico>  Equipe Editorial > Sobre o periódico. Consulte o [Capítulo 5: Configurações do periódico](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead) .
+- As informações sobre uma sociedade ou instituição que financia o periódico podem ser inseridas em Configurações do periódico>  Equipe Editorial > Sobre o periódico. Consulte o [Capítulo 5: Configurações do periódico](/learning-ojs/en/journal-setup#masthead) .
 - Uma seção especial sobre uma organização patrocinadora pode ser criada na página Sobre o periódico. Este campo pode ser deixado em branco.
 
 **8) Plataforma, Hospedagem ou Agregador**
@@ -80,27 +80,27 @@ Para maiores informações sobre o significado das perguntas, consulte [o Guia L
 
 **9) Nome do contato deste periódico** (alguém que o DOAJ possa entrar em contato sobre este periódico.) [ **D** ]
 
-- Insira essas informações em Configurações do periódico> Contato> Contato principal. Consulte o [Capítulo 5: Configurações do periódico](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#contact) .
+- Insira essas informações em Configurações do periódico> Contato> Contato principal. Consulte o [Capítulo 5: Configurações do periódico](/learning-ojs/en/journal-setup#contact) .
 - O nome do contato aparecerá na página Contato do seu site.
 
 **10) Endereço de e-mail do contato** [ **D** ]
 
-- Insira essas informações em Configurações do periódico > Contato> Contato principal. Consulte o [Capítulo 5: Configurações do periódico](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#contact) .
+- Insira essas informações em Configurações do periódico > Contato> Contato principal. Consulte o [Capítulo 5: Configurações do periódico](/learning-ojs/en/journal-setup#contact) .
 - O e-mail de contato aparecerá na página Contato do seu site.
 
 **11) Confirme o endereço de e-mail do contato** [ **D** ]
 
 **12) Em qual país está localizado o editor do periódico?** [ **D** ]
 
-- Insira essas informações em Configurações do periódico > Contato> Endereço para correspondência. Por favor, informe o endereço de correspondência completo. Consulte o [Capítulo 5: Configurações do periódico](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#contact) .
+- Insira essas informações em Configurações do periódico > Contato> Endereço para correspondência. Por favor, informe o endereço de correspondência completo. Consulte o [Capítulo 5: Configurações do periódico](/learning-ojs/en/journal-setup#contact) .
 - O país aparecerá na página Contato do seu site.
 
 **13) O periódico cobra Taxas de Processamento de Artigos (TPA)?**
 
 - Selecione "Sim" ou "Não".
 - Insira esta informação em dois locais:
-  - Configurações > Site > Informações > Para autores. Consulte o [Capítulo 6: Configurações do periódico](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#information) .
-  - Configurações> Fluxo de trabalho> Envio> Lista de verificação de preparação de envio. Consulte o [Capítulo 7: Configurações do fluxo de trabalho](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#submission) .
+  - Configurações > Site > Informações > Para autores. Consulte o [Capítulo 6: Configurações do periódico](/learning-ojs/en/settings-website#information) .
+  - Configurações> Fluxo de trabalho> Envio> Lista de verificação de preparação de envio. Consulte o [Capítulo 7: Configurações do fluxo de trabalho](/learning-ojs/en/settings-workflow#submission) .
 
 **14) Insira a URL onde esta informação pode ser encontradal** [ **D** ]
 
@@ -112,8 +112,8 @@ Para maiores informações sobre o significado das perguntas, consulte [o Guia L
 
 - Selecione "Sim" ou "Não".
 - Insira essas informações em dois locais:
-  - Configurações> Site> Informações> Para autores. Consulte o [Capítulo 6: Configuração do site](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#information) .
-  - Configurações> Fluxo de trabalho> Envio> Lista de verificação de preparação de submissão. Consulte o [Capítulo 7: Configurações do fluxo de trabalho](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#submission) .
+  - Configurações> Site> Informações> Para autores. Consulte o [Capítulo 6: Configuração do site](/learning-ojs/en/settings-website#information) .
+  - Configurações> Fluxo de trabalho> Envio> Lista de verificação de preparação de submissão. Consulte o [Capítulo 7: Configurações do fluxo de trabalho](/learning-ojs/en/settings-workflow#submission) .
 
 **18) Insira a URL onde essas informações podem ser encontradas** [ **D** ]
 
@@ -132,8 +132,8 @@ Para maiores informações sobre o significado das perguntas, consulte [o Guia L
 **23) O periódico tem uma política de isenção (para autores de países em desenvolvimento, etc.)?**
 
 - Selecione "Sim" ou "Não". Responda "Não" se você também respondeu Não aos itens 13 e 17.
-- Configurações> Site> Informações> Para autores. Consulte o [Capítulo 6: Configuração do site](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#information) .
-- Configurações> Fluxo de trabalho> Envio> Lista de verificação de preparação de submissão. Consulte o [Capítulo 7: Configurações do fluxo de trabalho](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#submission) .
+- Configurações> Site> Informações> Para autores. Consulte o [Capítulo 6: Configuração do site](/learning-ojs/en/settings-website#information) .
+- Configurações> Fluxo de trabalho> Envio> Lista de verificação de preparação de submissão. Consulte o [Capítulo 7: Configurações do fluxo de trabalho](/learning-ojs/en/settings-workflow#submission) .
 
 **24) Em caso afirmativo, insira a URL onde esta informação pode ser encontrada.**
 
@@ -153,7 +153,7 @@ Para maiores informações sobre o significado das perguntas, consulte [o Guia L
   - Outros
 
 - Arquivos online institucionais e dos próprios editores não são válidos.
-- Se você é membro do LOCKSS ou CLOCKSS, habilite-o aqui em Configurações> Site> Arquivamento. Consulte o [Capítulo 6: Configurações do site](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#archiving).
+- Se você é membro do LOCKSS ou CLOCKSS, habilite-o aqui em Configurações> Site> Arquivamento. Consulte o [Capítulo 6: Configurações do site](/learning-ojs/en/settings-website#archiving).
 
 **26) Digite a URL onde esta informação pode ser encontrada.**
 
@@ -173,20 +173,20 @@ Para maiores informações sobre o significado das perguntas, consulte [o Guia L
   - ARK
   - Outros
 
-- OJS pode gerar DOIs como parte dos metadados e permitir o depósito desses DOIs diretamente no CrossRef (você **tem** ser membro do CrossRef para registrar os DOIs). Clique em Ferramentas> Importar / Exportar> Plug-in de Exportação CrossRef XML. Para maiores detalhes, leia [o manual Crossref OJS](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/).
+- OJS pode gerar DOIs como parte dos metadados e permitir o depósito desses DOIs diretamente no CrossRef (você **tem** ser membro do CrossRef para registrar os DOIs). Clique em Ferramentas> Importar / Exportar> Plug-in de Exportação CrossRef XML. Para maiores detalhes, leia [o manual Crossref OJS](/crossref-ojs-manual/en/).
 
 **29) O periódico fornece ou pretende fornecer metadados em nível de artigo para o DOAJ?** [ **S** ]
 
 - Selecione "Sim" ou "Não".
 - Em caso afirmativo, os metadados devem ser fornecidos em no máximo 3 meses após o aceite no DOAJ.
-- Você pode usar o Plug-in de Importação / Exportação OJS DOAJ em Ferramentas > Importar / Exportar> Plug-in de Exportação DOAJ. Consulte [a seção Importação e Exportação de dados no Guia do Administrador](https://docs.pkp.sfu.ca/admin-guide/en/data-import-and-export) .
+- Você pode usar o Plug-in de Importação / Exportação OJS DOAJ em Ferramentas > Importar / Exportar> Plug-in de Exportação DOAJ. Consulte [a seção Importação e Exportação de dados no Guia do Administrador](/admin-guide/en/data-import-and-export) .
 
 **30) O periódico fornece estatísticas de download de artigos?**
 
 - Selecione "Sim" ou "Não".
 - Para permitir que as estatísticas a nível do artigo sejam visualizadas pelos leitores no OJS, clique em Configurações > Site > Plug-ins > Estatísticas de uso > Configurações.
 - As estatísticas do artigo aparecerão em cada página do artigo.
-- Consulte o [Capítulo 6: Configurações do site](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#plugins) .
+- Consulte o [Capítulo 6: Configurações do site](/learning-ojs/en/settings-website#plugins) .
 
 **31) Caso a sua resposta para a pergunta 30 seja “Sim”, informe a URL em que esta informação pode ser encontrada.**
 
@@ -219,13 +219,13 @@ Para maiores informações sobre o significado das perguntas, consulte [o Guia L
 
 **36) Qual é a URL da página da Equipe Editorial?** [ **D** ]
 
-- Insira esta informação em Configurações do periódico >  Equipe Editorial > Equipe Editorial. Consulte o [Capítulo 5: Configurações do periódico](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead) .
+- Insira esta informação em Configurações do periódico >  Equipe Editorial > Equipe Editorial. Consulte o [Capítulo 5: Configurações do periódico](/learning-ojs/en/journal-setup#masthead) .
 - Isto aparecerá publicamente em Sobre > Equipe Editorial.
 
 **37) Por favor, selecione o processo de avaliação do artigo.** [ **D** ]
 
 - **Se 'Nenhum' for selecionado, o periódico será rejeitado**. O tipo de avaliação deve ser claramente categorizado e descrito. "Avaliação Editorial" só é válida para periódicos da área de Humanidades. Periódicos que não sejam da área de Humanas não podem usar esta opção com o DOAJ.
-- Insira esta informação em Configurações do periódico >  Equipe Editorial > Sobre o periódico. Consulte o [Capítulo 5: Configurações do periódico](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+- Insira esta informação em Configurações do periódico >  Equipe Editorial > Sobre o periódico. Consulte o [Capítulo 5: Configurações do periódico](/learning-ojs/en/journal-setup#masthead).
 - Você pode querer criar uma seção especial na página Sobre o Periódico para descrever o processo de avaliação.
 
 **38) Digite a URL onde esta informação pode ser encontrada.** [ **D** ]
@@ -234,12 +234,12 @@ Para maiores informações sobre o significado das perguntas, consulte [o Guia L
 
 **39) Qual é a URL para os objetivos e escopo do periódico.** [ **D** ]
 
-- Insira esta informação em Configurações do periódico > Fluxo de trabalho> Submissões > Diretrizes para Autores. Consulte o [Capítulo 5: Configurações do periódico](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+- Insira esta informação em Configurações do periódico > Fluxo de trabalho> Submissões > Diretrizes para Autores. Consulte o [Capítulo 5: Configurações do periódico](/learning-ojs/en/journal-setup#masthead).
 - Você pode querer criar uma seção na caixa de texto para os Objetivos e Escopo do periódico. Ele estará pública na página Sobre> Sobre o periódico.
 
 **40) Qual a URL das Diretrizes para Autores do periódico?** [ **D** ]
 
-- Insira esta informação em Configurações do periódico > Fluxo de trabalho> Submissão > Diretrizes para Autores. Consulte o [Capítulo 7: Configurações do fluxo de trabalho](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#submission) .
+- Insira esta informação em Configurações do periódico > Fluxo de trabalho> Submissão > Diretrizes para Autores. Consulte o [Capítulo 7: Configurações do fluxo de trabalho](/learning-ojs/en/settings-workflow#submission) .
 - As informações inseridas nas Diretrizes para Autores e Lista de Verificação de Preparação de Submissões estarão públicas na página Sobre > Submissões.
 
 **41) O periódico tem política de rastreamento de plágio?**
@@ -259,7 +259,7 @@ Para maiores informações sobre o significado das perguntas, consulte [o Guia L
 
 **44) Qual é a URL da declaração de acesso aberto do periódico?** [ **D** ]
 
-- Insira esta informação em Configurações do periódico >  Equipe Editorial > Sobre o periódico. Consulte o [Capítulo 5: Configurações do periódico](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead) .
+- Insira esta informação em Configurações do periódico >  Equipe Editorial > Sobre o periódico. Consulte o [Capítulo 5: Configurações do periódico](/learning-ojs/en/journal-setup#masthead) .
 - Você pode querer criar uma seção na caixa de texto para a Declaração de Acesso Aberto.
 - O exemplo de declaração de Acesso Aberto que o DOAJ fornece é: *"Este é um periódico de acesso aberto, o que significa que todo o conteúdo está disponível gratuitamente para o usuário ou sua instituição. Os usuários têm permissão para ler, baixar, copiar, distribuir, imprimir, pesquisar, ou fazer vincular artigos na íntegra, ou usá-los para qualquer outra finalidade legal, sem pedir permissão prévia do editor ou do autor. Isso está em conformidade com a definição de acesso aberto da Budapest Open Access Initiative (BOAI)."*
 - Se o seu periódico está licenciado sob uma licença Creative Commons, esta declaração de Acesso Aberto é válida para o seu periódico. Para obter instruções sobre onde adicionar sua licença CC, consulte o número 47.
@@ -271,7 +271,7 @@ Para maiores informações sobre o significado das perguntas, consulte [o Guia L
 - Selecione "Sim" ou "Não".
 - Responda Sim apenas se incluir a licença CC nos PDFs dos artigos. Inclua a URL de um artigo como exemplo no número 46.
 - Selecione a licença Creative Commons que você usará em:
-Configurações > Distribuição > Permissões. Consulte o [Capítulo 8: Configurações de distribuição](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution#permissions) .
+Configurações > Distribuição > Permissões. Consulte o [Capítulo 8: Configurações de distribuição](/learning-ojs/3.4/en/settings-distribution#permissions) .
 - Se desejar incorporar informações de licença para artigos, você deve adicioná-las a todos os arquivos em PDF que vocês carregou em submissões durante o estágio de Produção.
 
 **46) Em caso afirmativo, forneça uma URL para uma página como exemplo com informações de licença incorporadas**
@@ -290,9 +290,9 @@ Configurações > Distribuição > Permissões. Consulte o [Capítulo 8: Configu
   - Outros
 
 - Para maiores informações, consulte [a página sobre as licenças da Creative Commons](https://creativecommons.org/licenses/) .
-- Insira esta informação no OJS em Configurações de distribuição > Permissões > Licença. Consulte o [Capítulo 8: Configurações de distribuição](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution#permissions) .
-- A licença que você selecionar aqui não será exibida automaticamente em seu site. Você pode adicioná-la à [página Sobre o Periódico](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead) , ao [rodapé do seu site](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#appearance) ou em outro lugar.
-- Você também pode inserir informações de licença por artigo ao programar um artigo para publicação, as quais serão exibidas na página do artigo. Consulte o [Capítulo 14: Fluxo de trabalho editorial](https://docs.pkp.sfu.ca/learning-ojs/en/editorial-workflow#scheduling-for-publication) .
+- Insira esta informação no OJS em Configurações de distribuição > Permissões > Licença. Consulte o [Capítulo 8: Configurações de distribuição](/learning-ojs/3.4/en/settings-distribution#permissions) .
+- A licença que você selecionar aqui não será exibida automaticamente em seu site. Você pode adicioná-la à [página Sobre o Periódico](/learning-ojs/en/journal-setup#masthead) , ao [rodapé do seu site](/learning-ojs/en/settings-website#appearance) ou em outro lugar.
+- Você também pode inserir informações de licença por artigo ao programar um artigo para publicação, as quais serão exibidas na página do artigo. Consulte o [Capítulo 14: Fluxo de trabalho editorial](/learning-ojs/en/editorial-workflow#scheduling-for-publication) .
 - Se você permitir mais de um tipo de licença CC, insira a licença **mais restritiva** em seu aplicativo DOAJ (apenas uma é permitida no formulário).
 
 **48) Qual dos seguintes conteúdos é necessário?** (Caso tenha sido selecionado  'Outro' no número 47)
@@ -339,8 +339,8 @@ Configurações > Distribuição > Permissões
 **53) Insira a URL onde esta informação pode ser encontrada**
 
 - Insira a URL apenas se você respondeu "Sim" ao número 52.
-- Você pode inserir sua declaração de direitos autorais no quadro de aviso de direitos autorais. Consulte o [Capítulo 8: Configurações de distribuição](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution#permissions) e selecione o detentor dos direitos autorais (autor, periódico ou outro).
-- O aviso de direitos autorais será exibido em cada artigo publicado. Para fornecer um link para a sua declaração, você pode adicioná-la na página Sobre o Periódico, em Configurações do periódico >  Equipe Editorial > Sobre o periódico. Consulte o [Capítulo 5: Configurações do periódico](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead) .
+- Você pode inserir sua declaração de direitos autorais no quadro de aviso de direitos autorais. Consulte o [Capítulo 8: Configurações de distribuição](/learning-ojs/3.4/en/settings-distribution#permissions) e selecione o detentor dos direitos autorais (autor, periódico ou outro).
+- O aviso de direitos autorais será exibido em cada artigo publicado. Para fornecer um link para a sua declaração, você pode adicioná-la na página Sobre o Periódico, em Configurações do periódico >  Equipe Editorial > Sobre o periódico. Consulte o [Capítulo 5: Configurações do periódico](/learning-ojs/en/journal-setup#masthead) .
 
 **54) O periódico permitirá que o(s) autor(es) mantenha(m) os direitos de publicação sem restrições?** [ **S** ]
 
@@ -348,7 +348,7 @@ Configurações > Distribuição > Permissões
 
 **55) Insira a URL onde esta informação pode ser encontrada**
 
-- Para fornecer um link para a sua declaração, você pode adicioná-la na página Sobre o periódico, em Configurações do periódico > Equipe Editorial > Sobre o periódico. Consulte o [Capítulo 5: Configurações do periódico](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead) .
+- Para fornecer um link para a sua declaração, você pode adicioná-la na página Sobre o periódico, em Configurações do periódico > Equipe Editorial > Sobre o periódico. Consulte o [Capítulo 5: Configurações do periódico](/learning-ojs/en/journal-setup#masthead) .
 
 <hr />
 
@@ -369,7 +369,7 @@ O Selo DOAJ busca verificar como o periódico pode garantir a disponibilidade a 
 Se você é um membro do LOCKSS ou CLOCKSS, habilite-o aqui:
 Configurações > Site > Arquivamento
 
-Para maiores informações, consulte o [Capítulo 6: Configurações do site](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#archiving).
+Para maiores informações, consulte o [Capítulo 6: Configurações do site](/learning-ojs/en/settings-website#archiving).
 
 **2. Identificadores permanentes** (Pergunta 28)
 
@@ -379,7 +379,7 @@ OJS pode gerar DOIs como parte dos metadados e permite o depósito desses DOIs d
 
 Ferramentas > Importar / Exportar > Plugin de Exportação CrossRef XML
 
-Para maiores informações, consulte o [manual Crossref OJS](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/).
+Para maiores informações, consulte o [manual Crossref OJS](/crossref-ojs-manual/en/).
 
 **3. Fornecimento de metadados ao DOAJ** (Pergunta 29)
 
@@ -387,7 +387,7 @@ Proporcione maior visibilidade e possibilidade de descoberta do conteúdo do per
 
 Você pode usar o Plug-in de Importação / Exportação OJS DOAJ em Ferramentas > Importar / Exportar > Plug-in de Exportação DOAJ.
 
-Para maiores informações, consulte o [Guia do Administrador PKP](https://docs.pkp.sfu.ca/admin-guide/en/data-import-and-export).
+Para maiores informações, consulte o [Guia do Administrador PKP](/admin-guide/en/data-import-and-export).
 
 **4. Informações sobre licença incorporada** (Pergunta 45)
 
@@ -396,7 +396,7 @@ Para garantir que os leitores (usuários) saibam e compreendam o que eles têm p
 ***** OJS oferece as opções de licença Creative Commons que são aceitas pelo selo DOAJ: CC BY, CC BY-SA, CC BY-NC ou CC BY-NC-SA. Esta licença será incorporada nos metadados dos itens publicados e exibida no site.
 Selecione a licença Creative Commons que será utilizada em Configurações > Distribuição > Permissões
 
-Para maiores informações, consulte o [Capítulo 8: Configurações de distribuição](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution#permissions).
+Para maiores informações, consulte o [Capítulo 8: Configurações de distribuição](/learning-ojs/3.4/en/settings-distribution#permissions).
 
 **5. Permita a reutilização por meio de licenças Creative Commons escolhidas** (Pergunta 47)
 
@@ -424,4 +424,4 @@ Se o OJS 2 foi atualizado para o OJS 3 após o aceite no DOAJ, será necessário
 
 - Verifique se as informações exigidas do periódico na candidatura ainda estão presentes no site do seu periódico e nos mesmos locais. As informações sobre o periódico estão incluídas em diferentes páginas no OJS 2 e no OJS 3.
 - Envie uma solicitação de atualização para DOAJ em que as URLs da página foram alteradas (por exemplo, Sobre, Contato, etc.).
-- Se você envia metadados de artigos para o DOAJ, verifique se [o plugin de exportação para DOAJ](https://docs.pkp.sfu.ca/admin-guide/en/data-import-and-export) está ativado e a chave API foi inserida.
+- Se você envia metadados de artigos para o DOAJ, verifique se [o plugin de exportação para DOAJ](/admin-guide/en/data-import-and-export) está ativado e a chave API foi inserida.

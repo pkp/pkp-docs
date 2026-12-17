@@ -15,6 +15,6 @@ Open Journal Systems (OJS), Open Monograph Press (OMP), and Open Preprint System
 
 Starting with OJS/OMP 3.2, PKP is using Weblate to manage and do translations of OJS and OMP. Previously PKP used the Translator Plugin and direct editing of the XML locale files. [The previous version of the PKP Translating Guide](/translating-guide/3.1/en/) explains how to translate with these tools. This guide explains how to use Weblate, as well as how to customize a translation locally using the Custom Locale Plugin.
 
-[PKP's documentation](https://docs.pkp.sfu.ca/) can be translated into any language using Crowdin and this guide explains how to use it.
+[PKP's documentation](/) can be translated into any language using Crowdin and this guide explains how to use it.
 
 This guide also has a chapter on localization for developers of OJS, OMP, and OPS, to ensure your development contributions support multiple languages.

@@ -59,7 +59,7 @@ OJS 3.x a une interface distincte une fois que vous vous connectez au syst√®me √
 
 <figure class="video_container">
   <video controls="true" allowfullscreen="true">
-    <source src="./assets/learning-ojs3.2-ed-dashboard.mp4" type="video/mp4">
+    <source src="/assets/learning-ojs3.2-ed-dashboard.mp4" type="video/mp4">
   </video>
 </figure>
 

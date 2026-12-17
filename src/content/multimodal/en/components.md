@@ -29,4 +29,4 @@ You can edit each component by selecting the blue arrow to the left of the compo
     \
 -   Key: Optional short symbol for the component. This extra identifier is used in the backend of OJS and can be helpful for technical staff recovering inadvertently deleted components.
 
-For an in-depth overview of how to manage components within OJS, [please consult the Learning OJS guide section on components.](https://docs.pkp.sfu.ca/learning-ojs/journal-managers/en/policies#components)
+For an in-depth overview of how to manage components within OJS, [please consult the Learning OJS guide section on components.](/learning-ojs/journal-managers/en/policies#components)

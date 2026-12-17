@@ -18,7 +18,7 @@ The PKP PN functions as a dark archive, meaning that end-users will not have acc
 
 Please note that archiving your content in the PKP PN is not the same as backing up your OJS site. The PKP PN archive cannot be used if you lose content on your site and need to restore it. Frequent backups of your site should be performed separately.
 
-In addition to ensuring long-term access to your content, having a digital preservation and archiving strategy and making this explicit as part of a policy is one of the key components of the [DOAJ application process](https://docs.pkp.sfu.ca/doaj/en/) policy and one of the criteria for being awarded the DOAJ Seal.
+In addition to ensuring long-term access to your content, having a digital preservation and archiving strategy and making this explicit as part of a policy is one of the key components of the [DOAJ application process](/doaj/en/) policy and one of the criteria for being awarded the DOAJ Seal.
 
 ## Installation & Configuration
 
@@ -123,7 +123,7 @@ If you want to cease depositing your content in the PKP PN, simply disable the p
 
 ![An example of Terms of Use not displaying in the PKP PN Plugin setup screen.](./assets/pkp-pn-refresh-terms.png)
 
-Check to see that an ISSN has been entered in your [Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead). Once this information is in your journal, it will list the Terms of Use.
+Check to see that an ISSN has been entered in your [Journal Settings](/learning-ojs/en/journal-setup#masthead). Once this information is in your journal, it will list the Terms of Use.
 
 ### The plugin status continues to display "Network Status: The PKP PLN does not know about this journal yet." and no issues are listed under deposits
 

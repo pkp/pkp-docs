@@ -20,9 +20,9 @@ There are also a number of filters that can be used including date range and sec
 
 ### Geographical and Institutional Statistics
 
-When Geographical and Institutional Statistics have been enabled (see the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/statistics) for details), OPS can collect data about the readers' locations and institutions for statistical reporting. To access these reports, click "Download Report" and choose the report you wish to access.
+When Geographical and Institutional Statistics have been enabled (see the [Administrator's Guide](/admin-guide/en/statistics) for details), OPS can collect data about the readers' locations and institutions for statistical reporting. To access these reports, click "Download Report" and choose the report you wish to access.
 
-This information is also available via the COUNTER SUSHI interface. See the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/statistics#counter) for details.
+This information is also available via the COUNTER SUSHI interface. See the [Administrator's Guide](/admin-guide/en/statistics#counter) for details.
 
 ## Editorial Activity
 

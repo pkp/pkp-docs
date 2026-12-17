@@ -8,7 +8,7 @@ description: A guide to understanding the layout and functions in OMP's edtorial
 
 <figure class="video_container">
   <video controls="true" allowfullscreen="true">
-    <source src="./assets/learning-omp3.3-dashboard.mp4" type="video/mp4">
+    <source src="/assets/learning-omp3.3-dashboard.mp4" type="video/mp4">
   </video>
   <figcaption>Video highlighting each of the editorial interface elements.</figcaption>
 </figure>

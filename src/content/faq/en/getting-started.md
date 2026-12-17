@@ -23,19 +23,19 @@ You can download OMP and view the server requirements on [our website](https://p
 
 ## What technical infrastructure and expertise do I need?
 
-OJS, OMP, and OPS all **require a web server and technical support** to host the software. If your organization is unable to provide these services, it is recommended that you use a professional hosting service provider.  OJS, OMP, and OPS must be hosted on a web server that meets the minimal requirements detailed on [our website](https://pkp.sfu.ca/ojs/ojs_download/). See also our [checklist](https://docs.pkp.sfu.ca/starting-a-journal/) for starting a new journal.
+OJS, OMP, and OPS all **require a web server and technical support** to host the software. If your organization is unable to provide these services, it is recommended that you use a professional hosting service provider.  OJS, OMP, and OPS must be hosted on a web server that meets the minimal requirements detailed on [our website](https://pkp.sfu.ca/ojs/ojs_download/). See also our [checklist](/starting-a-journal/) for starting a new journal.
 
 Choosing to host software yourself entails a major obligation to maintain the service in a secure and accessible manner. The server and software application need to be maintained by a competent systems administrator who can do the following:
 
 * [Perform upgrades of the application](/dev/upgrade-guide/).
 * Perform upgrades of other software running on the server (e.g., PHP).
 * Run and test frequent backups.
-* [Configure and troubleshoot email](https://docs.pkp.sfu.ca/admin-guide/en/email) sent and received by the application.
-* [Manage character encoding issues](https://docs.pkp.sfu.ca/admin-guide/en/troubleshooting#character-encoding) (particularly important when publishing multilingual content).
-* Manage server security, including: correctly setting up [file permissions](https://docs.pkp.sfu.ca/admin-guide/en/troubleshooting#permissions-file-access-etc); configuring the files directory to be non-web-accessible; and managing firewalls, spam account problems, and SSL certificates.
-* Troubleshoot technical issues using [documentation](https://docs.pkp.sfu.ca/index.html) and the [PKP Community Forum](https://forum.pkp.sfu.ca/).
+* [Configure and troubleshoot email](/admin-guide/en/email) sent and received by the application.
+* [Manage character encoding issues](/admin-guide/en/troubleshooting#character-encoding) (particularly important when publishing multilingual content).
+* Manage server security, including: correctly setting up [file permissions](/admin-guide/en/troubleshooting#permissions-file-access-etc); configuring the files directory to be non-web-accessible; and managing firewalls, spam account problems, and SSL certificates.
+* Troubleshoot technical issues using [documentation](/index.html) and the [PKP Community Forum](https://forum.pkp.sfu.ca/).
 
-User guides (including the [PKP Administrator’s Guide](https://docs.pkp.sfu.ca/admin-guide/en/) and training videos are available on the [PKP Docs Hub](https://docs.pkp.sfu.ca/) to guide you through the installation, configuration, and operation of the software. We also provide a free, online [support forum](https://forum.pkp.sfu.ca/) where you can search for answers and post any unanswered questions that may arise.
+User guides (including the [PKP Administrator’s Guide](/admin-guide/en/) and training videos are available on the [PKP Docs Hub](/) to guide you through the installation, configuration, and operation of the software. We also provide a free, online [support forum](https://forum.pkp.sfu.ca/) where you can search for answers and post any unanswered questions that may arise.
 
 ## Where can I find free or affordable hosting?
 
@@ -45,7 +45,7 @@ You can also research online or post on the [PKP Community Forum](https://forum.
 
 ## I want to start a new journal using OJS. Where do I start?
 
-Starting an open access journal follows the same key steps as traditional journal formats. There are a number of factors you need to consider including funding models and copyright. We offer documentation and PKP School courses related to this topic. To help determine funding models, see [Sustainability Models and Revenue Sources](https://docs.pkp.sfu.ca/journal-policies-workflows/en/sustainability) in our Journal Policies and Workflows guide, and [Becoming an Editor](https://pkpschool.sfu.ca/courses/becoming-an-editor/) Module 8, Units 11-13 in PKP School. For help on copyright licensing, we recommend the [Copyright and Licensing](https://docs.pkp.sfu.ca/journal-policies-workflows/en/copyright-licensing) information in Journal Policies and Workflows, and [Becoming an Editor](https://pkpschool.sfu.ca/courses/becoming-an-editor/) Module 11. PKP also has a [checklist](https://docs.pkp.sfu.ca/starting-a-journal/) for setting up your new OJS journal.
+Starting an open access journal follows the same key steps as traditional journal formats. There are a number of factors you need to consider including funding models and copyright. We offer documentation and PKP School courses related to this topic. To help determine funding models, see [Sustainability Models and Revenue Sources](/journal-policies-workflows/en/sustainability) in our Journal Policies and Workflows guide, and [Becoming an Editor](https://pkpschool.sfu.ca/courses/becoming-an-editor/) Module 8, Units 11-13 in PKP School. For help on copyright licensing, we recommend the [Copyright and Licensing](/journal-policies-workflows/en/copyright-licensing) information in Journal Policies and Workflows, and [Becoming an Editor](https://pkpschool.sfu.ca/courses/becoming-an-editor/) Module 11. PKP also has a [checklist](/starting-a-journal/) for setting up your new OJS journal.
 
 ## Can I use a single installation to manage a large number of journals?
 
@@ -61,7 +61,7 @@ If you maintain a clean environment, e.g. all installations of OJS are kept curr
 
 Finding help is easy. PKP offers the following free supports to help software users:
 
-* [PKP Docs Hub](https://docs.pkp.sfu.ca/): User guides, developer documentation and publishing tips for all of our software. Also includes links to community developed videos.
+* [PKP Docs Hub](/): User guides, developer documentation and publishing tips for all of our software. Also includes links to community developed videos.
 * [PKP Community Forum](https://forum.pkp.sfu.ca/): An online discussion board where you can ask questions, answer questions, and share ideas.
 * [PKP School](https://pkpschool.sfu.ca/): A collection of online, open, and self-paced courses designed by PKP experts in English and Spanish. Includes video tutorials on Setting up Your Journal; the Editorial Workflow in OJS 3; and Becoming an Editor.
 

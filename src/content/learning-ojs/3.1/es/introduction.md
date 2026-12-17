@@ -79,4 +79,3 @@ También agradecemos las contribuciones a las pruebas de software y a los inform
 Se puede acceder a un foro comunitario y a un sistema de reporte de problemas técnicos a través del sitio web de PKP.
 
 Si tiene preguntas sobre un sitio de revista en particular, como los requisitos de envío, póngase en contacto directamente con esa revista, utilizando la información de contacto que aparece en la página **Acerca** de la revista.
-

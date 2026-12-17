@@ -167,7 +167,7 @@ These selections are found on the right panel in the Internal Review menu.
 
 ## Copyediting Workflow
 
-Please refer to the Copyediting section of [Learning OJS](https://docs.pkp.sfu.ca/learning-ojs/en/editorial-workflow#copyediting).
+Please refer to the Copyediting section of [Learning OJS](/learning-ojs/en/editorial-workflow#copyediting).
 
 ## Production Workflow
 

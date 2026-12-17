@@ -66,8 +66,8 @@ An editor can opt out of email notifications by changing [notification settings 
 When an author makes a new submission to your journal, the author and all contributors will receive an email acknowledging their submission and an editor will be automatically emailed a notification of the new submission. In some cases an editor will be automatically assigned to the submission. Which editor(s) receive the notification or are automatically assigned will depend on how you have set up your journal (see [Edit a section](./journal-setup#edit-a-section)). 
 
 * If there is only one user assigned to an Editor or Journal Manager role, that user will be automatically assigned and notified. 
-* If one or more Section Editors are assigned to the [section](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#sections) the submission was made in, they will be automatically assigned to the submission and notified.
-* If one or more Section Editors are assigned to a [category](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#categories) the submission was made in, they will be automatically assigned to the submission and notified.
+* If one or more Section Editors are assigned to the [section](/learning-ojs/en/journal-setup#sections) the submission was made in, they will be automatically assigned to the submission and notified.
+* If one or more Section Editors are assigned to a [category](/learning-ojs/en/journal-setup#categories) the submission was made in, they will be automatically assigned to the submission and notified.
 
 You can also configure OJS so that a copy of the notification email is sent to the journal’s primary contact set in Journal Settings, or to another address.
 

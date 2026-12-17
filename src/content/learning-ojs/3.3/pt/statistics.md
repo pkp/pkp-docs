@@ -9,7 +9,7 @@ title: Aprendendo Open Journal Systems 3.3 - Estatísticas
 
 Os recursos de estatísticas do OJS permitem que você visualize diferentes números relativos a atividade, acesso e downloads de vários elementos do seu site, incluindo visualizações de artigos e resumos, atividade de assinatura, atividade editorial e de revisão, e contagens de usuários separados por função. Há também uma seção de geração de relatórios para a produção de vários documentos a partir de alguns dos dados disponíveis.
 
-Esta seção irá descrever o relatório de estatísticas/ferramentas de visualização disponíveis no OJS e como usá-lo. Se você estiver interessado em gerenciar estatísticas como administrador de sistemas, incluindo configuração da estrutura de estatísticas, gerenciamento de estatísticas legadas, estatísticas no OJS 2 e estatísticas de solução de problemas, consulte a documentação [Guia do Administrador do PKP](https://docs.pkp.sfu.ca/admin-guide/en/statistics) sobre o assunto.
+Esta seção irá descrever o relatório de estatísticas/ferramentas de visualização disponíveis no OJS e como usá-lo. Se você estiver interessado em gerenciar estatísticas como administrador de sistemas, incluindo configuração da estrutura de estatísticas, gerenciamento de estatísticas legadas, estatísticas no OJS 2 e estatísticas de solução de problemas, consulte a documentação [Guia do Administrador do PKP](/admin-guide/en/statistics) sobre o assunto.
 
 Para obter um passo a passo em vídeo de Estatísticas no OJS, consulte nosso [Criação de um jornal no OJS 3.3. Módulo 13: Estatísticas ](https://www.youtube.com/watch?v=fU1orCK7GSM&list=PLg358gdRUrDVTXpuGXiMgETgnIouWoWaY) vídeo abaixo.
 

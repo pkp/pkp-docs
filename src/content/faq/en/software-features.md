@@ -9,7 +9,7 @@ showPageTOC: true
 
 Choosing the right software depends on several factors. Start by considering the following three questions:
 
-1. **What features do you need?** Learn more about our software on the [PKP website](https://pkp.sfu.ca/) and [PKP Docs Hub](https://docs.pkp.sfu.ca/).
+1. **What features do you need?** Learn more about our software on the [PKP website](https://pkp.sfu.ca/) and [PKP Docs Hub](/).
 
 2. **What features are missing?** PKP software is designed to be flexible and to accommodate many different publishing workflows and practices. Development is guided by our user community. If you don’t see the features you want, let us know. Other software users may have already added the features you need or we may be able to address your needs in a future software release. You may also customize the code or write a new plugin to get the features you need. Ask us questions and meet others using our software on the [PKP Community Forum](https://forum.pkp.sfu.ca/).
 
@@ -32,19 +32,19 @@ There are many impressive journals and presses using our software around the wor
 
 Yes, you can use all of the backend submission workflow management tools of OJS and publish your content on a different website.  However, it will mean you miss out on some of OJS' features, such as easy discoverability of your metadata by Google Scholar and other indexing services and integrations with external services such as CrossRef, ORCID, and reference management tools.
 
-More information on [using OJS for the submission workflow only](https://docs.pkp.sfu.ca/journal-policies-workflows/en/alternative-uses#using-ojs-for-submission-workflow-only) is available in our Journal Policies and Workflows guide.
+More information on [using OJS for the submission workflow only](/journal-policies-workflows/en/alternative-uses#using-ojs-for-submission-workflow-only) is available in our Journal Policies and Workflows guide.
 
 ## Is OJS only for open access journals?
 
 While OJS was ultimately developed to support open access publishing, it can certainly be used for subscription-based journals or journals with mixed content, and it is used by many journals that charge subscription fees. OJS has modules for managing both individual and institutional subscriptions, accepting Paypal and manual payments, and charging author payment charges (APCs).
 
-You can review how the subscription and payment features work in [our documentation](https://docs.pkp.sfu.ca/learning-ojs/en/subscriptions).
+You can review how the subscription and payment features work in [our documentation](/learning-ojs/3.4/en/subscriptions).
 
 You can also explore them on our [OJS testdrive site](https://pkp.sfu.ca/ojs/ojs_demo/).
 
 ## Can I use OJS to publish newsletters and magazines?
 
-OJS was developed for peer-reviewed journal publishing, however, it can also be used for newsletter, magazine, and bulletins. The [Theology Cataloging Bulletin](https://serials.atla.com/tcb/index) is one example. OJS is flexible and allows you to modify the text, display, and structure of your information using the web administrative interface, CSS, and templates. Additionally, OJS provides an [expedited submission](https://docs.pkp.sfu.ca/learning-ojs/en/tools#quick-submit-plugin) process that allows editors to skip the rounds of review and editing to quickly add articles to the site.
+OJS was developed for peer-reviewed journal publishing, however, it can also be used for newsletter, magazine, and bulletins. The [Theology Cataloging Bulletin](https://serials.atla.com/tcb/index) is one example. OJS is flexible and allows you to modify the text, display, and structure of your information using the web administrative interface, CSS, and templates. Additionally, OJS provides an [expedited submission](/learning-ojs/en/tools#quick-submit-plugin) process that allows editors to skip the rounds of review and editing to quickly add articles to the site.
 
 ## Can I use OJS to publish conference proceedings? What happened to OCS?
 
@@ -58,11 +58,11 @@ OJS can be used to publish books but we recommend that you use OMP instead. OMP 
 
 ## Does OJS support open peer review?
 
-OJS supports three types of review: anonymous reviewer/anonymous author (previously known as "double-blind"), anonymous reviewer/disclosed author (previously known as "blind"), and open. For more information read [Understanding Different Types of Review](/learning-ojs/en/editorial-workflow#understanding-different-types-of-review) in ["Learning OJS 3”](https://docs.pkp.sfu.ca/learning-ojs/).
+OJS supports three types of review: anonymous reviewer/anonymous author (previously known as "double-blind"), anonymous reviewer/disclosed author (previously known as "blind"), and open. For more information read [Understanding Different Types of Review](/learning-ojs/en/editorial-workflow#understanding-different-types-of-review) in ["Learning OJS 3”](/learning-ojs/).
 
 ## Can I use OJS in conjunction with Crossref?
 
-Yes. You can use the Crossref Export plugin to automatically deposit DOIs and generate Crossref deposit XML. Please see the [Crossref Manual](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/) for details on how to configure this plugin.
+Yes. You can use the Crossref Export plugin to automatically deposit DOIs and generate Crossref deposit XML. Please see the [Crossref Manual](/crossref-ojs-manual/en/) for details on how to configure this plugin.
 
 ## How can I add a Print on Demand option to my issues or articles?
 
@@ -71,4 +71,4 @@ OJS does not currently have any built-in functionality or plugins to connect wit
 Alternatively, depending on the Print on Demand service you choose, they may provide a code snippet which can be used to embed a Print on Demand button onto your OJS site. There are two options for adding this code to the site so that the button appears:  
 
 * Add the code snippet in the Custom Header Plugin. Note that the button will then appear on every page on the site. The Plugin is often used for things like adding a Twitter feed to a custom block, which you would want to appear on every page of your site. This option will not be ideal if you want the button to only appear on the issue page.  
-* Develop a custom theme plugin with the “Print on Demand” button appearing on only the issue page. You can learn more about custom theme development in our [Theming guide](https://docs.pkp.sfu.ca/pkp-theming-guide/).
+* Develop a custom theme plugin with the “Print on Demand” button appearing on only the issue page. You can learn more about custom theme development in our [Theming guide](/pkp-theming-guide/).

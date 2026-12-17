@@ -62,7 +62,7 @@ You can upload multiple files at once, as well as drag-and-drop files.
 
 <figure class="video_container">
   <video controls="true" allowfullscreen="true">
-    <source src="./assets/submission3.3-files.mp4" type="video/mp4">
+    <source src="/assets/submission3.3-files.mp4" type="video/mp4">
   </video>
   <figcaption>How to drag and drop multiple files.</figcaption>
 </figure>

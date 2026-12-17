@@ -79,7 +79,7 @@ Selecione o método de pagamento da taxa que você usará em **Plugins de Pagame
 
 Se você selecionar o **Pagamento de Taxa do PayPal**, campos adicionais serão exibidos.
 
-Para aceitar pagamentos no Paypal, você precisará ir a configurações da página > plugins, habilitar o plugin do PayPal e, em seguida, fazer a instalação e configuração adicionais, conforme explicação no [PayPal Plugin Guide](https://docs.pkp.sfu.ca/using-paypal-for-ojs-and-ocs/en/). Por meio desse processo, você obterá os valores dos campos **Nome da conta**, **ID do cliente** e **Campo confidencial**.
+Para aceitar pagamentos no Paypal, você precisará ir a configurações da página > plugins, habilitar o plugin do PayPal e, em seguida, fazer a instalação e configuração adicionais, conforme explicação no [PayPal Plugin Guide](/using-paypal-for-ojs-and-ocs/en/). Por meio desse processo, você obterá os valores dos campos **Nome da conta**, **ID do cliente** e **Campo confidencial**.
 
 ![Tela de pagamento de taxa do Paypal mostrando a opção de habilitação do modo de teste, nome da conta, ID do cliente e campos secretos.](./assets/learning-ojs3.2-jm-settings-dist-paypalsettings.png)
 

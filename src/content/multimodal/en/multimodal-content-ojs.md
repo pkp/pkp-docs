@@ -7,7 +7,7 @@ showPageTOC: true
 
 Decisions about where and how to host your multimedia content will directly impact how the content displays on the article page and is made available to users, so choose carefully. There are several common scenarios that occur in OJS, that are explored in the section below.
 
-Prior to embarking on creating multimodal content, Users also should be familiar with how [galley files operate within OJS](https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#prepare-and-add-galley-files).You can also consult with the [Learning OJS guide](https://docs.pkp.sfu.ca/learning-ojs/)  [Linking to Preparing and Adding Galley files](https://docs.pkp.sfu.ca/learning-ojs/editorial-workflow/en/production)
+Prior to embarking on creating multimodal content, Users also should be familiar with how [galley files operate within OJS](/learning-ojs/en/production-publication#prepare-and-add-galley-files).You can also consult with the [Learning OJS guide](/learning-ojs/)  [Linking to Preparing and Adding Galley files](/learning-ojs/editorial-workflow/en/production)
 
 ## Multimodal galleries as standalone galleys
 
@@ -23,7 +23,7 @@ It is possible to upload a multimedia file (JPEG, MP3, MP4, etc) directly as its
 
 When creating a new galley, you can select "This galley will be available at a separate website" and insert a link to the location that the content can be found - for example, a direct link to a YouTube video or a link to an audio file on SoundCloud (if using a third party hosting provider). You could also link to a file in your institutional repository or any website. Users will see the galley button on the article landing page, and this will take them away from the journal site and over to the URL provided.
 
-Again, a major caveat of this option is that, if left in the hands of a third party provider, the long-term availability of the content is not guaranteed. It's possible that the journal will be left with a broken link and lost content if the item is removed from the service in the future. Commonly-used preservation and backup tools, such as the [PKP Preservation Network](https://docs.pkp.sfu.ca/pkp-pn/en/) or server-side backup tools configured to periodically store your OJS installation and its contents, will generally not cover content hosted in this way.
+Again, a major caveat of this option is that, if left in the hands of a third party provider, the long-term availability of the content is not guaranteed. It's possible that the journal will be left with a broken link and lost content if the item is removed from the service in the future. Commonly-used preservation and backup tools, such as the [PKP Preservation Network](/pkp-pn/en/) or server-side backup tools configured to periodically store your OJS installation and its contents, will generally not cover content hosted in this way.
 
 ![An example of creating a remote galley with link in OJS.](./assets/multimodal-linking-to-galley.png)
 

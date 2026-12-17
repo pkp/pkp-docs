@@ -55,7 +55,7 @@ Only authenticated users can access the REST API endpoints. Authentication can b
 
 Cookie-based authentication can be used when you are making a request from the same domain name as the application. When a request is made from the user's browser, the browser will send the cookies to the server.
 
-A CSRF token must be sent with every `POST`, `PUT` or `DELETE` request when using cookie-based authentication. Read more about the [CSRF Token](https://docs.pkp.sfu.ca/dev/ui-library/dev/#/pages/csrf).
+A CSRF token must be sent with every `POST`, `PUT` or `DELETE` request when using cookie-based authentication. Read more about the [CSRF Token](/dev/ui-library/dev/#/pages/csrf).
 
 ### API Token
 
@@ -187,7 +187,7 @@ Several `definitions` are left undefined in the specification file.
 }
 ```
 
-These definitions are drawn from the [entity schemas](https://docs.pkp.sfu.ca/dev/documentation/en/architecture-entities#schemas), and will be [merged with the source file](https://github.com/pkp/pkp-docs#generate-rest-api-references) when the API docs are built.
+These definitions are drawn from the [entity schemas](/dev/documentation/en/architecture-entities#schemas), and will be [merged with the source file](https://github.com/pkp/pkp-docs#generate-rest-api-references) when the API docs are built.
 
 ## References
 

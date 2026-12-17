@@ -18,7 +18,7 @@ Untuk cuplikan fitur-fitur yang dapat anda nantikan di OJS 3, dapat dilihat di v
 
 ## Antarmuka OJS 3
 
-Terdapat antarmuka (interface) baru untuk pembaca dan editor, termasuk antarmuka editorial terpisah yang secara visual berbeda dari jurnal. Pengguna dengan beberapa peran tidak lagi diharuskan memilih peran dari homepage pengguna mereka untuk mengakses pengaturan atau fitur administratif tertentu; semua opsi yang tersedia dapat ditemukan di dasbor terbaru. Hal ini juga memungkinkan proses peralihan yang lancar antara tugas yang terkait dengan peran yang berbeda. Antarmuka terbaru diilustrasikan di bawah ini dan dijelaskan dalam [What's New in OJS 3](https://docs.pkp.sfu.ca/learning-ojs/3.2/en/introduction#whats-new-in-ojs-3).
+Terdapat antarmuka (interface) baru untuk pembaca dan editor, termasuk antarmuka editorial terpisah yang secara visual berbeda dari jurnal. Pengguna dengan beberapa peran tidak lagi diharuskan memilih peran dari homepage pengguna mereka untuk mengakses pengaturan atau fitur administratif tertentu; semua opsi yang tersedia dapat ditemukan di dasbor terbaru. Hal ini juga memungkinkan proses peralihan yang lancar antara tugas yang terkait dengan peran yang berbeda. Antarmuka terbaru diilustrasikan di bawah ini dan dijelaskan dalam [What's New in OJS 3](/learning-ojs/3.2/en/introduction#whats-new-in-ojs-3).
 
 |      ![Menu dasbor di OJS 2.](./assets/ojs-2-settings.png)      |  ![Menu dasbor di OJS 3.](./assets/ojs-3-dashboard.png)   |
 |:---------------------------------------------------------------:|:---------------------------------------------------------:|
@@ -39,7 +39,7 @@ Fitur editorial terbaru lainnya adalah pengenalan fitur diskusi internal untuk s
 
 ## Statistik
 
-Jenis laporan statistik yang tersedia dan cara pembuatannya merupakan perubahan penting lainnya dibandingkan dengan versi sebelumnya. Jika jurnal anda menggunakan laporan statistik, baca [Statistical guide](https://docs.pkp.sfu.ca/admin-guide/en/statistics), yang menjelaskan berbagai jenis laporan yang tersedia di setiap versi dan menyediakan informasi tentang upgrade jurnal dan dapat melihat data laporan sebelumnya pada View Report Data.
+Jenis laporan statistik yang tersedia dan cara pembuatannya merupakan perubahan penting lainnya dibandingkan dengan versi sebelumnya. Jika jurnal anda menggunakan laporan statistik, baca [Statistical guide](/admin-guide/en/statistics), yang menjelaskan berbagai jenis laporan yang tersedia di setiap versi dan menyediakan informasi tentang upgrade jurnal dan dapat melihat data laporan sebelumnya pada View Report Data.
 
 OJS 3 memiliki fitur statistik baru seperti dasbor visual statistik penggunaan untuk editor dan journal manager serta dapat menampilkan statistik penggunaan artikel pada antarmuka pembaca.
 

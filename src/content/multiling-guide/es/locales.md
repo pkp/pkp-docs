@@ -9,7 +9,7 @@ Una vez que haya establecido los idiomas que desea implementar y cómo desea que
 
 ## Instalación de nuevos idiomas
 
-El administrador del sitio puede instalar nuevos idiomas. Para más información sobre cómo instalar nuevos idiomas puede leer [ Gestionar Idiomas en el sistema PKP](https://docs.pkp.sfu.ca/translating-guide/en/managing-languages#install-a-language) (en inglés) de la Guía de traducción de PKP.
+El administrador del sitio puede instalar nuevos idiomas. Para más información sobre cómo instalar nuevos idiomas puede leer [ Gestionar Idiomas en el sistema PKP](/translating-guide/en/managing-languages#install-a-language) (en inglés) de la Guía de traducción de PKP.
 
 ## Habilitar nuevos idiomas
 
@@ -74,4 +74,4 @@ Los campos Nombre y Apellido de las cuentas de usuario son multilingües, lo que
 
 Si activa una nueva configuración regional en el servidor de la revista/editorial/preimpresión, los campos de la nueva configuración regional para los nombres de usuario estarán vacíos. Es posible que se le pida que rellene otros campos de configuración regional para los nombres de usuario cuando introduzca registros de usuario. Si añade una nueva configuración regional y la convierte en la principal, es posible que no pueda buscar participantes por nombre en los envíos o que falten metadatos del colaborador en sus envíos.
 
-Los nombres de los roles (por ejemplo, "Editor de la revista", "Autor") en OJS, OMP y OPS son datos, y no se verán afectados por los cambios en los archivos de configuración regional. Si cambia la configuración regional de una revista, editorial o servidor de preimpresión, tendrá que traducir manualmente los nombres de los roles, lo que puede hacerse editando cada rol en la pestaña "Tareas" de "Usuarios y roles". Consulte [Aprendiendo de OJS 3: Usuarios y roles](https://docs.pkp.sfu.ca/learning-ojs/en/users-and-roles) para obtener instrucciones sobre la edición de roles.
+Los nombres de los roles (por ejemplo, "Editor de la revista", "Autor") en OJS, OMP y OPS son datos, y no se verán afectados por los cambios en los archivos de configuración regional. Si cambia la configuración regional de una revista, editorial o servidor de preimpresión, tendrá que traducir manualmente los nombres de los roles, lo que puede hacerse editando cada rol en la pestaña "Tareas" de "Usuarios y roles". Consulte [Aprendiendo de OJS 3: Usuarios y roles](/learning-ojs/en/users-and-roles) para obtener instrucciones sobre la edición de roles.

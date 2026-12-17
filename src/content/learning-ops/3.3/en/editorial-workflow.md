@@ -32,12 +32,12 @@ Which submissions are visible will depend on the role of the logged in user.
 * Moderators will see submissions that have been assigned to them.
 * Authors will see their own submissions.
 
-See [Learning OJS 3](https://docs.pkp.sfu.ca/learning-ojs/en/editorial-workflow#tasks) for further information about the Submissions dashboard and tasks.
+See [Learning OJS 3](/learning-ojs/en/editorial-workflow#tasks) for further information about the Submissions dashboard and tasks.
 
 ## Making a Submission
 
 The editorial workflow in OPS starts when an author submits a new manuscript.
-How an author can make a submission is explained in [Learning OJS 3](https://docs.pkp.sfu.ca/learning-ojs/en/authoring). It is the same in OJS and OPS except that when the author makes a submission of a new preprint, they can choose a Category to submit to instead of a Section.
+How an author can make a submission is explained in [Learning OJS 3](/learning-ojs/en/authoring). It is the same in OJS and OPS except that when the author makes a submission of a new preprint, they can choose a Category to submit to instead of a Section.
 
 ![The Submission screen in OPS with language and category selection fields.](./assets/learning-ops-make-submission-choose-category.png)
 

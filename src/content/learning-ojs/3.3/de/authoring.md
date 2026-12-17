@@ -53,7 +53,7 @@ In OJS 3.3 können Autor/innen mehrere Dateien gleichzeitig hochladen sowie Date
 
 <figure class="video_container">
   <video controls="true" allowfullscreen="true">
-    <source src="./assets/submission3.3-files.mp4" type="video/mp4">
+    <source src="/assets/submission3.3-files.mp4" type="video/mp4">
   </video><figcaption>OJS 3.3 Drag-and-Drop mehrerer Dateien.</figcaption>
 </figure>
 

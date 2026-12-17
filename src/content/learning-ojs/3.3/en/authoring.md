@@ -53,7 +53,7 @@ In OJS 3.3 authors can upload multiple files at once, as well as drag-and-drop f
 
 <figure class="video_container">
   <video controls="true" allowfullscreen="true">
-    <source src="./assets/submission3.3-files.mp4" type="video/mp4">
+    <source src="/assets/submission3.3-files.mp4" type="video/mp4">
   </video>
   <figcaption>OJS 3.3 drag and drop multiple files.</figcaption>
 </figure>

@@ -70,7 +70,7 @@ Use the drop down menu to select either the number of days or “Never Remind”
 
 ![OJS 3.1 notification of author submission screen.](./assets/learning-ojs3.1-jm-settings-review-reminders.png)
 
-Note that some system settings must be configured by the Site Administrator to send email. See the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/email) for more information.
+Note that some system settings must be configured by the Site Administrator to send email. See the [Administrator's Guide](/admin-guide/en/email) for more information.
 
 **Review Forms**: Review forms provide reviewers with a set of questions to respond to. This can help focus their feedback in ways that is more useful to you.
 
@@ -162,7 +162,7 @@ The section allows you to configure the emails that are sent out from the system
 
 ### Prepared Email Templates
 
-OJS facilitates work flow communication through the use of prepared email messages. You can view and modify these prepared email templates here. Please note, some configuration is required to send email. See the [Administrator's Guide](https://docs.pkp.sfu.ca/admin-guide/en/email) for more information.
+OJS facilitates work flow communication through the use of prepared email messages. You can view and modify these prepared email templates here. Please note, some configuration is required to send email. See the [Administrator's Guide](/admin-guide/en/email) for more information.
 
 #### Disable email templates
 

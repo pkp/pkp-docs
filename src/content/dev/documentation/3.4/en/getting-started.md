@@ -181,7 +181,7 @@ php tools/upgrade.php upgrade
 
 ## Contributions
 
-Read the [Contributor's Guide](https://docs.pkp.sfu.ca/dev/contributors) to learn more about [how to prepare a pull request](https://docs.pkp.sfu.ca/dev/contributors/#code-contributions).
+Read the [Contributor's Guide](/dev/contributors) to learn more about [how to prepare a pull request](/dev/contributors/#code-contributions).
 
 ---
 

@@ -60,7 +60,7 @@ O XML do seu plugin deve fornecer um título, descrição, detalhes de contato e
   <summary locale="pt_BR">Este plugin é um exemplo criado para um tutorial de como criar um plugin.</resumo>
 
   <!-- Descreva que o plugin faz e como alguém pode esperar usá-lo ao instalá-lo. -->
-  <description locale="pt_BR"><![CDATA[<p>Este plugin é um exemplo criado para um tutorial de como criar um plugin. Destina-se a fins de aprendizado e não deve ser usado em um site de revista em produção.</p><p>Você pode aprender mais sobre como criar um plug-in no <a href="https://docs.pkp.sfu.ca/dev/plugin-guide/en">guia de plug-in</a>.</ p>]]></descrição>
+  <description locale="pt_BR"><![CDATA[<p>Este plugin é um exemplo criado para um tutorial de como criar um plugin. Destina-se a fins de aprendizado e não deve ser usado em um site de revista em produção.</p><p>Você pode aprender mais sobre como criar um plug-in no <a href="/dev/plugin-guide/en">guia de plug-in</a>.</ p>]]></descrição>
 
    <!-- Identifique a pessoa e instituição que mantém o plugin. -->
   <maintainer>

@@ -4,7 +4,7 @@ showPageTOC: true
 ---
 # Getting Started
 
-Most of PKP’s documentation is [hosted and managed in the pkp-docs GitHub repository](https://github.com/pkp/pkp-docs) and is published to the [web-based PKP Docs Hub](https://docs.pkp.sfu.ca/) using an open source tool called [Jekyll](https://jekyllrb.com/). GitHub is a collaborative version control system that manages and stores revisions of a project. 
+Most of PKP’s documentation is [hosted and managed in the pkp-docs GitHub repository](https://github.com/pkp/pkp-docs) and is published to the [web-based PKP Docs Hub](/) using an open source tool called [Jekyll](https://jekyllrb.com/). GitHub is a collaborative version control system that manages and stores revisions of a project. 
 
 The content files that make up PKP’s documentation are stored in the [pkp-docs repository](https://github.com/pkp/pkp-docs), and anyone with a GitHub account can edit and add documents. This chapter explains the important things you will need to know when working with PKP documentation and GitHub.
 
@@ -66,7 +66,7 @@ Within sub-folders, longer multi-page documents consist of a README file, a SUMM
 
 ![Contributing guide folder structure.](./assets/contrib-github-folders-multipage-structure.png)
 
-Notice that the folder and file structure in the repository controls the URL structure for locations of documents on the Docs Hub. For instance, the README.md landing page of "Style and Format" chapter of this document on contributing to PKP documentation is located in the directory `/contributing/en/style-and-format`, and the content of that file is what you will see when you navigate to the URL `https://docs.pkp.sfu.ca/contributing/en/style-and-format` on the Docs Hub.
+Notice that the folder and file structure in the repository controls the URL structure for locations of documents on the Docs Hub. For instance, the README.md landing page of "Style and Format" chapter of this document on contributing to PKP documentation is located in the directory `/contributing/en/style-and-format`, and the content of that file is what you will see when you navigate to the URL `/contributing/en/style-and-format` on the Docs Hub.
 
 ## File Naming Conventions
 
@@ -111,7 +111,7 @@ If you want to edit existing documentation or add a section or chapter to existi
 
 <figure class="video_container">
   <video controls="true" allowfullscreen="true">
-    <source src="./assets/contrib-01.mp4" type="video/mp4">
+    <source src="/assets/contrib-01.mp4" type="video/mp4">
   </video>
   <figcaption>File edit menu in GitHub.</figcaption>
 </figure>
@@ -119,7 +119,7 @@ If you want to edit existing documentation or add a section or chapter to existi
 
 ## Editing on the PKP Docs Hub 
 
-You can also edit existing documentation directly from the [PKP Docs Hub](https://docs.pkp.sfu.ca/) on the web. Clicking "Make a suggestion" will bring up an email contact form where you can write to PKP to ask for a change to  documentation. Clicking "Edit this page" will allow you to make edits in the pkp-docs GitHub repository exactly as though you were editing on GitHub.com as described above. 
+You can also edit existing documentation directly from the [PKP Docs Hub](/) on the web. Clicking "Make a suggestion" will bring up an email contact form where you can write to PKP to ask for a change to  documentation. Clicking "Edit this page" will allow you to make edits in the pkp-docs GitHub repository exactly as though you were editing on GitHub.com as described above. 
 
 
 ## Editing with GitHub Desktop
@@ -173,7 +173,7 @@ Once you've finished making your edits and have a document you want to submit, y
 
 <figure class="video_container">
   <video controls="true" allowfullscreen="true">
-    <source src="./assets/contrib-07.mp4" type="video/mp4">
+    <source src="/assets/contrib-07.mp4" type="video/mp4">
   </video>
   <figcaption>Create a branch menu in GitHub Desktop.</figcaption>
 </figure>

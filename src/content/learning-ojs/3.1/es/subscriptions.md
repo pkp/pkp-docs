@@ -120,4 +120,3 @@ Los tipos de suscripción se configuraron anteriormente en este capítulo.
 **Rangos de IP**: La institución puede proporcionarle rangos de IP. Los lectores procedentes de un ordenador de este rango de IP recibirán automáticamente acceso.
 
 **Notas**: Si tiene alguna nota relevante que agregar, anote esa información aquí (opcional).
-

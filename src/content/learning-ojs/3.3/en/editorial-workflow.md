@@ -55,8 +55,8 @@ Use the checkbox to mark tasks for deletion \(the link is available at the botto
 When an author makes a new submission to your journal, the author and all contributors will receive an email acknowledging their submission and an editor will be automatically emailed a notification of the new submission. In some cases an editor will be automatically assigned to the submission. Which editor(s) receive the notification or are automatically assigned will depend on how you have set up your journal (see [Edit a section](./journal-setup#edit-a-section)). 
 
 * If there is only one user assigned to an Editor or Journal Manager role, that user will be automatically assigned and notified. 
-* If one or more Section Editors are assigned to the [section](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#sections) the submission was made in, they will be automatically assigned to the submission and notified.
-* If one or more Section Editors are assigned to a [category](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#categories) the submission was made in, they will be automatically assigned to the submission and notified.
+* If one or more Section Editors are assigned to the [section](/learning-ojs/en/journal-setup#sections) the submission was made in, they will be automatically assigned to the submission and notified.
+* If one or more Section Editors are assigned to a [category](/learning-ojs/en/journal-setup#categories) the submission was made in, they will be automatically assigned to the submission and notified.
 
 If you want to disable submission acknowledgement emails entirely, you can do so by disabling the *Submission Ack* email template from the list of prepared email templates. To learn more about disabling and enabling email templates, refer to *Disable email templates* in the [Workflow Settings chapter](./settings-workflow).
 

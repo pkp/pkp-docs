@@ -31,7 +31,7 @@ If you have any doubts or questions, please [contact us](https://pkp.sfu.ca/cont
 
 ## How can I contribute to development or develop a plugin?
 
-PKP has [developer documentation](https://docs.pkp.sfu.ca/dev/) on [how to get started with PKP software development](https://docs.pkp.sfu.ca/dev/documentation/en/) and [how to write plugins](https://docs.pkp.sfu.ca/dev/plugin-guide/en/). All development is managed in [PKP’s GitHub repository](https://github.com/pkp/pkp-lib).
+PKP has [developer documentation](/dev/) on [how to get started with PKP software development](/dev/documentation/en/) and [how to write plugins](/dev/plugin-guide/en/). All development is managed in [PKP’s GitHub repository](https://github.com/pkp/pkp-lib).
 
 ## Where do you announce security vulnerabilities?
 

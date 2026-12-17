@@ -12,7 +12,7 @@ This guide provides instructions on uploading “back issue” content with the 
 
 ## Step One: Create and Publish an Issue
 
-Firstly, you will want to create and publish an issue in OJS for each back issue. These steps are the same as creating and publishing an issue for new content, which you can review in the [Create Issues section of the Learning OJS Guide](https://docs.pkp.sfu.ca/learning-ojs/3.3/en/production-publication#create-issue). Repeat this process for all previously published volumes/numbers you are planning to upload to OJS. Even if the issues are empty, publishing the issue beforehand will allow you to adjust the publication dates or other values in the next steps.
+Firstly, you will want to create and publish an issue in OJS for each back issue. These steps are the same as creating and publishing an issue for new content, which you can review in the [Create Issues section of the Learning OJS Guide](/learning-ojs/3.3/en/production-publication#create-issue). Repeat this process for all previously published volumes/numbers you are planning to upload to OJS. Even if the issues are empty, publishing the issue beforehand will allow you to adjust the publication dates or other values in the next steps.
 
 ## Step Two: Edit Publication Date for Back Issues
 
@@ -26,7 +26,7 @@ OJS sets the publication date as the date when the "Publish Issue" button was pr
 
 ## Step Three: Add Articles Using QuickSubmit
 
-You can now use the QuickSubmit plugin to add articles to the back issues you've created with the original publication date. Please reference our [detailed instructions for the QuickSubmit plugin in Learning OJS](https://docs.pkp.sfu.ca/learning-ojs/3.4/en/tools#quick-submit-plugin) as needed (a video tutorial is also available at the link).
+You can now use the QuickSubmit plugin to add articles to the back issues you've created with the original publication date. Please reference our [detailed instructions for the QuickSubmit plugin in Learning OJS](/learning-ojs/3.4/en/tools#quick-submit-plugin) as needed (a video tutorial is also available at the link).
 
 If you are uploading articles with existing DOIs or articles without contributors, without contributor emails, or without abstracts, further instructions are provided below.
 
@@ -36,7 +36,7 @@ If the back issue content was previously published with a DOI, you should reassi
 
 #### Temporarily configure the DOI plugin for back issues
 
-If you are not already using the DOI plugin, you will need to configure it now. Go to Website > Plugins and use the Search to locate the DOI plugin. Enter your prefix and select the second option for the DOI Suffix pattern ("Enter an individual DOI suffix for each published item"). If you need more information on how to configure this plugin, [consult our DOI plugin guide for step-by-step instructions](https://docs.pkp.sfu.ca/doi-plugin/en/doi-plugin#configuring).
+If you are not already using the DOI plugin, you will need to configure it now. Go to Website > Plugins and use the Search to locate the DOI plugin. Enter your prefix and select the second option for the DOI Suffix pattern ("Enter an individual DOI suffix for each published item"). If you need more information on how to configure this plugin, [consult our DOI plugin guide for step-by-step instructions](/doi-plugin/en/doi-plugin#configuring).
 
 ![The DOI plugin settings window showing a DOI prefix entered and the "Enter an individual DOI suffix for each published item" setting enabled in the DOI suffix options.](./assets/backissues-doi-config.png)
 
@@ -55,7 +55,7 @@ Navigate to the submission dashboard by clicking on “'Go to Submission”' whe
 
 #### Update the DOI registration
 
-Finally, you will need to update the DOI registration record so that the DOI is pointing to the new OJS version. Navigate to the appropriate DOI registration plugin (e.g. CrossRef) to update the DOI metadata by depositing the article to the registration service. You can [read more about configuring DOI registration plugins and updating DOI records from our CrossRef manual](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/config).
+Finally, you will need to update the DOI registration record so that the DOI is pointing to the new OJS version. Navigate to the appropriate DOI registration plugin (e.g. CrossRef) to update the DOI metadata by depositing the article to the registration service. You can [read more about configuring DOI registration plugins and updating DOI records from our CrossRef manual](/crossref-ojs-manual/en/config).
 
 ### Uploading Back Issue Articles with no Contributors
 
@@ -82,13 +82,13 @@ Once completed, click "Schedule For Publication" to republish the Article.
 
 ### Uploading Back Issue Articles without Contributor Emails
 
-OJS and QuickSubmit generally require an email to be associated with each contributor. If you will be uploading articles where a Contributor does not have an email address (or articles published from a time period before email addresses), you can install and enable the “Author Requirements Plugin” available in the Plugin Gallery. Detailed information on installing, enabling, and configuring plugins can be found in the [Plugins section of Learning OJS](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#plugins). 
+OJS and QuickSubmit generally require an email to be associated with each contributor. If you will be uploading articles where a Contributor does not have an email address (or articles published from a time period before email addresses), you can install and enable the “Author Requirements Plugin” available in the Plugin Gallery. Detailed information on installing, enabling, and configuring plugins can be found in the [Plugins section of Learning OJS](/learning-ojs/en/settings-website#plugins). 
 
 When this plugin is enabled, access the plugin's settings menu to enable the option that makes Author emails optional. This option and/or plugin can be disabled at a later date if you would like future submissions to the journal to require an email.
 
 ### Uploading Back Issue Articles without Abstracts
 
-If you wish to upload articles that do not have an abstract, ensure that the Section selected for the articles has been configured so that it does not require abstract in Journals > Sections. You can read more about configuring sections in the [Sections portion of Learning OJS](https://docs.pkp.sfu.ca/learning-ojs/3.3/en/journal-setup#sections).
+If you wish to upload articles that do not have an abstract, ensure that the Section selected for the articles has been configured so that it does not require abstract in Journals > Sections. You can read more about configuring sections in the [Sections portion of Learning OJS](/learning-ojs/3.3/en/journal-setup#sections).
 
 ### Uploading Back Issue Articles with ORCIDs
 
@@ -96,7 +96,7 @@ ORCIDs can be added to articles added through QuickSubmit one of two ways depend
 
 #### If the ORCID Plugin is Enabled
 
-If you already use the [ORCID plugin](https://docs.pkp.sfu.ca/orcid/en/), you should [invite authors to provide ORCID authorization to connect their ORCID iDs to the publication](https://docs.pkp.sfu.ca/orcid/en/using-plugin#editors-can-invite-contributors-to-connect-their-orcid-ids-to-the-publication). The invitations can be sent when you are filling out the Contributor information. 
+If you already use the [ORCID plugin](/orcid/en/), you should [invite authors to provide ORCID authorization to connect their ORCID iDs to the publication](/orcid/en/using-plugin#editors-can-invite-contributors-to-connect-their-orcid-ids-to-the-publication). The invitations can be sent when you are filling out the Contributor information. 
 
 ![The Add Contributor form with the "Send email to request ORCID authorization from contributor" option enabled.](./assets/orcid-plugin-enabled.png)
 

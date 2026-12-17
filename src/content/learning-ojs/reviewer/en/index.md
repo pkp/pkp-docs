@@ -109,5 +109,3 @@ Hit OK. You will be taken to the final confirmation screen thanking you for your
 ![The review submitted completion screen,](./assets/reviewer-review-complete-3.5.png)
 
 That's it! The review is now complete.
-
-

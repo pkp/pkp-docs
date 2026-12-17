@@ -18,7 +18,7 @@ Para ver un resumen de las características que puede esperar ver en OJS 3, vea 
 
 ## Interfaz de OJS 3
 
-Hay una nueva interfaz para lectores/as y editores/as que incluye una interfaz editorial distinta visualmente a la de la revista. Los usuarios/as con múltiples roles ya no están obligados a seleccionar un rol desde el área personal de su página de inicio para acceder a ciertas configuraciones o funciones administrativas. Todas las opciones disponibles se pueden localizar en el nuevo panel de instrumentos. Esto también permite un cambio continuo entre tareas asociadas a diferentes roles. La nueva interfaz se muestra a continuación y se explica en [Novedades de OJS 3](https://docs.pkp.sfu.ca/learning-ojs/es/introduction#novedades-en-ojs-31) .
+Hay una nueva interfaz para lectores/as y editores/as que incluye una interfaz editorial distinta visualmente a la de la revista. Los usuarios/as con múltiples roles ya no están obligados a seleccionar un rol desde el área personal de su página de inicio para acceder a ciertas configuraciones o funciones administrativas. Todas las opciones disponibles se pueden localizar en el nuevo panel de instrumentos. Esto también permite un cambio continuo entre tareas asociadas a diferentes roles. La nueva interfaz se muestra a continuación y se explica en [Novedades de OJS 3](/learning-ojs/es/introduction#novedades-en-ojs-31) .
 
 ![](./assets/ojs-2-settings.png) | ![](./assets/ojs-3-dashboard.png)
 :---: | :---:
@@ -39,7 +39,7 @@ Otra nueva característica editorial es la introducción de una función de disc
 
 ## Estadísticas
 
-El tipo de informes estadísticos disponibles y la forma en que se generan es otro cambio clave entre las versiones. Si su revista utiliza informes estadísticos, lea la [Guía de estadísticas](https://docs.pkp.sfu.ca/admin-guide/en/statistics), que explica los diversos tipos de informes disponibles en cada versión y proporciona información sobre cómo actualizar las revistas con datos heredados de Ver informe.
+El tipo de informes estadísticos disponibles y la forma en que se generan es otro cambio clave entre las versiones. Si su revista utiliza informes estadísticos, lea la [Guía de estadísticas](/admin-guide/en/statistics), que explica los diversos tipos de informes disponibles en cada versión y proporciona información sobre cómo actualizar las revistas con datos heredados de Ver informe.
 
 OJS 3 tiene nuevas características estadísticas, como un panel visual de estadísticas de uso para editores/as y administradores/as de revistas, y la capacidad de mostrar las estadísticas de uso de un artículo en la parte pública para el lector.
 

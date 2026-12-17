@@ -38,6 +38,3 @@ El sistema genera informes que rastrean los detalles asociados con el uso del si
 Utilice esta función para crear sus propios informes.
 
 ![Captura de pantalla del informe personalizado](./assets/image188.png)
-
-
-

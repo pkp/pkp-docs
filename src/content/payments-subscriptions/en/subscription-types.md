@@ -25,7 +25,7 @@ Select **Create New Subscription Type** to add a new one.
 * **Subscriptions**: Indicate whether this type covers individuals or institutions.
 * **Options**: Choose whether the subscription requires proof of membership or if the subscription type will not be publicly available (e.g. when creating free subscription types that act as a waiver).
 
->Note: The information in this guide is applicable to OJS/OMP/OPS versions 3.4 and 3.5. For information on Managing Subscriptions in an earlier version, please refer to the relevant chapter in [Learning OJS 3.3](https://docs.pkp.sfu.ca/learning-ojs/3.3/en/subscriptions) or the appropriate version.
+>Note: The information in this guide is applicable to OJS/OMP/OPS versions 3.4 and 3.5. For information on Managing Subscriptions in an earlier version, please refer to the relevant chapter in [Learning OJS 3.3](/learning-ojs/3.3/en/subscriptions) or the appropriate version.
 {:.notice} 
 
 Once you’ve created your subscription policies and subscription types, you can create, manage, and edit subscriptions using the Individual Subscriptions and Institutional Subscriptions tabs in the Payments menu.
@@ -106,4 +106,3 @@ Select the relevant institutional contact and fill out the following details:
 * **Notes** (Optional): Add any notes for your reference.
 
 Institutional subscriptions can be edited, renewed, and deleted exactly like individual subscriptions.
-

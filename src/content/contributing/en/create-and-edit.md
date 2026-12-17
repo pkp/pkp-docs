@@ -23,8 +23,8 @@ Note that file names are case sensitive, so if the image is saved as learning-oj
 
 When you create a new document, you need to decided whether to make it a _single page document_ or _multi-page document_, as they are significantly different. Most guides in the Documentation Hub are multi-page documents, which means that each chapter is a different file. However, some short guides are single-page documents.
 
-* [Designing Your Journal](https://docs.pkp.sfu.ca/designing-your-journal/en/) is an example of a multi-page document.
-* [Google Scholar Indexing](https://docs.pkp.sfu.ca/google-scholar/en/) is an example of a single-page document.
+* [Designing Your Journal](/designing-your-journal/en/) is an example of a multi-page document.
+* [Google Scholar Indexing](/google-scholar/en/) is an example of a single-page document.
 
 ### Single Page Docs
 
@@ -272,7 +272,7 @@ Once you have uploaded the video file, you can embed it by adding a `<figure>` i
 ```html
 <figure class="video_container">
   <video controls="true" allowfullscreen="true">
-    <source src="./assets/contrib-01.mp4" type="video/mp4">
+    <source src="/assets/contrib-01.mp4" type="video/mp4">
   </video>
   <figcaption>Video of the file edit menu in GitHub.</figcaption>
 </figure>

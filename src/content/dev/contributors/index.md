@@ -8,7 +8,7 @@ description: A guide for coders who want to contribute to Open Journal Systems, 
 
 This document will help you learn how to contribute to Open Journal Systems, Open Monograph Press, and Open Preprint Systems. It is written for coders who are interested in contributing to the software's code. But some parts of this guide may be useful for anyone who wants to understand how we propose new features, discuss contributions and coordinate the development of the software.
 
-> Not what you're looking for? Try the [translation guide](https://docs.pkp.sfu.ca/translating-guide/en) to become a translator or learn how to [contribute to this documentation](https://docs.pkp.sfu.ca/contributing/en/). If that's not right for you, you may want to seek help on the [community forum](https://forum.pkp.sfu.ca/).
+> Not what you're looking for? Try the [translation guide](/translating-guide/en) to become a translator or learn how to [contribute to this documentation](/contributing/en/). If that's not right for you, you may want to seek help on the [community forum](https://forum.pkp.sfu.ca/).
 {:.notice}
 
 ## Report a Problem
@@ -147,7 +147,7 @@ pkp/pkp-lib#1572 Added support for withdrawing submissions
 
 ### Pull Requests
 
-A pull request must pass our integration tests before it will be merged. Special commits are required to run the integration tests when changes are made against more than one repository. Read about how to [prepare your pull requests](https://docs.pkp.sfu.ca/dev/testing/en/continuous-integration) for continuous testing.
+A pull request must pass our integration tests before it will be merged. Special commits are required to run the integration tests when changes are made against more than one repository. Read about how to [prepare your pull requests](/dev/testing/en/continuous-integration) for continuous testing.
 
 #### Code Review
 

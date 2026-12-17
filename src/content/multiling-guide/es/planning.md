@@ -25,11 +25,11 @@ El sistema PKP proporciona varias opciones para tratar el idioma de los contenid
 
 ### Comprobación de la disponibilidad/integridad de la traducción
 
-Parte de la configuración de su revista, editorial o servidor consiste en decidir qué idiomas va a utilizar y asegurarse de que hay traducciones disponibles para cada uno de ellos. La [Guía de traducción de PKP](https://docs.pkp.sfu.ca/translating-guide/en/) contiene instrucciones detalladas sobre cómo comprobar los idiomas disponibles y actualizar o crear una traducción.
+Parte de la configuración de su revista, editorial o servidor consiste en decidir qué idiomas va a utilizar y asegurarse de que hay traducciones disponibles para cada uno de ellos. La [Guía de traducción de PKP](/translating-guide/en/) contiene instrucciones detalladas sobre cómo comprobar los idiomas disponibles y actualizar o crear una traducción.
 
 Se recomienda encarecidamente trabajar con una traducción lo más completa posible para minimizar errores, pantallas inesperadas u otras interrupciones en su sitio.
 
-Si una traducción está incompleta o quiere utilizar un idioma al que OJS, OMP u OPS aún no han sido traducidos, considere la posibilidad de contribuir a la traducción, ya que todas las traducciones son desarrolladas y mantenidas por miembros de la comunidad. Consulte la [Guía de traducción de PKP](https://docs.pkp.sfu.ca/translating-guide/en/) para obtener más información sobre la creación y el desarrollo de traducciones.
+Si una traducción está incompleta o quiere utilizar un idioma al que OJS, OMP u OPS aún no han sido traducidos, considere la posibilidad de contribuir a la traducción, ya que todas las traducciones son desarrolladas y mantenidas por miembros de la comunidad. Consulte la [Guía de traducción de PKP](/translating-guide/en/) para obtener más información sobre la creación y el desarrollo de traducciones.
 
 Si habilita un idioma en su sitio para el que la traducción está incompleta, verá claves de mensaje sin traducir o cadenas de configuración regional como ##plugins.block.browse##. Si habilita un idioma en su sitio para el que la traducción está incompleta, verá claves de mensaje sin traducir o cadenas de configuración regional como ##plugins.block.browse##.
 

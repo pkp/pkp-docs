@@ -45,9 +45,9 @@ OJS 3.3 tiene un menú de navegación simplificado en el panel de control y nuev
 
 Muchos de estos cambios son aplicables también a Open Monograph Press (OMP) y Open Preprint Systems (OPS).
 
-Si estás actualizando desde el OJS 2 y deseas ver una visión general de los cambios en el OJS 3, explora [Novedades en OJS 3 en una versión anterior de esta guía](https://docs.pkp.sfu.ca/learning-ojs/3.1/en/introduction#whats-new-in-ojs-3) (disponible en inglés) y la guía de PKP para [Actualizar de OJS 2 a OJS 3](https://docs.pkp.sfu.ca/upgrading-ojs-2-to-3/). Es importante tener en cuenta que primero se debe actualizar de OJS 2 a OJS 3.2, y desde allí actualizar a OJS 3.3.
+Si estás actualizando desde el OJS 2 y deseas ver una visión general de los cambios en el OJS 3, explora [Novedades en OJS 3 en una versión anterior de esta guía](/learning-ojs/3.1/en/introduction#whats-new-in-ojs-3) (disponible en inglés) y la guía de PKP para [Actualizar de OJS 2 a OJS 3](/upgrading-ojs-2-to-3/). Es importante tener en cuenta que primero se debe actualizar de OJS 2 a OJS 3.2, y desde allí actualizar a OJS 3.3.
 
-Un resumen de los cambios en el OJS 3, que son relevantes para los desarrolladores y el desarrollo, está disponible el libro de notas [para OJS/OMP/OPS v3.3](https://docs.pkp.sfu.ca/dev/release-notebooks/en/3.3-release-notebook)
+Un resumen de los cambios en el OJS 3, que son relevantes para los desarrolladores y el desarrollo, está disponible el libro de notas [para OJS/OMP/OPS v3.3](/dev/release-notebooks/en/3.3-release-notebook)
 
 ### Menús de navegación e interfaz del panel
 
@@ -77,7 +77,7 @@ Durante el envío, los autores pueden subir varios archivos a la vez, así como 
 
 <figure class="video_container">
   <video controls="true" allowfullscreen="true">
-    <source src="./assets/learning-ojs3.3-upload-submission-files.mp4" type="video/mp4">
+    <source src="/assets/learning-ojs3.3-upload-submission-files.mp4" type="video/mp4">
   </video><figcaption>Un breve video que muestra cómo se pueden subir archivos en OJS 3.3.</figcaption>
 </figure>
 
@@ -151,7 +151,7 @@ También aceptamos con satisfacción las contribuciones de testeo de software y 
 
 PKP ofrece los siguientes recursos gratuitos de soporte para OJS:
 
-- [PKP Docs Hub](https://docs.pkp.sfu.ca/): Guías de usuarios, documentación del desarrollador y consejos de publicación para todo nuestro software. También incluye enlaces a videos desarrollados por la comunidad.
+- [PKP Docs Hub](/): Guías de usuarios, documentación del desarrollador y consejos de publicación para todo nuestro software. También incluye enlaces a videos desarrollados por la comunidad.
 - [Foro de la comunidad PKP](https://forum.pkp.sfu.ca/): Un foro de discusión en línea donde puedes hacer preguntas, responder preguntas y compartir ideas.
 - [PKP School](https://pkpschool.sfu.ca/): Una colección de cursos en línea, abiertos y a ritmo propio diseñados por expertos de PKP en inglés y español. Incluye video tutoriales sobre la configuración de una revista; el proceso editorial en OJS 3; y Convertirse en editor.
 

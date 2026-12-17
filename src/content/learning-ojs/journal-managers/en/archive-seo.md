@@ -8,7 +8,7 @@ description: A guide for Journal Managers preparing a journal in OJS for publica
 
 # Archiving and Search Engine Optimization
 
-In this chapter, you'll explore settings related to preserving your journal content and making your journal findable by search engines. Discoverability and impact is very important for journals. While we'll only cover basic configurations here, we recommend checking out [Introduction: Getting Found, Staying Found, Increasing Impact: Enhancing Readership and Preserving Content for OJS Journals, Second Edition](https://docs.pkp.sfu.ca/getting-found-staying-found/en/) to develop your strategy once you've published some content.
+In this chapter, you'll explore settings related to preserving your journal content and making your journal findable by search engines. Discoverability and impact is very important for journals. While we'll only cover basic configurations here, we recommend checking out [Introduction: Getting Found, Staying Found, Increasing Impact: Enhancing Readership and Preserving Content for OJS Journals, Second Edition](/getting-found-staying-found/en/) to develop your strategy once you've published some content.
 
 ## Archive Your Journal {#archive}
 OJS allows journals to preserve their content in archiving networks including [LOCKSS](https://www.lockss.org/), [CLOCKKS](https://clockss.org/), and the PKP Preservation Network (PN). Activate your journal in these archive networks by clicking “Distribution” under the Settings menu in the sidebar and navigating to the Archiving tab.
@@ -21,7 +21,7 @@ If you are a member of a LOCKSS or CLOCKSS network, use this tab to activate you
 
 ![Distribution settings archiving tab showing LOCKSS and CLOCKSS options.](./assets/distribution-archiving-3.5.png)
 
-If you are interested in using the PKP PN Plugin to deposit your content in the PKP Preservation Network (PN), see the [PKP Preservation Network Guide](https://docs.pkp.sfu.ca/pkp-pn/).
+If you are interested in using the PKP PN Plugin to deposit your content in the PKP Preservation Network (PN), see the [PKP Preservation Network Guide](/pkp-pn/).
 
 ## Set up Search Engine Optimization {#seo}
 

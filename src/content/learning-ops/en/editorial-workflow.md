@@ -36,9 +36,9 @@ When an author makes a new submission, Preprint Server manager(s) and/or Moderat
 >  Automatic assignments and notifications about a new submission are reliant on the journal settings selected by the Preprint Server Manager. 
 >
 > * If there is only one user appointed to a Preprint Server Manager role, that user will be automatically assigned and notified. 
-> * If one or more Preprint Server Managers and/or Moderators are [assigned to the section](https://docs.pkp.sfu.ca/learning-ojs/journal-managers/en/policies.html#edit-section) the submission was made in, they will be automatically assigned to the submission and notified.
-> * If one or more Preprint Server Managers and/or Moderators are [assigned to a category](https://docs.pkp.sfu.ca/learning-ojs/journal-managers/en/policies.html#categories) the submission was made in, they will be automatically assigned to the submission and notified.
-> * Additional contacts for new submission notifications can be customized from Settings > Workflow > Emails. See [Configure Email Settings in Learning OMP for Preprint Server Managers](https://docs.pkp.sfu.ca/learning-ojs/journal-managers/en/communications.html#email-config) for more details.
+> * If one or more Preprint Server Managers and/or Moderators are [assigned to the section](/learning-ojs/journal-managers/en/policies.html#edit-section) the submission was made in, they will be automatically assigned to the submission and notified.
+> * If one or more Preprint Server Managers and/or Moderators are [assigned to a category](/learning-ojs/journal-managers/en/policies.html#categories) the submission was made in, they will be automatically assigned to the submission and notified.
+> * Additional contacts for new submission notifications can be customized from Settings > Workflow > Emails. See [Configure Email Settings in Learning OMP for Preprint Server Managers](/learning-ojs/journal-managers/en/communications.html#email-config) for more details.
 
 You can change your personal notification settings by clicking the user menu from the top right and accessing Edit Profile > Notifications.
 
@@ -96,13 +96,13 @@ We will explore each item in the menu below.
 
 * **Title & Abstract**: Edit the preprint title, subtitle, and abstract.
 * **Contributors**: Add, edit, or remove preprint contributors.
-* **Metadata**: Add or edit additional metadata requested by the server such as keywords. This item will only appear for servers who have enabled the collection of additional metadata in [their metadata settings](https://docs.pkp.sfu.ca/learning-ojs/journal-managers/en/policies.html#metadata-settings).
-* **References**: Add or edit the reference list for the submission. Note that every reference should be entered on a new line. This item will only appear for servers who have enabled the collection of references in [their metadata settings](https://docs.pkp.sfu.ca/learning-ojs/journal-managers/en/policies.html#metadata-settings).
-**Galleys**: The preprint uploaded by the author is automatically listed under Galleys. Depending on your workflow, if the galley has been updated or prepared for publication, you should upload the final files for publication. For more information on which galley formats OPS accepts, and how to add, manage, and preview galleys, see [the OJS documentation on formats](https://docs.pkp.sfu.ca/learning-ojs/editorial-workflow/en/production#what-galleys-formats-can-ojs-accept), which also applies to OPS.
+* **Metadata**: Add or edit additional metadata requested by the server such as keywords. This item will only appear for servers who have enabled the collection of additional metadata in [their metadata settings](/learning-ojs/journal-managers/en/policies.html#metadata-settings).
+* **References**: Add or edit the reference list for the submission. Note that every reference should be entered on a new line. This item will only appear for servers who have enabled the collection of references in [their metadata settings](/learning-ojs/journal-managers/en/policies.html#metadata-settings).
+**Galleys**: The preprint uploaded by the author is automatically listed under Galleys. Depending on your workflow, if the galley has been updated or prepared for publication, you should upload the final files for publication. For more information on which galley formats OPS accepts, and how to add, manage, and preview galleys, see [the OJS documentation on formats](/learning-ojs/editorial-workflow/en/production#what-galleys-formats-can-ojs-accept), which also applies to OPS.
 **Permissions & Disclosure**: Edit copyright holder, copyright year, and license. These are generally filled in automatically according to the server’s settings. Use this tab to override these defaults.
 **Preprint Entry**: Assign the preprint to a section and/or category, or update its section and/or category if it has already been assigned.
 
->Note: If your server is using identifiers such as DOIs or plugins related to identifiers (e.g. the Crossref Reference Linking plugin), you should consult the DOIs and DOI Plugin guide](https://docs.pkp.sfu.ca/doi-plugin/en/) and the related [Crossref Plugin Guide](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/references) (if using Crossref services).
+>Note: If your server is using identifiers such as DOIs or plugins related to identifiers (e.g. the Crossref Reference Linking plugin), you should consult the DOIs and DOI Plugin guide](/doi-plugin/en/) and the related [Crossref Plugin Guide](/crossref-ojs-manual/en/references) (if using Crossref services).
 {:.notice}
 
 Edit the information on this tab in any relevant languages and be sure to click Save at the bottom of each page.

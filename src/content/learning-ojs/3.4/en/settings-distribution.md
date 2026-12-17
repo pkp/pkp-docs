@@ -37,11 +37,11 @@ This default can be overridden on a case-by-case basis.
 
 ## DOIs 
 
-You may wish to register Digital Object Identifiers (DOIs) in order to ensure that links to your journal's content will always resolve. To learn more about DOIs and DOI Registration Agencies, see PKP's documentation on [Digital Object Identifiers](https://docs.pkp.sfu.ca/doi-plugin/en/chapter1).
+You may wish to register Digital Object Identifiers (DOIs) in order to ensure that links to your journal's content will always resolve. To learn more about DOIs and DOI Registration Agencies, see PKP's documentation on [Digital Object Identifiers](/doi-plugin/en/chapter1).
 
-If you wish to assign DOIs to your content that are globally resolvable, you must first establish a membership with a DOI registration agency such as Crossref, DataCite, or mEDRA. Such memberships generally incur fees, but PKP may be able to [sponsor you for a Crossref membership](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/pkpsponsor).
+If you wish to assign DOIs to your content that are globally resolvable, you must first establish a membership with a DOI registration agency such as Crossref, DataCite, or mEDRA. Such memberships generally incur fees, but PKP may be able to [sponsor you for a Crossref membership](/crossref-ojs-manual/en/pkpsponsor).
 
-Version 3.4 of OJS centralizes DOI management and treats it as a core function of the software, so the [DOI Plugin](https://docs.pkp.sfu.ca/doi-plugin/en/) is no longer necessary.
+Version 3.4 of OJS centralizes DOI management and treats it as a core function of the software, so the [DOI Plugin](/doi-plugin/en/) is no longer necessary.
 
 Once you have established a membership with a DOI registration agency, you can install either the Crossref Manager Plugin or the DataCite Manager Plugin to help you manage DOIs. 
 
@@ -111,7 +111,7 @@ Select the fee payment method you will use under **Payment Plugins**.
 
 If you select **PayPal Fee Payment**, additional fields will appear.
 
-To accept PayPal payments, you will need to go to Website Settings > Plugins and enable the PayPal Plugin, then do additional setup and configuration explained in the [PayPal Plugin Guide](https://docs.pkp.sfu.ca/using-paypal-for-ojs-and-ocs/en/). Through this process you will get the values for the **Account Name**, **Client ID**, and **Secret** fields.
+To accept PayPal payments, you will need to go to Website Settings > Plugins and enable the PayPal Plugin, then do additional setup and configuration explained in the [PayPal Plugin Guide](/using-paypal-for-ojs-and-ocs/en/). Through this process you will get the values for the **Account Name**, **Client ID**, and **Secret** fields.
 
 ![Paypal fee payment screen showing test mode enable option, account name, client ID and secret fields.](./assets/learning-ojs3.4-jm-settings-dist-paypalsettings.png)
 

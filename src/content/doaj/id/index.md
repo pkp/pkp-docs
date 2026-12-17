@@ -15,9 +15,9 @@ DOAJ adalah sebuah direktori yang mengindeks dan menyediakan akses ke jurnal yan
 Apa anda siap? Jurnal anda harus:
 
 1. Daring dan mempunyai akses terbuka secara menyeluruh.
-2. Mempunyai judul jurnal yang terkonfirmasi dan [ISSN](https://docs.pkp.sfu.ca/getting-found-staying-found/en/getting-found-visibility#issns).
+2. Mempunyai judul jurnal yang terkonfirmasi dan [ISSN](/getting-found-staying-found/en/getting-found-visibility#issns).
 3. Telah menerbitkan setidaknya 5 artikel penelitian di tahun lalu.
-4. Memiliki lisensi Creative Commons atau yang setara yang diterapkan pada seluruh artikel. Lihat [Copyright and Licensing](https://docs.pkp.sfu.ca/getting-found-staying-found/en/getting-found-increasing-impact#copyright-and-licensing) dan [Journal Policies and Workflows](https://docs.pkp.sfu.ca/journal-policies-workflows/) untuk dipelajari lebih lanjut.
+4. Memiliki lisensi Creative Commons atau yang setara yang diterapkan pada seluruh artikel. Lihat [Copyright and Licensing](/getting-found-staying-found/en/getting-found-increasing-impact#copyright-and-licensing) dan [Journal Policies and Workflows](/journal-policies-workflows/) untuk dipelajari lebih lanjut.
 
 Lihat [the DOAJ's Guide to Applying](https://doaj.org/apply/guide/) untuk daftar lengkap kriteria dasar DOAJ sebagai lampiran.
 
@@ -41,7 +41,7 @@ DOAJ mewajibkan jurnal untuk mengadaptasi bentuk dari Libre Open Access - sebuah
 
 **Situs jurnal harus menampilkan pernyataan akses terbuka. Di mana kami dapat menemukan informasi ini?** \[**D**\]
 
-* Masukkan informasi ini di Journal Settings > Masthead > About the Journal. Lihat [Learning OJS: Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+* Masukkan informasi ini di Journal Settings > Masthead > About the Journal. Lihat [Learning OJS: Journal Settings](/learning-ojs/en/journal-setup#masthead).
 * Anda mungkin ingin membuat bagian di dalam kotak teks untuk pernyataan Akses Terbuka.
 * Contoh dari pernyataan Akses Terbuka adalah _"Ini adalah jurnal akses terbuka yang berarti bahwa seluruh konten tersedia secara bebas tanpa biaya bagi pembaca atau institusinya. Pengguna diperbolehkan untuk membaca, mengunduh, menyalin, mendistribusikan, mencetak, mencari atau menautkan ke teks lengkap dari artikel, atau menggunakannya untuk tujuan yang sah, tanpa meminta persetujuan dari penerbit maupun penulis. "_
 * Jika jurnal anda memiliki lisensi Creative Commons, pernyataan Akses Terbuka ini berlaku untuk jurnal anda. Untuk panduan di mana menambahkan lisensi CC anda, lihat #14.
@@ -50,7 +50,7 @@ DOAJ mewajibkan jurnal untuk mengadaptasi bentuk dari Libre Open Access - sebuah
 
 **Judul Jurnal** \[**D**\]
 
-* Tambahkan ini pada Journal Settings > Masthead. Lihat [Learning OJS: Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+* Tambahkan ini pada Journal Settings > Masthead. Lihat [Learning OJS: Journal Settings](/learning-ojs/en/journal-setup#masthead).
 
 **Judul alternatif (termasuk terjemahan dari judul)** \[Optional\]
 
@@ -63,16 +63,16 @@ DOAJ mewajibkan jurnal untuk mengadaptasi bentuk dari Libre Open Access - sebuah
 **ISSN Jurnal (cetak)** (hanya tambahkan jika anda memilikinya) \[**D**\]
 
 * Informasi ini perlu ditambahkan di dua tempat:
-  * Journal Settings > Masthead > ISSN. Lihat [Learning OJS: Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
-  * Tambahkan ke bagian bawah jurnal agar muncul di situs anda. Lihat [Learning OJS: Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#appearance).
+  * Journal Settings > Masthead > ISSN. Lihat [Learning OJS: Journal Settings](/learning-ojs/en/journal-setup#masthead).
+  * Tambahkan ke bagian bawah jurnal agar muncul di situs anda. Lihat [Learning OJS: Journal Settings](/learning-ojs/en/settings-website#appearance).
 
 * ISSN akan muncul pada bagian bawah di setiap halaman dari situs anda.
 
 **ISSN (daring)** \[**D**\]
 
 * Informasi ini perlu ditambahkan di dua tempat:
-  * Journal Settings > Masthead > ISSN. Lihat [Learning OJS: Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
-  * Tambahkan ke bagian bawah jurnal agar muncul di situs anda. Lihat [Learning OJS: Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#appearance).
+  * Journal Settings > Masthead > ISSN. Lihat [Learning OJS: Journal Settings](/learning-ojs/en/journal-setup#masthead).
+  * Tambahkan ke bagian bawah jurnal agar muncul di situs anda. Lihat [Learning OJS: Journal Settings](/learning-ojs/en/settings-website#appearance).
 
 * ISSN akan muncul pada bagian bawah di setiap halaman dari situs anda.
 
@@ -89,12 +89,12 @@ DOAJ mewajibkan jurnal untuk mengadaptasi bentuk dari Libre Open Access - sebuah
 **Nama Penerbit** \[**D**\]
 
 * Masukkan informasi ini di 2 tempat:
-  * Journal Settings > Masthead > Publisher (Ini akan diberikan ke layanan metadata dari pihak ketiga, tetapi tidak akan dimunculkan secara terbuka pada situs anda). Lihat [Learning OJS: Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#appearance).
-  * Journal Settings > Contact > Mailing Address (Nama penerbit akan muncul sebagai halaman kontak dari situs anda, yang diwajibkan oleh DOAJ). Lihat [Learning OJS: Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#appearance).
+  * Journal Settings > Masthead > Publisher (Ini akan diberikan ke layanan metadata dari pihak ketiga, tetapi tidak akan dimunculkan secara terbuka pada situs anda). Lihat [Learning OJS: Journal Settings](/learning-ojs/en/settings-website#appearance).
+  * Journal Settings > Contact > Mailing Address (Nama penerbit akan muncul sebagai halaman kontak dari situs anda, yang diwajibkan oleh DOAJ). Lihat [Learning OJS: Journal Settings](/learning-ojs/en/settings-website#appearance).
 
 **Negara penerbit** \[**D**\]
 
-* Masukkan informasi ini di Journal Settings > Contact > Mailing Address. Lebih baik mengisi alamat lengkap. Lihat [Learning OJS: Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#contact).
+* Masukkan informasi ini di Journal Settings > Contact > Mailing Address. Lebih baik mengisi alamat lengkap. Lihat [Learning OJS: Journal Settings](/learning-ojs/en/journal-setup#contact).
 * Nama negara akan muncul pada halaman kontak dari situs anda.
 
 #### Komunitas atau lembaga, jika ada \[Optional\]
@@ -103,7 +103,7 @@ DOAJ mewajibkan jurnal untuk mengadaptasi bentuk dari Libre Open Access - sebuah
 
 **Negara komunitas atau lembaga**
 
-* Informasi mengenai komunitas atau lembaga yang mensponsori jurnal dapat dimasukkan pada Journal Settings > Masthead > About the Journal. Lihat [Learning OJS: Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+* Informasi mengenai komunitas atau lembaga yang mensponsori jurnal dapat dimasukkan pada Journal Settings > Masthead > About the Journal. Lihat [Learning OJS: Journal Settings](/learning-ojs/en/journal-setup#masthead).
 * Anda mungkin ingin membuat bagian khusus pada halaman About the Journal tentang organisasi sponsor. Kedua bagian ini dapat dikosongkan.
 
 ### Hak cipta & lisensi
@@ -124,9 +124,9 @@ DOAJ mewajibkan jurnal untuk mengadaptasi bentuk dari Libre Open Access - sebuah
   * Lisensi milik Penerbit
 
 * Untuk informasi lebih lanjut lihat [halaman mengenai lisensi dari Creative Commons ](https://creativecommons.org/licenses/).
-* Masukkan informasi ini pada OJS di Distribution Settings > Permissions > License. Lihat [Learning OJS: Distribution Settings](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution#permissions).
-* Lisensi yang anda pilih di sini tidak akan dimunculkan di situs anda secara otomatis. Anda dapat menambahkannya pada [About the Journal page](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead), pada [bagian bawah dari situs anda ](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#appearance), atau di tempat lain.
-* Anda juga dapat memasukkan informasi lisensi pada artikel ketika anda menjadwalkan artikel untuk terbit dan akan ditampilkan pada halaman artikel. Lihat [Learning OJS: Editorial Workflow](https://docs.pkp.sfu.ca/learning-ojs/en/editorial-workflow#scheduling-for-publication).
+* Masukkan informasi ini pada OJS di Distribution Settings > Permissions > License. Lihat [Learning OJS: Distribution Settings](/learning-ojs/3.4/en/settings-distribution#permissions).
+* Lisensi yang anda pilih di sini tidak akan dimunculkan di situs anda secara otomatis. Anda dapat menambahkannya pada [About the Journal page](/learning-ojs/en/journal-setup#masthead), pada [bagian bawah dari situs anda ](/learning-ojs/en/settings-website#appearance), atau di tempat lain.
+* Anda juga dapat memasukkan informasi lisensi pada artikel ketika anda menjadwalkan artikel untuk terbit dan akan ditampilkan pada halaman artikel. Lihat [Learning OJS: Editorial Workflow](/learning-ojs/en/editorial-workflow#scheduling-for-publication).
 * Jika anda mengizinkan lebih dari satu tipe lisensi, pilih semua lisensi yang digunakan pada jurnal.
 
 **Di mana kami dapat menemukan informasi ini?** \[**D**\]\[**S**\]
@@ -142,7 +142,7 @@ DOAJ mewajibkan jurnal untuk mengadaptasi bentuk dari Libre Open Access - sebuah
 
 * Pilih "Ya" atau "Tidak".
 * Jawab Ya jika anda memasukkan lisensi CC pada teks lengkap PDF. Jika "Ya", masukkan URL dari contoh artikel terbaru pada kotak yang muncul ketika "Ya" dipilih.
-* Pilih lisensi Creative Commons yang anda akan gunakan pada: Settings > Distribution > Permissions. Lihat [Learning OJS: Distribution Settings](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution#permissions).
+* Pilih lisensi Creative Commons yang anda akan gunakan pada: Settings > Distribution > Permissions. Lihat [Learning OJS: Distribution Settings](/learning-ojs/3.4/en/settings-distribution#permissions).
 * Jika anda ingin meletakkan informasi lisensi pada artikel, anda harus menambahkannya pada file PDF galley yang diunggah pada submission selama tahap Produksi.
 
 #### Hak Cipta
@@ -155,8 +155,8 @@ DOAJ mewajibkan jurnal untuk mengadaptasi bentuk dari Libre Open Access - sebuah
 **Di mana kami dapat menemukan informasi ini?**  \[**D**\]
 
 * Masukkan URL dari pernyataan hak cipta jurnal.
-* Anda dapat memasukkan pernyataan hak cipta pada kotak Copyright Notice. Lihat [Learning OJS: Distribution Settings](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution#permissions) dan pilih pemegang hak cipta (Penulis, Jurnal, atau lainnya).
-* Copyright Notice akan ditampilkan pada setiap artikel yang terbit. Untuk menyediakan tautan pada pernyataan anda, anda dapat menambahkannya pada halaman About the Journal di Journal Settings > Masthead > About the Journal. Lihat [Learning OJS: Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+* Anda dapat memasukkan pernyataan hak cipta pada kotak Copyright Notice. Lihat [Learning OJS: Distribution Settings](/learning-ojs/3.4/en/settings-distribution#permissions) dan pilih pemegang hak cipta (Penulis, Jurnal, atau lainnya).
+* Copyright Notice akan ditampilkan pada setiap artikel yang terbit. Untuk menyediakan tautan pada pernyataan anda, anda dapat menambahkannya pada halaman About the Journal di Journal Settings > Masthead > About the Journal. Lihat [Learning OJS: Journal Settings](/learning-ojs/en/journal-setup#masthead).
 
 ### Editorial
 
@@ -174,7 +174,7 @@ DOAJ mewajibkan jurnal untuk mengadaptasi bentuk dari Libre Open Access - sebuah
   * Lainnya
 
 * Tipe review harus diberi keterangan dan dijelaskan. "Review Editor" hanya dipergunakan untuk jurnal di bidang Seni dan Humaniora. Jurnal non-humaniora tidak perlu menggunakan pilihan ini dengan DOAJ.
-* Masukkan informasi ini pada Journal Settings > Masthead > About the Journal. Lihat [Learning OJS: Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+* Masukkan informasi ini pada Journal Settings > Masthead > About the Journal. Lihat [Learning OJS: Journal Settings](/learning-ojs/en/journal-setup#masthead).
 * Anda mungkin ingin membuat bagian khusus pada halaman About the Journal untuk menjelaskan proses review.
 
 **Di mana kami dapat menemukan informasi ini?**  \[**D**\]
@@ -193,17 +193,17 @@ DOAJ mewajibkan jurnal untuk mengadaptasi bentuk dari Libre Open Access - sebuah
 
 **Tautan ke Tujuan & Lingkup Jurnal ** \[**D**\]
 
-* Masukkan informasi ini pada Journal Settings > Workflow > Submissions > Author Guidelines. Lihat [Learning OJS: Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+* Masukkan informasi ini pada Journal Settings > Workflow > Submissions > Author Guidelines. Lihat [Learning OJS: Journal Settings](/learning-ojs/en/journal-setup#masthead).
 * Anda mungkin ingin membuat bagian pada kotak teks untuk Tujuan & Lingkup jurnal. Hal ini akan muncul secara publik pada About > About the Journal page.
 
 **Tautan ke Dewan Editor jurnal ** \[**D**\]
 
-* Masukkan informasi ini di bawah Journal Settings > Masthead > Editorial Team. Lihat [Learning OJS: Journal Settings](https://docs.pkp.sfu.ca/learning-ojs/en/journal-setup#masthead).
+* Masukkan informasi ini di bawah Journal Settings > Masthead > Editorial Team. Lihat [Learning OJS: Journal Settings](/learning-ojs/en/journal-setup#masthead).
 * Hal ini akan muncul secara publik pada About > Editorial Team.
 
 **Tautan ke Instruksi Jurnal untuk penulis** \[**D**\]
 
-* Masukkan informasi ini pada Journal Settings > Workflow > Submission > Author Guidelines. Lihat [Learning OJS: Workflow Settings](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#submission).
+* Masukkan informasi ini pada Journal Settings > Workflow > Submission > Author Guidelines. Lihat [Learning OJS: Workflow Settings](/learning-ojs/en/settings-workflow#submission).
 * Informasi yang dimasukkan pada Author Guidelines dan Submission Preparation Checklist akan muncul secara publik pada halaman About > Submissions.
 
 **Rata-rata jumlah minggu antara artikel masuk & publikasi**
@@ -219,8 +219,8 @@ DOAJ mewajibkan jurnal untuk mengadaptasi bentuk dari Libre Open Access - sebuah
 * Pilih "Ya" atau "Tidak".
 * Jika "Ya", silakan pilih mata uang dan jumlah untuk biaya yang paling tinggi yang diterapkan oleh jurnal pada kolom yang muncul ketika "Ya" dipilih.
 * Masukkan informasi ini pada dua tempat:
-  * Settings > Website> Information > For Authors. Lihat [Learning OJS: Website Setting](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#information).
-  * Settings > Workflow > Submission > Submission Preparation Checklist. Lihat [Learning OJS: Workflow Settings](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#submission).
+  * Settings > Website> Information > For Authors. Lihat [Learning OJS: Website Setting](/learning-ojs/en/settings-website#information).
+  * Settings > Workflow > Submission > Submission Preparation Checklist. Lihat [Learning OJS: Workflow Settings](/learning-ojs/en/settings-workflow#submission).
 
 **Di mana kami dapat menemukan informasi ini?** \[**D**\]
 
@@ -232,8 +232,8 @@ DOAJ mewajibkan jurnal untuk mengadaptasi bentuk dari Libre Open Access - sebuah
 
 * Pilih "Ya" atau "Tidak". Jawab "Tidak" jika anda juga menjawab Tidak pada Biaya Publikasi.
 * Masukkan informasi pada dua tempat:
-  * Settings > Website> Information > For Authors. Lihat [Learning OJS: Website Setting](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#information).
-  * Settings > Workflow > Submission > Submission Preparation Checklist. Lihat [Learning OJS: Workflow Settings](https://docs.pkp.sfu.ca/learning-ojs/en/settings-workflow#submission).
+  * Settings > Website> Information > For Authors. Lihat [Learning OJS: Website Setting](/learning-ojs/en/settings-website#information).
+  * Settings > Workflow > Submission > Submission Preparation Checklist. Lihat [Learning OJS: Workflow Settings](/learning-ojs/en/settings-workflow#submission).
 * Jika "Ya", masukkan URL di mana kebijakan pembebasan biaya dapat ditemukan di dalam kotak ketika "Ya" dipilih. Kebijakan pembebasan biaya penerbitan akan muncul di halaman About/Submissions pada situs anda dan di halaman Information/Authors pada situs Anda.
 
 #### Biaya Lain
@@ -264,7 +264,7 @@ DOAJ merekomendasikan adopsi dari praktik terbaik berikut ini, tetapi tidak diwa
   * Konten jurnal tidak diarsipkan dengan layanan preservasi jangka panjang
 
 * Tidak berlaku untuk arsip institusi dan arsip penerbit daring.
-* Jika anda adalah anggota LOCKSS atau CLOCKSS, aktifkan di Settings > Website > Archiving. Lihat [Learning OJS: Website Settings](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#archiving).
+* Jika anda adalah anggota LOCKSS atau CLOCKSS, aktifkan di Settings > Website > Archiving. Lihat [Learning OJS: Website Settings](/learning-ojs/en/settings-website#archiving).
 * PKP PN tersedia sebagai bagian dari OJS. Silakan baca [PKP Preservation Network Guide](/pkp-pn/en/) untuk informasi lebih lanjut.
 * Jika ada layanan yang dipilih, anda akan diminta untuk memasukkan URL dengan informasi mengenai kebijakan preservasi anda. Jika anda mengarsipkan konten anda pada jaringan LOCKSS, hal ini tidak akan secara otomatis ditampilkan pada situs OJS anda. Anda dapat menambahkan kebijakan arsip pada halaman About atau halaman lain dan menautkannya di sini.
 
@@ -295,7 +295,7 @@ DOAJ merekomendasikan adopsi dari praktik terbaik berikut ini, tetapi tidak diwa
   * Lainnya
   * Jurnal tidak menggunakan identifikasi artikel persisten
 
-* OJS dapat menghasilkan DOI sebagai bagian dari metadata dan mengijinkan deposit dari DOI secara langsung ke CrossRef (anda **harus** menjadi anggota CrossRef untuk mendaftarkan DOI). Masuk ke Tools > Import/Export > CrossRef XML Export Plugin. Lihat [the Crossref OJS Manual](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/) untuk informasi lebih lengkap.
+* OJS dapat menghasilkan DOI sebagai bagian dari metadata dan mengijinkan deposit dari DOI secara langsung ke CrossRef (anda **harus** menjadi anggota CrossRef untuk mendaftarkan DOI). Masuk ke Tools > Import/Export > CrossRef XML Export Plugin. Lihat [the Crossref OJS Manual](/crossref-ojs-manual/en/) untuk informasi lebih lengkap.
 
 **Apakah jurnal mengijinkan ID ORCID untuk muncul dalam metadata artikel?**
 
@@ -323,7 +323,7 @@ Hal ini menunjukkan bahwal jurnal menjamin ketersediaan jangka panjang dan prese
 
 Jika anda adalah anggota LOCKSS atau CLOCKSS, aktifkan di sini: Settings > Website > Archiving
 
-Lihat [Learning OJS: Website Settings](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#archiving) untuk informasi lebih lengkap.
+Lihat [Learning OJS: Website Settings](/learning-ojs/en/settings-website#archiving) untuk informasi lebih lengkap.
 
 ### 2. Identifikasi artikel persistan
 
@@ -333,7 +333,7 @@ OJS dapat menghasilkan DOI sebagai bagian dari metadata dan mengijinkan deposit 
 
 Tools > Import/Export > CrossRef XML Export Plugin
 
-Lihat the [Crossref OJS Manual](https://docs.pkp.sfu.ca/crossref-ojs-manual/en/) untuk informasi lebih lengkap.
+Lihat the [Crossref OJS Manual](/crossref-ojs-manual/en/) untuk informasi lebih lengkap.
 
 ### 3. Metadata yang diberikan kepada DOAJ
 
@@ -343,7 +343,7 @@ Untuk mempelajari lebih lanjut tentang cara membuat metadata, lihat [the Better 
 
 Anda dapat menggunakan OJS DOAJ Import/Export Plugin at Tools > Import/Export > DOAJ Export Plugin.
 
-Lihat [PKP Administrator Guide](https://docs.pkp.sfu.ca/admin-guide/en/data-import-and-export) untuk informasi lebih lengkap.
+Lihat [PKP Administrator Guide](/admin-guide/en/data-import-and-export) untuk informasi lebih lengkap.
 
 ### 4. Tipe lisensi
 
@@ -359,7 +359,7 @@ Untuk memastikan pembaca (pengguna) mengetahui dan memahami apa yang boleh merek
 
 OJS menawarkan pilihan lisensi Creative Common yang diterima di DOAJ seal: CC BY, CC BY-SA, CC BY-NC, or CC BY-NC-SA. Lisensi ini akan melekat pada metadata dari artikel yang diterbitkan dan ditampilkan pada halaman web artikel. Pilih lisensi Creative Common yang akan anda gunakan di Settings > Distribution > Permissions
 
-Lihat [Learning OJS: Distribution Settings](https://docs.pkp.sfu.ca/learning-ojs/en/settings-distribution#permissions) untuk informasi lebih lengkap.
+Lihat [Learning OJS: Distribution Settings](/learning-ojs/3.4/en/settings-distribution#permissions) untuk informasi lebih lengkap.
 
 ### 6. Hak cipta dan hak penerbitan
 
@@ -379,4 +379,4 @@ Jika anda sudah melakukan upgrade dari OJS 2 ke OJS 3 sesudah pendaftaran DOAJ d
 
 * Periksa apakah informasi jurnal yang diminta pada saat pendaftaran masih ada di situs jurnal anda dan ada di tempat yang sama. Informasi tentang jurnal masuk dalam halaman yang berbeda di OJS 2 dan OJS 3.
 * Kirimkan permintaan pembaharuan ke DOAJ di mana halaman URL telah berubah (misalnya About, Contact, dll.).
-* Jika anda mengirimkan metadata artikel ke DOAJ, periksa apakah [the DOAJ export plugin](https://docs.pkp.sfu.ca/admin-guide/en/data-import-and-export) diaktifkan dan API key dimasukkan.
+* Jika anda mengirimkan metadata artikel ke DOAJ, periksa apakah [the DOAJ export plugin](/admin-guide/en/data-import-and-export) diaktifkan dan API key dimasukkan.

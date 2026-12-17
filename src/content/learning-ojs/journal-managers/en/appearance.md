@@ -9,7 +9,7 @@ description: A guide for Journal Managers preparing a journal in OJS for publica
 # Customize the Look of Your Journal
 OJS allows you to customize the look and feel of your journal by applying your logos and branding to a variety of themes. 
 
-This section will walk you through the basic settings, but if you are looking for an in-depth guide about branding and designing your journal, including previews of the available themes, we recommend reading our [Designing Your Journal guide](https://docs.pkp.sfu.ca/designing-your-journal/en/).
+This section will walk you through the basic settings, but if you are looking for an in-depth guide about branding and designing your journal, including previews of the available themes, we recommend reading our [Designing Your Journal guide](/designing-your-journal/en/).
 
 This PKP School video explains how to configure your journal's appearance in OJS. To watch other videos in this series, visit [PKP’s YouTube channel](https://www.youtube.com/playlist?list=PLg358gdRUrDVTXpuGXiMgETgnIouWoWaY).
 
@@ -23,9 +23,9 @@ The first section of the Appearance tab is the Theme section. The theme determin
 
 You can choose any installed and enabled themes from the dropdown menu.  Once you choose a theme and click **Save**, you may be presented with further customization options, such as font and color selection, image placement options, and more.
 
-To learn more about these customization options, what themes are available and how to install them, please see our [Designing Your Journal guide](https://docs.pkp.sfu.ca/designing-your-journal/en/).
+To learn more about these customization options, what themes are available and how to install them, please see our [Designing Your Journal guide](/designing-your-journal/en/).
 
-> As of OJS/OMP/OPS 3.3, the **Default Theme** has been externally audited for accessibility and adheres to best practices like colour contrast, keyboard navigation, and form/link focus. Read the [PKP Accessibility Statement](https://docs.pkp.sfu.ca/accessibility-statement/) for more details. Note that any changes made to the theme may impact accessibility.
+> As of OJS/OMP/OPS 3.3, the **Default Theme** has been externally audited for accessibility and adheres to best practices like colour contrast, keyboard navigation, and form/link focus. Read the [PKP Accessibility Statement](/accessibility-statement/) for more details. Note that any changes made to the theme may impact accessibility.
 {:.notice}
 
 ### Upload Logos and Customize Your Sidebar {#logo-sidebar}
@@ -44,7 +44,7 @@ In the Setup section of the Appearance tab, you can upload image elements (logo,
 
 In the Advanced section of the Appearance tab, you can upload your journal stylesheet, Favicon, and Additional Content.
 
-- **Journal Style Sheet**: Use this to upload a style sheet for your journal. Instructions on modifying the CSS are available in the [Designing Your Journal: Creating a Stylesheet](https://docs.pkp.sfu.ca/designing-your-journal/en/creating-stylesheet) guide.
+- **Journal Style Sheet**: Use this to upload a style sheet for your journal. Instructions on modifying the CSS are available in the [Designing Your Journal: Creating a Stylesheet](/designing-your-journal/en/creating-stylesheet) guide.
 
 - **Journal Favicon**: Add a [favicon](https://en.wikipedia.org/wiki/Favicon) to display in the reader's browser address bar.
 
@@ -75,7 +75,7 @@ This PKP School video explains how to configure the Language settings in OJS. To
 
 {% video "VU5kAPOqNPc", "youtube", "Video of how to configure the language settings in OJS" %}
 
-Under Website Settings > Setup > Languages, you will see the list of languages or locales installed on your site and their configuration options. You can learn about the specific options as well as warnings and considerations in our detailed [Multilingualism Guide](https://docs.pkp.sfu.ca/multiling-guide/en/locales).
+Under Website Settings > Setup > Languages, you will see the list of languages or locales installed on your site and their configuration options. You can learn about the specific options as well as warnings and considerations in our detailed [Multilingualism Guide](/multiling-guide/en/locales).
 
 Though we strongly recommend reading the Multilingualism Guide, a brief summary of language options is available below:
 * Locales installed by your Site Administrator can be enabled for the User Interface (OJS system text) and Forms (translations of information entered in forms during journal setup, e.g. Author Guidelines, About the Journal)
