@@ -13,8 +13,8 @@ To access these files, your journal's OJS instance must be configured by your OJ
 ### Step 1. Prepare your .zip file 
 
 1. Include in the .zip: 
-- All final production files (Word / Indesign) used to generate the PDFs of all the articles in the issue;
-- If the information is not clear from the OJS summary page, any other files the Érudit team would need to verify the information specific to the issue. For example, table of contents / front + back matter indicating correct order of articles, section titles, theme, guest editors, etc.
+-- All final production files (Word / Indesign) used to generate the PDFs of all the articles in the issue;
+-- If the information is not clear from the OJS summary page, any other files the Érudit team would need to verify the information specific to the issue. For example, table of contents / front + back matter indicating correct order of articles, section titles, theme, guest editors, etc.
 2. Name the .zip file “production-files.zip”
 
 ### Step 2. Upload your zip file to the first article in the issue order 
