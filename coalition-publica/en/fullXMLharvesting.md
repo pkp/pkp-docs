@@ -23,7 +23,7 @@ To access these files, your journal's OJS instance must be configured by your OJ
 1. From your journal manager dashboard navigate to *Issues*, then select either the future or back issue that contains the article to which you will be uploading the zip file.
 
 >Note: The article to which you upload the zip file needs to contain text, do not upload it to issue items associated with images such as issue covers.
-{:.notice}> 
+{:.notice} 
 
 ![Issues tab display.](./assets/Issue_tab.png)
 
