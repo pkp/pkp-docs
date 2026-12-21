@@ -27,7 +27,8 @@ Pour ce faire, votre OJS doit être paramétré par l’hébergeur pour fournir 
 
 ![Onglet numéros.](./assets/onglet_numeros.png)
 
-2. Cliquez sur la flèche bleue située à côté du premier article dans le numéro, puis cliquez sur *Soumission* pour accéder à la soumission associée. 
+2. Cliquez sur la flèche bleue située à côté du premier article dans le numéro, puis cliquez sur *Soumission* pour accéder à la soumission associée.
+
 ![table des matières avec premier article sélectionné.](./assets/sommaire_numero.png)
 
 3. Naviguez à Flux des travaux > Production. Cliquez sur *Téléverser un fichier*
