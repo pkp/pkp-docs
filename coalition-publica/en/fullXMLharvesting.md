@@ -36,7 +36,7 @@ To access these files, your journal's OJS instance must be configured by your OJ
 
 ![Production tab.](./assets/Production_tab.png)
 
-4. On the file upload screen, select *Other* as article component.
+4. On the file upload screen, select *Other* as the article component.
 
 ![File upload screen.](./assets/upload_file.png)
 
