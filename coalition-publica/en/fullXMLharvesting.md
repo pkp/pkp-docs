@@ -48,6 +48,6 @@ To access these files, your journal's OJS instance must be configured by your OJ
 
 The files you upload in the Production ready files tab will be accessible only to Érudit by means of an API key and are not visible publicly.
 
-Érudit is regularly alerted of any new articles uploaded to the issues that you have produced with OJS: there is therefore no need to notify us of the publication of your issues, unless you have a specific agreement with us to do so.
+Érudit is regularly alerted of any new articles uploaded to the issues that you have produced with OJS: there is no need to notify us of the publication of your issues, unless you have a specific agreement with us to do so.
 
 
