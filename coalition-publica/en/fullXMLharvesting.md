@@ -28,7 +28,7 @@ To access these files, your journal's OJS instance must be configured by your OJ
 
 ![Issues tab display.](./assets/Issue_tab.png)
 
-2. Click the blue arrow next to the first article in the issue order and click on Submission to navigate to the associated submission.
+2. Click the blue arrow next to the first article in the issue order and click on *Submission* to navigate to the associated submission.
  
 ![table of contents with first article selected.](./assets/select_article.png)
 
@@ -36,15 +36,15 @@ To access these files, your journal's OJS instance must be configured by your OJ
 
 ![Production tab.](./assets/Production_tab.png)
 
-4. Click Upload file and select Other as Article component
+4. Click *Upload file* and select *Other* as article component
 
 ![File upload screen.](./assets/upload_file.png)
 
-5. Ensure that the file is named production-files.zip
+5. Ensure that the file is named **production-files.zip**
 
 ![zip file upload.](./assets/production_files.png)
 
-6. Click Continue to finish.
+6. Click *Continue* to finish.
 
 The files you upload in the Production ready files tab will be accessible only to Érudit by means of an API key and are not visible publicly.
 
