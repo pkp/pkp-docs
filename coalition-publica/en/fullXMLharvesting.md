@@ -32,7 +32,7 @@ To access these files, your journal's OJS instance must be configured by your OJ
  
 ![table of contents with first article selected.](./assets/select_article.png)
 
-3. Navigate to Workflow > Production and Click on *Upload file*
+3. Navigate to Workflow > Production. Click on *Upload file*
 
 ![Production tab.](./assets/Production_tab.png)
 
