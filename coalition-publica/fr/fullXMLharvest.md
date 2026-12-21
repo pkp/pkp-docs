@@ -31,7 +31,7 @@ Pour ce faire, votre OJS doit être paramétré par l’hébergeur pour fournir 
 
 ![table des matières avec premier article sélectionné.](./assets/sommaire_numero.png)
 
-3. Naviguez à Flux des travaux > Production. Cliquez sur *Téléverser un fichier*
+3. Naviguez à Flux des travaux > Production. Cliquez sur *Téléverser un fichier*.
 
 ![Onglet production.](./assets/onglet_production.png)
 
