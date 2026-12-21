@@ -22,7 +22,7 @@ Pour ce faire, votre OJS doit être paramétré par l’hébergeur pour fournir 
 ### Étape 2. Versement du fichier .zip dans le premier article dans le numéro 
 1. Depuis votre tableau de bord, naviguez à *Numéros*, et sélectionnez le numéro à venir ou précédent dans lequel les fichiers sources doivent être versés.
 
->Notez: L'article dans lequel vous téléchargez le fichier .zip doit contenir du texte ; ne le téléchargez pas dans une soumission associée à des images, tels que les images de couvertures.
+>Notez : L'article dans lequel vous téléchargez le fichier .zip doit contenir du texte ; ne le téléchargez pas dans une soumission associée à des images, tels que les images de couvertures.
 {:.notice}
 
 ![Onglet numéros.](./assets/onglet_numeros.png)
