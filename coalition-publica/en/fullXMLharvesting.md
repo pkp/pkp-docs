@@ -32,15 +32,15 @@ To access these files, your journal's OJS instance must be configured by your OJ
  
 ![table of contents with first article selected.](./assets/select_article.png)
 
-3. Navigate to Workflow > Production
+3. Navigate to Workflow > Production and Click on *Upload file*
 
 ![Production tab.](./assets/Production_tab.png)
 
-4. Click *Upload file* and select *Other* as article component
+4. On the file upload screen, select *Other* as article component.
 
 ![File upload screen.](./assets/upload_file.png)
 
-5. Ensure that the file is named **production-files.zip**
+5. When entering the file details, ensure that the file is named **production-files.zip**
 
 ![zip file upload.](./assets/production_files.png)
 
