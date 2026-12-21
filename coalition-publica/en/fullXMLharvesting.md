@@ -12,22 +12,35 @@ To access these files, your journal's OJS instance must be configured by your OJ
 
 ### Step 1. Prepare your .zip file 
 
-1. Include in the .zip: 
+1. Include in the .zip:
+   
 - All final production files (Word / Indesign) used to generate the PDFs of all the articles in the issue;
 - If the information is not clear from the OJS summary page, any other files the Érudit team would need to verify the information specific to the issue. For example, table of contents / front + back matter indicating correct order of articles, section titles, theme, guest editors, etc.
+  
 2. Name the .zip file “production-files.zip”
 
 ### Step 2. Upload your zip file to the first article in the issue order 
-1. From your journal manager dashboard navigate to *Issues*, then select either the future or back issue that contains the article to which you will be uploading the zip file. > The article to which you upload the zip file needs to contain text, do not upload it to issue items associated with images such as issue covers {:.notice}  ![Issues tab display.](./assets/Issue_tab.png)
+1. From your journal manager dashboard navigate to *Issues*, then select either the future or back issue that contains the article to which you will be uploading the zip file.
+
+>The article to which you upload the zip file needs to contain text, do not upload it to issue items associated with images such as issue covers {:.notice}
+
+![Issues tab display.](./assets/Issue_tab.png)
 
 2. Click the blue arrow next to the first article in the issue order and click on Submission to navigate to the associated submission.
- ![table of contents with first article selected.](./assets/select_article.png)
+ 
+![table of contents with first article selected.](./assets/select_article.png)
 
-3. Navigate to Workflow > Production ![Production tab.](./assets/upload_file.png)
+3. Navigate to Workflow > Production
 
-4. Click Upload file and select Other as Article component ![File upload screen  .](./assets/production_files.png)
+![Production tab.](./assets/upload_file.png)
 
-5. Ensure that the file is named  production-files.zip [zip file upload  .](./assets/production_files.png)
+4. Click Upload file and select Other as Article component
+
+![File upload screen.](./assets/production_files.png)
+
+5. Ensure that the file is named production-files.zip
+
+![zip file upload.](./assets/production_files.png)
 
 6. Click Continue to finish.
 
